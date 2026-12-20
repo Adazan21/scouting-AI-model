@@ -10,22 +10,29 @@ pip install -r requirements.txt
 
 ## Running the Detection Server
 
-The server loads a YOLOv5 model at startup and exposes two endpoints:
+The server loads a YOLOv5 model at startup and exposes three endpoints:
 
-- `POST /frame` ??? upload an image file and receive detections in JSON.
-- `WebSocket /ws` ??? stream image bytes to receive JSON detections for each frame.
+- `GET /` - the camera page (`server/index.html`).
+- `POST /frame` - upload an image file and receive detections in JSON.
+- `WebSocket /ws` - stream image bytes to receive JSON detections for each frame.
 
-Start the server with:
+Start the server from the repository root with either:
 
 ```bash
 python -m server.server
+python server/server.py
 ```
 
 Environment variables can be used to customise the model:
 
-- `MODEL_PATH` ??? path to custom `.pt` weights. If not set, a pretrained model (defaults to `yolov5s`) is downloaded from the Ultralytics repository.
-- `YOLO_REPO` and `YOLO_MODEL` ??? override the repo/model names passed to `torch.hub.load`.
-- `HOST` and `PORT` ??? server network settings (default `0.0.0.0:8000`).
+- `MODEL_PATH` - path to the `.pt` weights (default `yolov5/runs/train/exp5/weights/best.pt`).
+- `YOLO_REPO` - YOLOv5 code to load the model with: a local folder or a GitHub repo name. Defaults to the local `yolov5/` folder, falling back to `ultralytics/yolov5`.
+- `CONF_THRESHOLD` - minimum detection confidence (default `0.1`).
+- `HOST` and `PORT` - server network settings (default `0.0.0.0:8000`).
+
+## Downloading the Dataset
+
+`scripts/something.py` downloads the dataset from Roboflow. It reads your API key from the `ROBOFLOW_API_KEY` environment variable; never commit the key itself.
 
 ## Streaming From a Phone
 

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>YOLOv5 Pollen Detection</title>
+  <style>
+    body {
+      background-color: #121212;
+      color: #f0f0f0;
+      font-family: sans-serif;
+      text-align: center;
+      margin: 2em;
+    }
+
+    button {
+      margin: 1em;
+      padding: 0.5em 1em;
+      font-size: 1em;
+      background-color: #333;
+      color: #fff;
+      border: 1px solid #555;
+      border-radius: 4px;
+    }
+
+    .video-container {
+      position: relative;
+      width: 100%;
+      max-width: 3840px; /* Allow 4K width */
+      margin: 0 auto;
+    }
+
+    video, canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: auto;
+    }
+
+    #results {
+      white-space: pre-wrap;
+      text-align: left;
+      margin-top: 1em;
+      background: #1e1e1e;
+      padding: 1em;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <h2>YOLOv5 Pollen Detection</h2>
+
+  <button onclick="toggleStream()">
+    <span id="streamBtnText">Start Streaming</span>
+  </button>
+
+  <div class="video-container">
+    <video id="video" autoplay playsinline muted></video>
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <div id="results"></div>
+
+  <script>
+    const wsUrl = "wss://14ac704c0247.ngrok-free.app/ws";
+    const video = document.getElementById("video");
+    const canvas = document.getElementById("canvas");
+    const ctx = canvas.getContext("2d");
+    const resultsBox = document.getElementById("results");
+
+    let socket = null;
+    let streaming = false;
+    let interval;
+
+    async function toggleStream() {
+      if (streaming) {
+        stopStream();
+        return;
+      }
+
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({
+          video: {
+            facingMode: { exact: "environment" },
+            width: { ideal: 3840 },
+            height: { ideal: 2160 }
+          }
+        });
+
+        video.srcObject = stream;
+        streaming = true;
+        document.getElementById("streamBtnText").textContent = "Stop Streaming";
+
+        socket = new WebSocket(wsUrl);
+        socket.binaryType = "arraybuffer";
+
+        socket.onmessage = (event) => {
+          const json = JSON.parse(event.data);
+          resultsBox.textContent = JSON.stringify(json, null, 2);
+          drawDetections(json.detections);
+        };
+
+        interval = setInterval(() => {
+          canvas.width = video.videoWidth;
+          canvas.height = video.videoHeight;
+          ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+          canvas.toBlob(blob => {
+            if (socket.readyState === WebSocket.OPEN) {
+              blob.arrayBuffer().then(buffer => {
+                socket.send(buffer);
+              });
+            }
+          }, "image/jpeg", 0.9); // high quality JPEG
+        }, 5000); // every 5 seconds
+      } catch (err) {
+        alert("Camera access denied or 4K not supported.");
+        console.error(err);
+      }
+    }
+
+    function stopStream() {
+      clearInterval(interval);
+      const stream = video.srcObject;
+      stream.getTracks().forEach(track => track.stop());
+      video.srcObject = null;
+      streaming = false;
+      document.getElementById("streamBtnText").textContent = "Start Streaming";
+      if (socket) {
+        socket.close();
+        socket = null;
+      }
+    }
+
+    function drawDetections(detections) {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.lineWidth = 2;
+      ctx.font = "24px Arial";
+      ctx.strokeStyle = "#00FF00";
+      ctx.fillStyle = "#00FF00";
+
+      detections.forEach(det => {
+        const [x1, y1, x2, y2] = [det.xmin, det.ymin, det.xmax, det.ymax];
+        const label = det.name || det.class || "Object";
+        ctx.strokeRect(x1, y1, x2 - x1, y2 - y1);
+        ctx.fillText(label, x1 + 4, y1 + 24);
+      });
+    }
+  </script>
+</body>
+</html>

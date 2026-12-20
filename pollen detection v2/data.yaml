@@ -1,6 +1,9 @@
-train: C:\python project\pollen detection v2\train\images
-val: C:\python project\pollen detection v2\valid\images
-test: C:\python project\pollen detection v2\test\images
+# Relative paths: YOLOv5 resolves `path` against the yolov5/ folder,
+# so this works wherever the repo is checked out.
+path: ../pollen detection v2
+train: train/images
+val: valid/images
+test: test/images
 
 nc: 1
 names: ['pollen']

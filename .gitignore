@@ -22,3 +22,7 @@ runs/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# YOLOv5 label caches (regenerated on training)
+*.cache
+*.cache.npy

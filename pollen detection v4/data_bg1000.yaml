@@ -1,0 +1,10 @@
+# For Ultralytics (YOLO11): paths are relative to this file.
+# Roboflow "male cannabis detection" v2 (fit within 1280x1280, no augmentation) with labels corrected by
+# scripts/repair_labels.py and scripts/apply_label_fixes.py.
+# Training uses every labeled image plus 1,000 random background images (seed 0).
+train: train_bg1000.txt
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['pollen']

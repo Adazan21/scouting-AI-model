@@ -1,0 +1,8 @@
+# For Ultralytics (YOLO11): paths are relative to this file.
+# data_distance.yaml plus look-alike plant photos as extra no-pollen examples (scripts/make_negatives_set.py).
+train: train_negatives.txt
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['pollen']

@@ -1,0 +1,8 @@
+# For Ultralytics (YOLO11): paths are relative to this file.
+# v4 labels plus synthetic far-away photos from scripts/make_distance_set.py, and 1,000 backgrounds.
+train: train_distance.txt
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['pollen']

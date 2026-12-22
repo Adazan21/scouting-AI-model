@@ -7,6 +7,9 @@ import cv2
 import numpy as np
 import torch
 import uvicorn
+from ultralytics import YOLO
+
+from tiling import detect_tiled
 from fastapi import FastAPI, File, HTTPException, UploadFile, WebSocket, WebSocketDisconnect
 from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import HTMLResponse
@@ -19,39 +22,30 @@ for stream in (sys.stdout, sys.stderr):
 # --- Paths (relative to the repo, so this runs on any machine) ---
 SERVER_DIR = Path(__file__).resolve().parent
 REPO_DIR = SERVER_DIR.parent
-LOCAL_YOLO_DIR = REPO_DIR / "yolov5"
-
 # --- Configuration (override with environment variables) ---
-MODEL_PATH = os.getenv("MODEL_PATH", str(LOCAL_YOLO_DIR / "runs" / "train" / "exp5" / "weights" / "best.pt"))
-YOLO_REPO = os.getenv("YOLO_REPO") or (
-    str(LOCAL_YOLO_DIR) if (LOCAL_YOLO_DIR / "hubconf.py").exists() else "ultralytics/yolov5"
-)
-CONF_THRESHOLD = float(os.getenv("CONF_THRESHOLD", "0.1"))
+MODEL_PATH = os.getenv("MODEL_PATH", str(REPO_DIR / "models" / "pollen_yolo11s_1280.pt"))
+CONF_THRESHOLD = float(os.getenv("CONF_THRESHOLD", "0.2"))
+IMAGE_SIZE = int(os.getenv("IMAGE_SIZE", "1280"))
+DEVICE = os.getenv("DEVICE") or (0 if torch.cuda.is_available() else "cpu")
 
-# --- Load YOLOv5 Model ---
+# --- Load YOLO11 model (Ultralytics) ---
 if not Path(MODEL_PATH).is_file():
     raise SystemExit(f"Model weights not found: {MODEL_PATH} (set MODEL_PATH to your .pt file)")
 
-source = "local" if Path(YOLO_REPO).is_dir() else "github"
-print(f"🔧 Loading custom YOLOv5 model from: {MODEL_PATH} (code: {YOLO_REPO}, {source})")
-model = torch.hub.load(YOLO_REPO, "custom", path=MODEL_PATH, source=source)
-model.conf = CONF_THRESHOLD
+print(f"🔧 Loading YOLO model from: {MODEL_PATH} (device: {DEVICE})")
+model = YOLO(MODEL_PATH)
+
+# The first detection is slow while the GPU warms up; do it now so the first real photo is fast.
+model.predict(np.zeros((IMAGE_SIZE, IMAGE_SIZE, 3), np.uint8), imgsz=IMAGE_SIZE, device=DEVICE, verbose=False)
 
 # The model is shared between requests; run one inference at a time.
 model_lock = threading.Lock()
 
-# --- Log model info ---
-if model.names:
-    print(f"✅ Model loaded successfully with {len(model.names)} class(es):")
-    for i, name in model.names.items():
-        print(f"  - {i}: {name}")
-else:
-    print("⚠️ Warning: No class names found in model.")
-
-print(f"🔍 Minimum confidence threshold for detections: {model.conf:.2f}")
+print(f"✅ Model loaded with {len(model.names)} class(es): {', '.join(model.names.values())}")
+print(f"🔍 Minimum confidence for detections: {CONF_THRESHOLD:.2f}, image size: {IMAGE_SIZE}")
 
 # --- Initialize FastAPI ---
-app = FastAPI(title="YOLOv5 Detection Server")
+app = FastAPI(title="Pollen Detection Server")
 
 # --- Serve index.html ---
 @app.get("/", response_class=HTMLResponse)
@@ -60,19 +54,22 @@ def root():
 
 # --- Detection Helpers ---
 def decode_image(data: bytes):
-    """Decode JPEG/PNG bytes to an RGB array, or return None if the bytes aren't an image."""
+    """Decode JPEG/PNG bytes to a BGR array, or return None if the bytes aren't an image."""
     if not data:
         return None
     img = cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_COLOR)
-    if img is None:
-        return None
-    # OpenCV decodes to BGR; YOLOv5 hub models expect RGB.
-    return cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
+    # OpenCV decodes to BGR, which is what Ultralytics expects for arrays.
+    return img
 
 def detect(image: np.ndarray):
+    # Photos larger than IMAGE_SIZE are checked tile by tile so small, distant sacs keep their detail.
     with model_lock:
-        results = model(image)
-    return results.pandas().xyxy[0].to_dict(orient="records")
+        boxes, confs, classes = detect_tiled(model, image, tile=IMAGE_SIZE, conf=CONF_THRESHOLD, device=DEVICE)
+    # Same fields the YOLOv5 version returned, so the web page does not change.
+    return [
+        {"xmin": x1, "ymin": y1, "xmax": x2, "ymax": y2, "confidence": conf, "class": cls, "name": model.names[cls]}
+        for (x1, y1, x2, y2), conf, cls in zip(boxes, confs, classes)
+    ]
 
 # --- Image Upload Endpoint ---
 @app.post("/frame")

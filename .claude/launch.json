@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "pollen-server",
+      "runtimeExecutable": ".venv-rocm\\Scripts\\python.exe",
+      "runtimeArgs": ["server/server.py"],
+      "port": 8000
+    },
+    {
+      "name": "browser-demo",
+      "runtimeExecutable": ".venv-rocm\\Scripts\\python.exe",
+      "runtimeArgs": ["-m", "http.server", "8766", "--directory", "demo"],
+      "port": 8766
+    }
+  ]
+}

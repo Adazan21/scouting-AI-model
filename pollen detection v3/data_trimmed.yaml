@@ -1,0 +1,9 @@
+# For Ultralytics (YOLO11): paths are relative to this file.
+# Roboflow "male cannabis detection" v2: fit within 1280x1280, no augmentation.
+# Training uses every labeled image plus half as many random background images (seed 0).
+train: train_trimmed.txt
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['pollen']

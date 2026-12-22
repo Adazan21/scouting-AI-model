@@ -20,14 +20,15 @@ Start the server from the repository root with either:
 
 ```bash
 python -m server.server
-python server/server.py
+.venv-rocm\Scripts\python.exe server/server.py
 ```
 
 Environment variables can be used to customise the model:
 
-- `MODEL_PATH` - path to the `.pt` weights (default `yolov5/runs/train/exp5/weights/best.pt`).
-- `YOLO_REPO` - YOLOv5 code to load the model with: a local folder or a GitHub repo name. Defaults to the local `yolov5/` folder, falling back to `ultralytics/yolov5`.
-- `CONF_THRESHOLD` - minimum detection confidence (default `0.1`).
+- `MODEL_PATH` - path to the YOLO11 `.pt` weights (default `models/pollen_yolo11s_1280.pt`, a copy of `runs/yolo11s_1280_v4/weights/best.pt`; not in git).
+- `IMAGE_SIZE` - tile size in pixels (default `1280`, what the model was trained at). Larger photos are checked in overlapping tiles of this size so small sacs keep their detail.
+- `DEVICE` - `0` for the GPU, `cpu` for the processor (default: GPU when available).
+- `CONF_THRESHOLD` - lowest confidence the server returns (default `0.2`; the page only shows boxes under 0.35 when they sit beside a confirmed cluster).
 - `HOST` and `PORT` - server network settings (default `0.0.0.0:8000`).
 
 ## Downloading the Dataset
@@ -53,3 +54,21 @@ while True:
 ```
 
 Replace `<server-ip>` with the address of the machine running the server. The same idea can be applied in a mobile app or through tools such as "HTTP Request Shortcuts".
+
+## Browser demo (no server)
+
+`demo/` is a self-contained page that runs the detector inside the visitor's web browser
+(ONNX Runtime Web; it uses the device's graphics chip when available). Photos never leave the device.
+It needs `demo/index.html` and `demo/pollen.onnx` served from the same folder over http(s):
+
+```
+.venv-rocm\Scripts\python.exe -m http.server 8766 --directory demo
+```
+
+then open http://localhost:8766. To rebuild `pollen.onnx` after retraining:
+
+```
+.venv-rocm\Scripts\python.exe -c "from ultralytics import YOLO; YOLO('models/pollen_yolo11s_1280.pt').export(format='onnx', imgsz=1280, opset=17, device='cpu')"
+```
+
+and move the resulting `.onnx` file to `demo/pollen.onnx`.

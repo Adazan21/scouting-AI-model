@@ -1,0 +1,6 @@
+# Label-checking fold 2: see scripts/make_folds.py
+train: fold2_train.txt
+val: fold2_val.txt
+
+nc: 1
+names: ['pollen']

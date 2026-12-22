@@ -2,149 +2,360 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>YOLOv5 Pollen Detection</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pollen Sac Detection</title>
   <style>
+    * { box-sizing: border-box; }
+
     body {
       background-color: #121212;
       color: #f0f0f0;
-      font-family: sans-serif;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 1em;
       text-align: center;
-      margin: 2em;
     }
 
-    button {
-      margin: 1em;
-      padding: 0.5em 1em;
+    h1 { font-size: 1.4em; margin: 0.2em 0 0.1em; }
+    .sub { color: #9a9a9a; margin: 0 0 1em; font-size: 0.9em; }
+
+    .controls { display: flex; gap: 0.6em; justify-content: center; flex-wrap: wrap; margin-bottom: 1em; }
+
+    button, .file-btn {
+      padding: 0.7em 1.2em;
       font-size: 1em;
-      background-color: #333;
+      background-color: #2a2a2a;
       color: #fff;
       border: 1px solid #555;
-      border-radius: 4px;
+      border-radius: 8px;
+      cursor: pointer;
     }
+    button.active { background-color: #1b5e20; border-color: #2e7d32; }
+    .file-btn input { display: none; }
 
-    .video-container {
+    #verdict {
+      max-width: 1100px;
+      margin: 0 auto 0.8em;
+      padding: 0.8em 1em;
+      border-radius: 8px;
+      font-size: 1.25em;
+      font-weight: 600;
+      background: #1e1e1e;
+      color: #bdbdbd;
+    }
+    #verdict.found { background: #7f1d1d; color: #fff; }
+    #verdict.clear { background: #14532d; color: #fff; }
+    #verdict.error { background: #78350f; color: #fff; }
+
+    .stage {
       position: relative;
       width: 100%;
-      max-width: 3840px; /* Allow 4K width */
+      max-width: 1100px;
       margin: 0 auto;
+      background: #000;
+      border-radius: 8px;
+      overflow: hidden;
+      min-height: 200px;
     }
+    .stage video, .stage img { display: block; width: 100%; height: auto; }
+    .stage canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; }
+    .hidden { display: none !important; }
+    #placeholder { color: #777; padding: 5em 1em; }
 
-    video, canvas {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: auto;
-    }
-
-    #results {
-      white-space: pre-wrap;
-      text-align: left;
-      margin-top: 1em;
-      background: #1e1e1e;
-      padding: 1em;
-      border-radius: 5px;
-    }
+    #status { color: #9a9a9a; font-size: 0.85em; margin-top: 0.7em; min-height: 1.2em; }
   </style>
 </head>
 <body>
-  <h2>YOLOv5 Pollen Detection</h2>
+  <h1>Pollen Sac Detection</h1>
+  <p class="sub">Finds male pollen sacs on cannabis plants. Works best within about a metre of the plant.</p>
 
-  <button onclick="toggleStream()">
-    <span id="streamBtnText">Start Streaming</span>
-  </button>
-
-  <div class="video-container">
-    <video id="video" autoplay playsinline muted></video>
-    <canvas id="canvas"></canvas>
+  <div class="controls">
+    <button id="liveBtn">Start live camera</button>
+    <label class="file-btn">Check a photo
+      <input id="fileInput" type="file" accept="image/*" />
+    </label>
   </div>
 
-  <div id="results"></div>
+  <div id="verdict">Start the camera or choose a photo.</div>
+
+  <div class="stage">
+    <div id="placeholder">Nothing to show yet</div>
+    <video id="video" class="hidden" autoplay playsinline muted></video>
+    <img id="photo" class="hidden" alt="Photo being checked" />
+    <canvas id="overlay"></canvas>
+  </div>
+
+  <div id="status"></div>
 
   <script>
-    const wsUrl = "wss://14ac704c0247.ngrok-free.app/ws";
+    // Talk to whichever server delivered this page, so no address needs editing.
+    const wsUrl = (location.protocol === "https:" ? "wss://" : "ws://") + location.host + "/ws";
+    const MIN_GAP_MS = 500;        // shortest pause between live frames
+    const REPLY_TIMEOUT_MS = 60000;
+
     const video = document.getElementById("video");
-    const canvas = document.getElementById("canvas");
-    const ctx = canvas.getContext("2d");
-    const resultsBox = document.getElementById("results");
+    const photo = document.getElementById("photo");
+    const overlay = document.getElementById("overlay");
+    const octx = overlay.getContext("2d");
+    const placeholder = document.getElementById("placeholder");
+    const verdict = document.getElementById("verdict");
+    const statusBox = document.getElementById("status");
+    const liveBtn = document.getElementById("liveBtn");
+    const fileInput = document.getElementById("fileInput");
+    const grab = document.createElement("canvas");   // off-screen, for capturing frames
 
     let socket = null;
     let streaming = false;
-    let interval;
+    let waiting = false;
+    let sentAt = 0;
+    let timer = null;
 
-    async function toggleStream() {
-      if (streaming) {
-        stopStream();
-        return;
-      }
-
-      try {
-        const stream = await navigator.mediaDevices.getUserMedia({
-          video: {
-            facingMode: { exact: "environment" },
-            width: { ideal: 3840 },
-            height: { ideal: 2160 }
-          }
-        });
-
-        video.srcObject = stream;
-        streaming = true;
-        document.getElementById("streamBtnText").textContent = "Stop Streaming";
-
-        socket = new WebSocket(wsUrl);
-        socket.binaryType = "arraybuffer";
-
-        socket.onmessage = (event) => {
-          const json = JSON.parse(event.data);
-          resultsBox.textContent = JSON.stringify(json, null, 2);
-          drawDetections(json.detections);
-        };
-
-        interval = setInterval(() => {
-          canvas.width = video.videoWidth;
-          canvas.height = video.videoHeight;
-          ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
-          canvas.toBlob(blob => {
-            if (socket.readyState === WebSocket.OPEN) {
-              blob.arrayBuffer().then(buffer => {
-                socket.send(buffer);
-              });
-            }
-          }, "image/jpeg", 0.9); // high quality JPEG
-        }, 5000); // every 5 seconds
-      } catch (err) {
-        alert("Camera access denied or 4K not supported.");
-        console.error(err);
-      }
+    function show(el) {
+      for (const e of [placeholder, video, photo]) e.classList.toggle("hidden", e !== el);
     }
 
-    function stopStream() {
-      clearInterval(interval);
-      const stream = video.srcObject;
-      stream.getTracks().forEach(track => track.stop());
-      video.srcObject = null;
-      streaming = false;
-      document.getElementById("streamBtnText").textContent = "Start Streaming";
-      if (socket) {
-        socket.close();
-        socket = null;
-      }
+    function setVerdict(text, cls) {
+      verdict.textContent = text;
+      verdict.className = cls || "";
     }
 
-    function drawDetections(detections) {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      ctx.lineWidth = 2;
-      ctx.font = "24px Arial";
-      ctx.strokeStyle = "#00FF00";
-      ctx.fillStyle = "#00FF00";
+    const STATUS_SUFFIX = () => "";
 
-      detections.forEach(det => {
-        const [x1, y1, x2, y2] = [det.xmin, det.ymin, det.xmax, det.ymax];
-        const label = det.name || det.class || "Object";
-        ctx.strokeRect(x1, y1, x2 - x1, y2 - y1);
-        ctx.fillText(label, x1 + 4, y1 + 24);
+    // Nearby boxes are merged into one group. Measured on the test photos: groups of two or more
+    // boxes were real 96-100% of the time, a lone low-confidence box only about half the time.
+    const CORE_CONF = 0.35;   // a detection this confident can start or form a cluster
+    function groupDetections(all) {
+      const detections = all.filter(d => d.confidence >= CORE_CONF);
+      const weak = all.filter(d => d.confidence < CORE_CONF);
+      const n = detections.length;
+      const parent = detections.map((_, i) => i);
+      const find = i => { while (parent[i] !== i) { parent[i] = parent[parent[i]]; i = parent[i]; } return i; };
+      const grown = detections.map(d => {
+        const m = Math.max(d.xmax - d.xmin, d.ymax - d.ymin);   // reach out one box-width each way
+        return [d.xmin - m, d.ymin - m, d.xmax + m, d.ymax + m];
+      });
+      for (let i = 0; i < n; i++) {
+        for (let j = i + 1; j < n; j++) {
+          const a = grown[i], b = grown[j];
+          if (a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3]) parent[find(i)] = find(j);
+        }
+      }
+      const byRoot = new Map();
+      detections.forEach((d, i) => {
+        const r = find(i);
+        if (!byRoot.has(r)) byRoot.set(r, { xmin: d.xmin, ymin: d.ymin, xmax: d.xmax, ymax: d.ymax, count: 0, top: 0, members: [] });
+        const g = byRoot.get(r);
+        g.xmin = Math.min(g.xmin, d.xmin); g.ymin = Math.min(g.ymin, d.ymin);
+        g.xmax = Math.max(g.xmax, d.xmax); g.ymax = Math.max(g.ymax, d.ymax);
+        g.count++; g.top = Math.max(g.top, d.confidence); g.members.push(d);
+      });
+      // A weaker detection right beside a confirmed cluster (two or more confident boxes) is
+      // usually a real sac the model was unsure of, so it joins that cluster.
+      const touches = (a, b) => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3];
+      const confirmed = [...byRoot.values()].filter(g => g.count >= 2);
+      confirmed.forEach(g => { g.core = g.members.map(d => grown[detections.indexOf(d)]); });
+      for (const d of weak) {
+        const m = Math.max(d.xmax - d.xmin, d.ymax - d.ymin);
+        const box = [d.xmin - m, d.ymin - m, d.xmax + m, d.ymax + m];
+        const g = confirmed.find(g => g.core.some(c => touches(c, box)));
+        if (!g) continue;
+        g.xmin = Math.min(g.xmin, d.xmin); g.ymin = Math.min(g.ymin, d.ymin);
+        g.xmax = Math.max(g.xmax, d.xmax); g.ymax = Math.max(g.ymax, d.ymax);
+        g.count++; g.members.push(d);
+      }
+      // Count each sac once: a box mostly covered by a more confident box is the same sac again.
+      const sameSac = (a, b) => {
+        const w = Math.min(a.xmax, b.xmax) - Math.max(a.xmin, b.xmin), h = Math.min(a.ymax, b.ymax) - Math.max(a.ymin, b.ymin);
+        if (w <= 0 || h <= 0) return false;
+        const small = Math.min((a.xmax - a.xmin) * (a.ymax - a.ymin), (b.xmax - b.xmin) * (b.ymax - b.ymin));
+        return w * h / small > 0.5;
+      };
+      for (const g of byRoot.values()) {
+        const kept = [];
+        g.members.sort((a, b) => b.confidence - a.confidence);
+        for (const d of g.members) if (!kept.some(k => sameSac(k, d))) kept.push(d);
+        g.members = kept;
+        g.count = kept.length;
+      }
+      const groups = [];
+      for (const g of byRoot.values()) {
+        if (g.count === 1 && g.top < 0.5) continue;        // lone weak box: too often a false alarm
+        g.strong = g.count >= 3 || g.top >= 0.6;
+        groups.push(g);
+      }
+      return groups;
+    }
+
+    function report(detections, width, height, ms) {
+      const groups = groupDetections(detections);
+      drawGroups(groups, width, height);
+      const strong = groups.filter(g => g.strong);
+      const sacs = list => list.reduce((s, g) => s + g.count, 0);
+      const plural = (k, word) => `${k} ${word}${k === 1 ? "" : "s"}`;
+      if (strong.length) {
+        const top = Math.max(...strong.map(g => g.top));
+        setVerdict(`Pollen detected: ${plural(sacs(strong), "sac")} in ${plural(strong.length, "cluster")} (most confident ${Math.round(top * 100)}%)`, "found");
+      } else if (groups.length) {
+        setVerdict(`Possible pollen, look closer: ${plural(groups.length, "spot")} marked`, "error");
+      } else {
+        setVerdict("No pollen sacs found", "clear");
+      }
+      statusBox.textContent = `Checked a ${width} x ${height} image in ${(ms / 1000).toFixed(1)} s` + STATUS_SUFFIX();
+    }
+
+    function drawGroups(groups, width, height) {
+      overlay.width = width;
+      overlay.height = height;
+      octx.clearRect(0, 0, width, height);
+      // Scale line and text size so boxes stay visible when a large image is shown small.
+      const scale = Math.max(1, width / Math.max(1, overlay.clientWidth));
+      const font = Math.round(14 * scale);
+      octx.font = `600 ${font}px system-ui, sans-serif`;
+      groups.forEach(g => {
+        const colour = g.strong ? "#ff3b30" : "#ffb020";
+        // The individual sacs, faintly, inside the group.
+        if (g.count > 1) {
+          octx.lineWidth = 1 * scale;
+          octx.strokeStyle = "rgba(255,255,255,0.55)";
+          g.members.forEach(d => octx.strokeRect(d.xmin, d.ymin, d.xmax - d.xmin, d.ymax - d.ymin));
+        }
+        const pad = 6 * scale;
+        const x = Math.max(0, g.xmin - pad), y = Math.max(0, g.ymin - pad);
+        const w = Math.min(width, g.xmax + pad) - x, h = Math.min(height, g.ymax + pad) - y;
+        octx.lineWidth = 3 * scale;
+        octx.strokeStyle = colour;
+        octx.strokeRect(x, y, w, h);
+        const label = g.strong ? `${g.count} sac${g.count === 1 ? "" : "s"} ${Math.round(g.top * 100)}%` : `possible ${Math.round(g.top * 100)}%`;
+        const tw = octx.measureText(label).width + 8 * scale;
+        const ty = y >= font + 6 * scale ? y - font - 6 * scale : y;
+        octx.fillStyle = colour;
+        octx.fillRect(x, ty, tw, font + 6 * scale);
+        octx.fillStyle = g.strong ? "#fff" : "#000";
+        octx.fillText(label, x + 4 * scale, ty + font);
       });
     }
+
+    function clearOverlay() {
+      octx.clearRect(0, 0, overlay.width, overlay.height);
+    }
+
+    // ---------- Live camera ----------
+    async function getCamera() {
+      const size = { width: { ideal: 3840 }, height: { ideal: 2160 } };
+      try {
+        return await navigator.mediaDevices.getUserMedia({ video: { facingMode: { exact: "environment" }, ...size } });
+      } catch (err) {
+        // No rear camera (laptop or desktop): use whatever camera there is.
+        return await navigator.mediaDevices.getUserMedia({ video: size });
+      }
+    }
+
+    async function startLive() {
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+        setVerdict("This browser will not share the camera here. Open the page over https, or use Check a photo.", "error");
+        return;
+      }
+      let stream;
+      try {
+        stream = await getCamera();
+      } catch (err) {
+        console.error(err);
+        setVerdict("Could not open the camera. Allow camera access, or use Check a photo.", "error");
+        return;
+      }
+      clearOverlay();
+      video.srcObject = stream;
+      show(video);
+      streaming = true;
+      liveBtn.textContent = "Stop live camera";
+      liveBtn.classList.add("active");
+      setVerdict("Connecting...", "");
+      connect();
+    }
+
+    function connect() {
+      socket = new WebSocket(wsUrl);
+      socket.binaryType = "arraybuffer";
+      socket.onopen = () => { setVerdict("Looking...", ""); waiting = false; sendFrame(); };
+      socket.onmessage = (event) => {
+        const json = JSON.parse(event.data);
+        waiting = false;
+        if (json.error) {
+          statusBox.textContent = json.error;
+        } else {
+          report(json.detections, grab.width, grab.height, performance.now() - sentAt);
+        }
+        if (streaming) timer = setTimeout(sendFrame, MIN_GAP_MS);
+      };
+      socket.onclose = () => {
+        if (!streaming) return;
+        setVerdict("Lost the connection to the server. Retrying...", "error");
+        timer = setTimeout(connect, 2000);
+      };
+    }
+
+    function sendFrame() {
+      if (!streaming || !socket || socket.readyState !== WebSocket.OPEN) return;
+      if (waiting && performance.now() - sentAt < REPLY_TIMEOUT_MS) return;
+      if (!video.videoWidth) { timer = setTimeout(sendFrame, 200); return; }
+      grab.width = video.videoWidth;
+      grab.height = video.videoHeight;
+      grab.getContext("2d").drawImage(video, 0, 0);
+      grab.toBlob(blob => {
+        if (!blob || !socket || socket.readyState !== WebSocket.OPEN) return;
+        waiting = true;
+        sentAt = performance.now();
+        socket.send(blob);
+      }, "image/jpeg", 0.9);
+    }
+
+    function stopLive() {
+      streaming = false;
+      clearTimeout(timer);
+      if (video.srcObject) video.srcObject.getTracks().forEach(track => track.stop());
+      video.srcObject = null;
+      if (socket) { socket.close(); socket = null; }
+      liveBtn.textContent = "Start live camera";
+      liveBtn.classList.remove("active");
+    }
+
+    liveBtn.addEventListener("click", () => {
+      if (streaming) {
+        stopLive();
+        clearOverlay();
+        show(placeholder);
+        setVerdict("Start the camera or choose a photo.", "");
+        statusBox.textContent = "";
+      } else {
+        startLive();
+      }
+    });
+
+    // ---------- Single photo ----------
+    fileInput.addEventListener("change", async () => {
+      const file = fileInput.files[0];
+      fileInput.value = "";
+      if (!file) return;
+      if (streaming) stopLive();
+      clearOverlay();
+      photo.src = URL.createObjectURL(file);
+      show(photo);
+      setVerdict("Checking the photo...", "");
+      statusBox.textContent = "";
+      const started = performance.now();
+      try {
+        await photo.decode();
+        const body = new FormData();
+        body.append("file", file);
+        const reply = await fetch("/frame", { method: "POST", body });
+        if (!reply.ok) throw new Error((await reply.json()).detail || reply.statusText);
+        const json = await reply.json();
+        report(json.detections, photo.naturalWidth, photo.naturalHeight, performance.now() - started);
+      } catch (err) {
+        console.error(err);
+        setVerdict("Could not check that photo: " + err.message, "error");
+      }
+    });
   </script>
 </body>
 </html>

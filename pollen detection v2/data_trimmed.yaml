@@ -1,0 +1,8 @@
+# For Ultralytics (YOLO11): paths are relative to this file. Same dataset as data.yaml, but training uses train_trimmed.txt:
+# every labeled image plus 1,000 randomly chosen background images (seed 0).
+train: train_trimmed.txt
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['pollen']

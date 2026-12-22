@@ -92,3 +92,7 @@ results = model.predict("photo.jpg", imgsz=1280, conf=0.35)
 ```
 
 The models were trained with [Ultralytics YOLO](https://github.com/ultralytics/ultralytics), which is licensed AGPL-3.0; the training data comes from a Roboflow dataset licensed CC BY 4.0.
+
+## Licence
+
+The code and trained models in this repository are released under the [GNU AGPL-3.0](LICENSE). The dataset labels come from a Roboflow dataset licensed CC BY 4.0.

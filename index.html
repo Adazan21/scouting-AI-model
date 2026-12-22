@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pollen Sac Detection - Demo</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      background-color: #121212;
+      color: #f0f0f0;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 1em;
+      text-align: center;
+    }
+
+    h1 { font-size: 1.4em; margin: 0.2em 0 0.1em; }
+    .sub { color: #9a9a9a; margin: 0 auto 1em; font-size: 0.9em; max-width: 640px; }
+
+    .controls { display: flex; gap: 0.6em; justify-content: center; flex-wrap: wrap; margin-bottom: 0.6em; }
+
+    button, .file-btn {
+      padding: 0.7em 1.2em;
+      font-size: 1em;
+      background-color: #2a2a2a;
+      color: #fff;
+      border: 1px solid #555;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button.active { background-color: #1b5e20; border-color: #2e7d32; }
+    button:disabled, .file-btn.disabled { opacity: 0.45; cursor: default; }
+    .file-btn input { display: none; }
+
+    .option { color: #bdbdbd; font-size: 0.9em; margin-bottom: 1em; display: block; }
+
+    #verdict {
+      max-width: 1100px;
+      margin: 0 auto 0.8em;
+      padding: 0.8em 1em;
+      border-radius: 8px;
+      font-size: 1.25em;
+      font-weight: 600;
+      background: #1e1e1e;
+      color: #bdbdbd;
+    }
+    #verdict.found { background: #7f1d1d; color: #fff; }
+    #verdict.clear { background: #14532d; color: #fff; }
+    #verdict.error { background: #78350f; color: #fff; }
+
+    .stage {
+      position: relative;
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      background: #000;
+      border-radius: 8px;
+      overflow: hidden;
+      min-height: 200px;
+    }
+    .stage video, .stage img { display: block; width: 100%; height: auto; }
+    .stage canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; }
+    .hidden { display: none !important; }
+    #placeholder { color: #777; padding: 5em 1em; }
+
+    #status { color: #9a9a9a; font-size: 0.85em; margin-top: 0.7em; min-height: 1.2em; }
+    .note { color: #777; font-size: 0.8em; max-width: 640px; margin: 1.5em auto 0; }
+  </style>
+</head>
+<body>
+  <h1>Pollen Sac Detection</h1>
+  <p class="sub">Finds male pollen sacs on cannabis plants. Works best within about a metre of the plant.
+    Photos are checked on this device and are never uploaded.</p>
+
+  <div class="controls">
+    <button id="liveBtn" disabled>Start live camera</button>
+    <label class="file-btn disabled" id="fileLabel">Check a photo
+      <input id="fileInput" type="file" accept="image/*" disabled />
+    </label>
+  </div>
+  <label class="option"><input type="checkbox" id="thorough" /> Thorough check of large photos (slower)</label>
+
+  <div id="verdict">Loading the detector...</div>
+
+  <div class="stage">
+    <div id="placeholder">Nothing to show yet</div>
+    <video id="video" class="hidden" autoplay playsinline muted></video>
+    <img id="photo" class="hidden" alt="Photo being checked" />
+    <canvas id="overlay"></canvas>
+  </div>
+
+  <div id="status"></div>
+  <p class="note">Early test version. It can miss sacs that are small or far away, and can occasionally mark
+    something that is not a pollen sac. Check the plant yourself before acting on a result.</p>
+
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/ort.webgpu.min.js"></script>
+  <script>
+    const MODEL_URL = "pollen.onnx";
+    const MODEL_CACHE = "pollen-model-v2";
+    const TILE = 1280;          // the model looks at 1280 x 1280 pieces
+    const OVERLAP = 0.2;
+    const CONF = 0.2;     // lowest confidence kept; boxes under 0.35 only count beside a confirmed cluster
+    const MERGE_IOU = 0.5;
+    const PHOTO_MAX_SIDE = 2560; // larger photos are shrunk to this unless "Thorough" is ticked
+    const LIVE_MAX_SIDE = 1920;
+
+    const video = document.getElementById("video");
+    const photo = document.getElementById("photo");
+    const overlay = document.getElementById("overlay");
+    const octx = overlay.getContext("2d");
+    const placeholder = document.getElementById("placeholder");
+    const verdict = document.getElementById("verdict");
+    const statusBox = document.getElementById("status");
+    const liveBtn = document.getElementById("liveBtn");
+    const fileInput = document.getElementById("fileInput");
+    const fileLabel = document.getElementById("fileLabel");
+    const thorough = document.getElementById("thorough");
+
+    const scaled = document.createElement("canvas");  // the image at working size
+    const tileCanvas = document.createElement("canvas");
+    tileCanvas.width = tileCanvas.height = TILE;
+    const tctx = tileCanvas.getContext("2d", { willReadFrequently: true });
+
+    let session = null;
+    let engine = "";
+    let streaming = false;
+    let busy = false;
+
+    function show(el) {
+      for (const e of [placeholder, video, photo]) e.classList.toggle("hidden", e !== el);
+    }
+
+    function setVerdict(text, cls) {
+      verdict.textContent = text;
+      verdict.className = cls || "";
+    }
+
+    // ---------- Loading the detector ----------
+    async function fetchModel() {
+      let cache = null;
+      try { cache = await caches.open(MODEL_CACHE); } catch (e) { /* private browsing: just download */ }
+      if (cache) {
+        const hit = await cache.match(MODEL_URL);
+        if (hit) return await hit.arrayBuffer();
+      }
+      const reply = await fetch(MODEL_URL);
+      if (!reply.ok) throw new Error("the detector file could not be downloaded (" + reply.status + ")");
+      const total = Number(reply.headers.get("Content-Length")) || 0;
+      const reader = reply.body.getReader();
+      const parts = [];
+      let got = 0;
+      for (;;) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        parts.push(value);
+        got += value.length;
+        setVerdict(total ? `Loading the detector... ${Math.round(100 * got / total)}%`
+                         : `Loading the detector... ${(got / 1e6).toFixed(0)} MB`);
+      }
+      const bytes = new Uint8Array(got);
+      let at = 0;
+      for (const p of parts) { bytes.set(p, at); at += p.length; }
+      if (cache) {
+        try { await cache.put(MODEL_URL, new Response(bytes, { headers: { "Content-Type": "application/octet-stream" } })); }
+        catch (e) { /* storage full: carry on without caching */ }
+      }
+      return bytes.buffer;
+    }
+
+    async function loadDetector() {
+      try {
+        ort.env.wasm.wasmPaths = "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/";
+        const bytes = await fetchModel();
+        setVerdict("Starting the detector...");
+        // Use the device's graphics chip when the browser allows it; otherwise the slower built-in path.
+        if (navigator.gpu) {
+          try {
+            session = await ort.InferenceSession.create(bytes.slice(0), { executionProviders: ["webgpu"] });
+            engine = "graphics chip";
+          } catch (e) { console.warn("WebGPU not usable, falling back", e); }
+        }
+        if (!session) {
+          session = await ort.InferenceSession.create(bytes, { executionProviders: ["wasm"] });
+          engine = "processor";
+        }
+        liveBtn.disabled = false;
+        fileInput.disabled = false;
+        fileLabel.classList.remove("disabled");
+        setVerdict("Ready. Start the camera or choose a photo.");
+        statusBox.textContent = "Detector running on this device's " + engine;
+      } catch (err) {
+        console.error(err);
+        setVerdict("The detector could not start: " + err.message, "error");
+      }
+    }
+
+    // ---------- Detection ----------
+    function tileStarts(length) {
+      if (length <= TILE) return [0];
+      const step = Math.floor(TILE * (1 - OVERLAP));
+      const starts = [];
+      for (let s = 0; s < length - TILE; s += step) starts.push(s);
+      starts.push(length - TILE);
+      return starts;
+    }
+
+    function iou(a, b) {
+      const x1 = Math.max(a.xmin, b.xmin), y1 = Math.max(a.ymin, b.ymin);
+      const x2 = Math.min(a.xmax, b.xmax), y2 = Math.min(a.ymax, b.ymax);
+      const inter = Math.max(0, x2 - x1) * Math.max(0, y2 - y1);
+      const areaA = (a.xmax - a.xmin) * (a.ymax - a.ymin), areaB = (b.xmax - b.xmin) * (b.ymax - b.ymin);
+      return inter / (areaA + areaB - inter + 1e-9);
+    }
+
+    function mergeBoxes(boxes) {
+      boxes.sort((a, b) => b.confidence - a.confidence);
+      const kept = [];
+      for (const b of boxes) {
+        if (!kept.some(k => iou(k, b) > MERGE_IOU)) kept.push(b);
+      }
+      return kept;
+    }
+
+    // source: an image or video element; maxSide: shrink larger pictures to this (0 = keep full detail).
+    async function detect(source, srcW, srcH, maxSide, onProgress) {
+      const long = Math.max(srcW, srcH);
+      let target = maxSide ? Math.min(long, maxSide) : long;
+      target = Math.max(target, TILE);   // small pictures are enlarged, as during training
+      const scale = target / long;
+      const W = Math.round(srcW * scale), H = Math.round(srcH * scale);
+      scaled.width = W;
+      scaled.height = H;
+      scaled.getContext("2d").drawImage(source, 0, 0, W, H);
+
+      const xs = tileStarts(W), ys = tileStarts(H);
+      const total = xs.length * ys.length;
+      const area = TILE * TILE;
+      const input = new Float32Array(3 * area);
+      const found = [];
+      let done = 0;
+      for (const y of ys) {
+        for (const x of xs) {
+          const tw = Math.min(TILE, W - x), th = Math.min(TILE, H - y);
+          tctx.fillStyle = "rgb(114,114,114)";
+          tctx.fillRect(0, 0, TILE, TILE);
+          tctx.drawImage(scaled, x, y, tw, th, 0, 0, tw, th);
+          const px = tctx.getImageData(0, 0, TILE, TILE).data;
+          for (let i = 0, p = 0; i < area; i++, p += 4) {
+            input[i] = px[p] / 255;
+            input[area + i] = px[p + 1] / 255;
+            input[2 * area + i] = px[p + 2] / 255;
+          }
+          const feeds = {};
+          feeds[session.inputNames[0]] = new ort.Tensor("float32", input, [1, 3, TILE, TILE]);
+          const out = (await session.run(feeds))[session.outputNames[0]];
+          // Output is [1, 4 + classes, N]: centre x, centre y, width, height, then one score per class.
+          const rows = out.dims[1], n = out.dims[2], d = out.data;
+          for (let i = 0; i < n; i++) {
+            let score = 0;
+            for (let c = 4; c < rows; c++) score = Math.max(score, d[c * n + i]);
+            if (score < CONF) continue;
+            const cx = d[i], cy = d[n + i], w = d[2 * n + i], h = d[3 * n + i];
+            found.push({
+              xmin: (cx - w / 2 + x) / scale, ymin: (cy - h / 2 + y) / scale,
+              xmax: (cx + w / 2 + x) / scale, ymax: (cy + h / 2 + y) / scale,
+              confidence: score,
+            });
+          }
+          done++;
+          if (onProgress) onProgress(done, total);
+        }
+      }
+      return mergeBoxes(found);
+    }
+
+    const STATUS_SUFFIX = () => ` on this device's ${engine}`;
+
+    // Nearby boxes are merged into one group. Measured on the test photos: groups of two or more
+    // boxes were real 96-100% of the time, a lone low-confidence box only about half the time.
+    const CORE_CONF = 0.35;   // a detection this confident can start or form a cluster
+    function groupDetections(all) {
+      const detections = all.filter(d => d.confidence >= CORE_CONF);
+      const weak = all.filter(d => d.confidence < CORE_CONF);
+      const n = detections.length;
+      const parent = detections.map((_, i) => i);
+      const find = i => { while (parent[i] !== i) { parent[i] = parent[parent[i]]; i = parent[i]; } return i; };
+      const grown = detections.map(d => {
+        const m = Math.max(d.xmax - d.xmin, d.ymax - d.ymin);   // reach out one box-width each way
+        return [d.xmin - m, d.ymin - m, d.xmax + m, d.ymax + m];
+      });
+      for (let i = 0; i < n; i++) {
+        for (let j = i + 1; j < n; j++) {
+          const a = grown[i], b = grown[j];
+          if (a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3]) parent[find(i)] = find(j);
+        }
+      }
+      const byRoot = new Map();
+      detections.forEach((d, i) => {
+        const r = find(i);
+        if (!byRoot.has(r)) byRoot.set(r, { xmin: d.xmin, ymin: d.ymin, xmax: d.xmax, ymax: d.ymax, count: 0, top: 0, members: [] });
+        const g = byRoot.get(r);
+        g.xmin = Math.min(g.xmin, d.xmin); g.ymin = Math.min(g.ymin, d.ymin);
+        g.xmax = Math.max(g.xmax, d.xmax); g.ymax = Math.max(g.ymax, d.ymax);
+        g.count++; g.top = Math.max(g.top, d.confidence); g.members.push(d);
+      });
+      // A weaker detection right beside a confirmed cluster (two or more confident boxes) is
+      // usually a real sac the model was unsure of, so it joins that cluster.
+      const touches = (a, b) => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3];
+      const confirmed = [...byRoot.values()].filter(g => g.count >= 2);
+      confirmed.forEach(g => { g.core = g.members.map(d => grown[detections.indexOf(d)]); });
+      for (const d of weak) {
+        const m = Math.max(d.xmax - d.xmin, d.ymax - d.ymin);
+        const box = [d.xmin - m, d.ymin - m, d.xmax + m, d.ymax + m];
+        const g = confirmed.find(g => g.core.some(c => touches(c, box)));
+        if (!g) continue;
+        g.xmin = Math.min(g.xmin, d.xmin); g.ymin = Math.min(g.ymin, d.ymin);
+        g.xmax = Math.max(g.xmax, d.xmax); g.ymax = Math.max(g.ymax, d.ymax);
+        g.count++; g.members.push(d);
+      }
+      // Count each sac once: a box mostly covered by a more confident box is the same sac again.
+      const sameSac = (a, b) => {
+        const w = Math.min(a.xmax, b.xmax) - Math.max(a.xmin, b.xmin), h = Math.min(a.ymax, b.ymax) - Math.max(a.ymin, b.ymin);
+        if (w <= 0 || h <= 0) return false;
+        const small = Math.min((a.xmax - a.xmin) * (a.ymax - a.ymin), (b.xmax - b.xmin) * (b.ymax - b.ymin));
+        return w * h / small > 0.5;
+      };
+      for (const g of byRoot.values()) {
+        const kept = [];
+        g.members.sort((a, b) => b.confidence - a.confidence);
+        for (const d of g.members) if (!kept.some(k => sameSac(k, d))) kept.push(d);
+        g.members = kept;
+        g.count = kept.length;
+      }
+      const groups = [];
+      for (const g of byRoot.values()) {
+        if (g.count === 1 && g.top < 0.5) continue;        // lone weak box: too often a false alarm
+        g.strong = g.count >= 3 || g.top >= 0.6;
+        groups.push(g);
+      }
+      return groups;
+    }
+
+    function report(detections, width, height, ms) {
+      const groups = groupDetections(detections);
+      drawGroups(groups, width, height);
+      const strong = groups.filter(g => g.strong);
+      const sacs = list => list.reduce((s, g) => s + g.count, 0);
+      const plural = (k, word) => `${k} ${word}${k === 1 ? "" : "s"}`;
+      if (strong.length) {
+        const top = Math.max(...strong.map(g => g.top));
+        setVerdict(`Pollen detected: ${plural(sacs(strong), "sac")} in ${plural(strong.length, "cluster")} (most confident ${Math.round(top * 100)}%)`, "found");
+      } else if (groups.length) {
+        setVerdict(`Possible pollen, look closer: ${plural(groups.length, "spot")} marked`, "error");
+      } else {
+        setVerdict("No pollen sacs found", "clear");
+      }
+      statusBox.textContent = `Checked a ${width} x ${height} image in ${(ms / 1000).toFixed(1)} s` + STATUS_SUFFIX();
+    }
+
+    function drawGroups(groups, width, height) {
+      overlay.width = width;
+      overlay.height = height;
+      octx.clearRect(0, 0, width, height);
+      // Scale line and text size so boxes stay visible when a large image is shown small.
+      const scale = Math.max(1, width / Math.max(1, overlay.clientWidth));
+      const font = Math.round(14 * scale);
+      octx.font = `600 ${font}px system-ui, sans-serif`;
+      groups.forEach(g => {
+        const colour = g.strong ? "#ff3b30" : "#ffb020";
+        // The individual sacs, faintly, inside the group.
+        if (g.count > 1) {
+          octx.lineWidth = 1 * scale;
+          octx.strokeStyle = "rgba(255,255,255,0.55)";
+          g.members.forEach(d => octx.strokeRect(d.xmin, d.ymin, d.xmax - d.xmin, d.ymax - d.ymin));
+        }
+        const pad = 6 * scale;
+        const x = Math.max(0, g.xmin - pad), y = Math.max(0, g.ymin - pad);
+        const w = Math.min(width, g.xmax + pad) - x, h = Math.min(height, g.ymax + pad) - y;
+        octx.lineWidth = 3 * scale;
+        octx.strokeStyle = colour;
+        octx.strokeRect(x, y, w, h);
+        const label = g.strong ? `${g.count} sac${g.count === 1 ? "" : "s"} ${Math.round(g.top * 100)}%` : `possible ${Math.round(g.top * 100)}%`;
+        const tw = octx.measureText(label).width + 8 * scale;
+        const ty = y >= font + 6 * scale ? y - font - 6 * scale : y;
+        octx.fillStyle = colour;
+        octx.fillRect(x, ty, tw, font + 6 * scale);
+        octx.fillStyle = g.strong ? "#fff" : "#000";
+        octx.fillText(label, x + 4 * scale, ty + font);
+      });
+    }
+
+    function clearOverlay() {
+      octx.clearRect(0, 0, overlay.width, overlay.height);
+    }
+
+    // ---------- Live camera ----------
+    async function getCamera() {
+      const size = { width: { ideal: 1920 }, height: { ideal: 1080 } };
+      try {
+        return await navigator.mediaDevices.getUserMedia({ video: { facingMode: { exact: "environment" }, ...size } });
+      } catch (err) {
+        // No rear camera (laptop or desktop): use whatever camera there is.
+        return await navigator.mediaDevices.getUserMedia({ video: size });
+      }
+    }
+
+    async function startLive() {
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+        setVerdict("This browser will not share the camera here. Use Check a photo instead.", "error");
+        return;
+      }
+      let stream;
+      try {
+        stream = await getCamera();
+      } catch (err) {
+        console.error(err);
+        setVerdict("Could not open the camera. Allow camera access, or use Check a photo.", "error");
+        return;
+      }
+      clearOverlay();
+      video.srcObject = stream;
+      show(video);
+      streaming = true;
+      liveBtn.textContent = "Stop live camera";
+      liveBtn.classList.add("active");
+      setVerdict("Looking...");
+      liveLoop();
+    }
+
+    async function liveLoop() {
+      while (streaming) {
+        if (!video.videoWidth || busy) { await new Promise(r => setTimeout(r, 200)); continue; }
+        busy = true;
+        const started = performance.now();
+        try {
+          const w = video.videoWidth, h = video.videoHeight;
+          const detections = await detect(video, w, h, LIVE_MAX_SIDE);
+          if (streaming) report(detections, w, h, performance.now() - started);
+        } catch (err) {
+          console.error(err);
+          setVerdict("The detector stopped: " + err.message, "error");
+          stopLive();
+        }
+        busy = false;
+        await new Promise(r => setTimeout(r, 100));
+      }
+    }
+
+    function stopLive() {
+      streaming = false;
+      if (video.srcObject) video.srcObject.getTracks().forEach(track => track.stop());
+      video.srcObject = null;
+      liveBtn.textContent = "Start live camera";
+      liveBtn.classList.remove("active");
+    }
+
+    liveBtn.addEventListener("click", () => {
+      if (streaming) {
+        stopLive();
+        clearOverlay();
+        show(placeholder);
+        setVerdict("Ready. Start the camera or choose a photo.");
+        statusBox.textContent = "";
+      } else {
+        startLive();
+      }
+    });
+
+    // ---------- Single photo ----------
+    fileInput.addEventListener("change", async () => {
+      const file = fileInput.files[0];
+      fileInput.value = "";
+      if (!file) return;
+      if (streaming) stopLive();
+      while (busy) await new Promise(r => setTimeout(r, 100));
+      busy = true;
+      clearOverlay();
+      photo.src = URL.createObjectURL(file);
+      show(photo);
+      setVerdict("Checking the photo...");
+      statusBox.textContent = "";
+      const started = performance.now();
+      try {
+        await photo.decode();
+        const w = photo.naturalWidth, h = photo.naturalHeight;
+        const detections = await detect(photo, w, h, thorough.checked ? 0 : PHOTO_MAX_SIDE, (done, total) => {
+          if (total > 1) setVerdict(`Checking the photo... part ${done} of ${total}`);
+        });
+        report(detections, w, h, performance.now() - started);
+      } catch (err) {
+        console.error(err);
+        setVerdict("Could not check that photo: " + err.message, "error");
+      }
+      busy = false;
+    });
+
+    loadDetector();
+  </script>
+</body>
+</html>

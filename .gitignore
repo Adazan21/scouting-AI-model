@@ -30,3 +30,23 @@ desktop.ini
 
 # Trained models that are shared on purpose
 !models/*.pt
+
+# Working files from the label review and data building (regenerable or scratch)
+tmp/
+**/tmp/
+label_audit/dupes/cache/
+label_audit/photo_review/tmp_*/
+scans/
+*.jsonl
+_listing.json
+*.log
+# Generated training sets (rebuild with scripts/make_*.py, tile_field_set.py, build_v6.py)
+pollen detection v6/field/
+pollen detection v6/field_tiles/
+pollen detection v6/pasted/
+pollen detection v6/far/
+pollen detection v6/neg2/
+pollen detection v6/real/train/
+web_cannabis/final/
+web_cannabis/held_out/
+web_cannabis/train_images/

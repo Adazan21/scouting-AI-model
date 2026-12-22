@@ -1,0 +1,11 @@
+file,n_clusters,confidence(high/medium/low),note
+inaturalist_232181463.jpg,3,high,"Close-up: top bunch of closed sacs plus two nodes of open flowers; all clear"
+inaturalist_250230482.jpg,11,low,"Sacs only ~5-7 px; boxed pale bunches at nodes on two stems; skipped a cream spiky head at x700-735 y520-540 (looks like the prickly weed) and several unresolvable specks; likely incomplete"
+inaturalist_255243632.jpg,17,high,"Clusters along main stem; last two boxes (lower stem, y>890) are blurry/partly hidden = medium; inflated brown pods lower right are another plant, skipped"
+inaturalist_256299186.jpg,7,medium,"Small early sacs in axils of upper stem; boxes 6-7 are lone sacs; lower stem (y>720) not resolvable"
+inaturalist_303155445.jpg,44,medium,"Whole plant, many small clusters; main stem and side branches boxed per node; sunlit/low clusters (last ~6 boxes) less certain; some tiny clusters probably missed"
+inaturalist_303155479.jpg,13,high,"Macro; in-focus clusters boxed, incl. dark-green sacs at left edge; out-of-focus background clusters (right, bottom) skipped"
+inaturalist_306369363.jpg,12,medium,"Cream male sprays top-left, right of centre, lower right; wispy clusters at centre-left and centre (x460-516 y310-346) look female/unclear, skipped"
+inaturalist_310228638.jpg,2,medium,"Only sacs are at far left edge (x0-18), cut off by frame; main plant vegetative"
+inaturalist_310228641.jpg,11,high,"Diagonal male inflorescence; last two boxes are out-of-focus sacs (medium)"
+inaturalist_390782167.jpg,13,medium,"Dense yellow panicles boxed as masses/branches (right plant, bottom-centre plant, small ones between); skipped tan dried panicles bottom-left (x0-110 y760-1000, may be dock or spent male) and pale spike at x355-372 y455-545"

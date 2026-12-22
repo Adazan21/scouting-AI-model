@@ -1,0 +1,13 @@
+id,verdict,note
+L0001,keep_label,label spans the whole node cluster on both sides of the stem; prediction covers only the left half
+L0002,keep_label,label is the lower-left sub-cluster; prediction merges it with the separately labelled upper-right sub-cluster
+L0003,keep_label,label is the upper-right sub-cluster; prediction merges it with the separately labelled lower-left sub-cluster
+L0004,keep_label,young sac at node; label fits the body; prediction wider and takes in the stipule beside it
+L0005,keep_label,macro of an opening flower; label covers the whole flower; prediction is only one part inside it
+L0006,keep_label,label is the two left sacs; prediction merges them with the separately labelled third sac
+L0007,keep_label,hairy macro sac; label covers the whole sac; prediction only its upper-right part
+L0008,use_prediction,label takes in bract leaves and stem around one hanging sac; prediction is tight on that sac
+L0009,unclear,different objects: label is the left sac drawn loosely over its neighbour; prediction duplicates the adjacent green-labelled right sac
+L0010,keep_label,label tight on the sac body; prediction looser with withered parts around it; blurred
+L0011,keep_label,label is the upper-right sub-cluster; prediction merges it with the separately labelled lower-left sub-cluster
+L0012,keep_label,same photo as L0011 in another split; prediction merges two labelled sub-clusters

@@ -1,0 +1,11 @@
+file,n_clusters,confidence,note
+inaturalist_521868755.jpg,37,medium,"Many small pale panicles on several stems; spikes boxed in segments; a few greenish tops and far-right faint clusters skipped; pinkish spent spike lower-left included"
+inaturalist_536467271.jpg,18,high,"Silhouette; one box per node bunch along the stem and side branches; bottom-edge clusters truncated by frame"
+inaturalist_536467273.jpg,35,medium,"Silhouette; upper stem clear; mid-stem clusters overlap heavily so splits are arbitrary; 5 blurred lower/far-right boxes are low confidence"
+inaturalist_540288465.jpg,6,high,"Sharp macro; bunches merged per node (box 3 and 6 include blurred sacs behind)"
+inaturalist_540289477.jpg,24,medium,"Sharp bunches clear; boxes 7 and 10 are immature bud clusters; blurred panicles at bottom (22,23,24) low confidence; very blurred right-bottom skipped"
+inaturalist_560423619.jpg,11,medium,"Two central panicles clear; boxes 9-11 are blurred background panicles top-left; box 8 a few open flowers (low)"
+inaturalist_560423665.jpg,17,medium,"Upper-left and stem bunches clear; boxes 14-17 blurred panicles on the left (low); far top corners and bottom blur skipped"
+inaturalist_565970021.jpg,2,high,"Central sacs+open flowers as one cluster; spent flower by thumb; hairy left tip not boxed (not recognisable as sacs)"
+inaturalist_655183471.jpg,16,medium,"Main spike split per side cluster; other spikes one box each; boxes 14-16 blurred background spikes"
+inaturalist_685242039.jpg,28,low,"Tiny sacs in a hedge; only the clearer loose clusters boxed, many more faint ones likely missed; cluster boundaries approximate"

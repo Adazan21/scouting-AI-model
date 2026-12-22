@@ -1,0 +1,90 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_31373134,unclear,1,not_sac,coverage=none; no boxed sacs. Many small yellow ring-shaped structures at the nodes and on leaves near the stem (review x 550-900 y 450-800) may be open or shed male flowers or leaf spots; too low resolution to tell; do not use as negative; grass spikelet
+inat_31373134,unclear,2,not_sac,grass spikelet
+inat_31373134,unclear,3,not_sac,grass spikelet
+inat_31373134,unclear,4,not_sac,grass spikelet
+inat_31373134,unclear,5,not_sac,grass spikelet
+inat_31373134,unclear,6,not_sac,leaf of another plant
+inat_31373134,unclear,7,not_sac,grass and background
+inat_31373134,unclear,8,not_sac,grass spikelet
+inat_31373136,unclear,1,not_sac,coverage=none; same plant as inat_31373134: yellow ring-shaped structures at nodes and on leaves (review x 450-850 y 480-950) may be open or shed male flowers or leaf spots; too low resolution to tell; do not use as negative; grass spikelet
+inat_31373136,unclear,2,not_sac,round leaf of another plant
+inat_31373136,unclear,3,not_sac,grass spikelet
+inat_31373136,unclear,4,not_sac,grass spikelet
+inat_24924087,female_or_no_sacs,1,not_sac,coverage=none; female top with white pistils; female bract tip with hair
+inat_10623165,female_or_no_sacs,,,coverage=none; female top with white pistils
+inat_1111443,female_or_no_sacs,1,not_sac,coverage=none; female flowering tops seen from a distance; blurred leaf tip
+inat_772620236,female_or_no_sacs,1,not_sac,coverage=none; dead dry seeded female plant; blurred dry debris
+inat_772620237,female_or_no_sacs,1,not_sac,coverage=none; dead dry seeded female plant; dry bract or leaf fragment
+inat_772620237,female_or_no_sacs,2,not_sac,dry stem and leaf
+inat_772620237,female_or_no_sacs,3,not_sac,blurred background
+inat_772620237,female_or_no_sacs,4,not_sac,dry stem
+inat_772620237,female_or_no_sacs,5,not_sac,dry debris
+inat_772620237,female_or_no_sacs,6,not_sac,dry twigs
+inat_772620237,female_or_no_sacs,7,not_sac,dry leaf
+inat_772620237,female_or_no_sacs,8,not_sac,dry seed head
+inat_772620237,female_or_no_sacs,9,not_sac,dry stem
+inat_767168064,male_sacs_visible,1,not_sac,coverage=none; backlit silhouette photo; male buds on stalks visible as silhouettes at nodes; missed: x 400-470 y 410-480 (~5 sacs); x 200-260 y 780-860 (~5 sacs incl. one open flower); x 420-470 y 140-190 (~3 sacs); background gap between stems
+inat_767168064,male_sacs_visible,2,not_sac,background gap by grass
+inat_767168064,male_sacs_visible,3,not_sac,background gap
+inat_767168064,male_sacs_visible,4,not_sac,background gap
+inat_767168064,male_sacs_visible,5,not_sac,background gap
+inat_765592898,female_or_no_sacs,1,not_sac,coverage=none; wilted seeded female plant at night; wilted leaf
+inat_765592898,female_or_no_sacs,2,not_sac,wilted leaf
+inat_765592898,female_or_no_sacs,3,not_sac,female seed head
+inat_765592898,female_or_no_sacs,4,not_sac,wilted leaf
+inat_765592898,female_or_no_sacs,5,not_sac,female seed head
+inat_765592898,female_or_no_sacs,6,not_sac,wilted leaf
+inat_765592898,female_or_no_sacs,7,not_sac,wilted leaf
+inat_765592898,female_or_no_sacs,8,not_sac,female seed head
+inat_765592898,female_or_no_sacs,9,not_sac,female seed head
+inat_765592898,female_or_no_sacs,10,not_sac,bicycle part
+inat_765592898,female_or_no_sacs,11,not_sac,female seed head
+inat_765592921,female_or_no_sacs,1,not_sac,coverage=none; wilted female plant with hairy buds at night; wilted leaf
+inat_765592921,female_or_no_sacs,2,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,3,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,4,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,5,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,6,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,7,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,8,not_sac,female bud with hairs
+inat_765592921,female_or_no_sacs,9,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,10,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,11,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,12,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,13,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,14,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,15,not_sac,curled wilted leaves
+inat_765592921,female_or_no_sacs,16,not_sac,female bud tip at branch end
+inat_765592921,female_or_no_sacs,17,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,18,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,19,not_sac,wilted leaf base
+inat_765592921,female_or_no_sacs,20,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,21,not_sac,dead leaf or capsule of another plant (vine)
+inat_765592921,female_or_no_sacs,22,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,23,not_sac,female bud with hairs
+inat_765592921,female_or_no_sacs,24,not_sac,female bud with hairs
+inat_765592921,female_or_no_sacs,25,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,26,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,27,not_sac,dead leaf or capsule of another plant (vine)
+inat_765592921,female_or_no_sacs,28,not_sac,female bud with hairs
+inat_765592921,female_or_no_sacs,29,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,30,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,31,not_sac,female bud with hairs
+inat_765592921,female_or_no_sacs,32,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,33,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,34,not_sac,female bud with hairs
+inat_765592921,female_or_no_sacs,35,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,36,not_sac,female bud with hairs
+inat_765592921,female_or_no_sacs,37,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,38,not_sac,female bud with hairs
+inat_765592921,female_or_no_sacs,39,not_sac,dead leaf or capsule of another plant (vine)
+inat_765592921,female_or_no_sacs,40,not_sac,dead leaf or capsule of another plant (vine)
+inat_765592921,female_or_no_sacs,41,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,42,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,43,not_sac,female bud with hairs
+inat_765592921,female_or_no_sacs,44,not_sac,wilted leaf
+inat_765592921,female_or_no_sacs,45,not_sac,female bud with hairs
+inat_765592921,female_or_no_sacs,46,not_sac,female bud with hairs
+inat_765592921,female_or_no_sacs,47,not_sac,female bud with hairs
+inat_765592921,female_or_no_sacs,48,not_sac,dead leaf or capsule of another plant (vine)

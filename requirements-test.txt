@@ -1,0 +1,11 @@
+# What the tests in tests/ need (python tests/run_all.py). No torch and no ultralytics:
+# the tests use a stand-in detector, so they run on any machine without a GPU or the model.
+# tests/test_rules_parity.py also needs Node.js (`node`) on PATH; it is skipped without it.
+numpy                    # server/server.py, scripts/scan_folder.py, scripts/scan_video.py
+opencv-python-headless   # cv2: same files (plain opencv-python works too)
+pillow                   # photo reading and EXIF in scripts/scan_folder.py, server/server.py
+piexif                   # tests/test_scan_folder.py writes GPS EXIF with it
+fastapi                  # server/server.py
+uvicorn                  # imported by server/server.py at the top
+python-multipart         # FastAPI needs it for the photo upload endpoint
+httpx                    # FastAPI's TestClient (tests/test_server_api.py)

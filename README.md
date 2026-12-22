@@ -10,11 +10,63 @@ pip install -r requirements.txt
 
 ## Running the Detection Server
 
-The server loads a YOLOv5 model at startup and exposes three endpoints:
+The server loads a YOLO11 model at startup and exposes four endpoints:
 
 - `GET /` - the camera page (`server/index.html`).
-- `POST /frame` - upload an image file and receive detections in JSON.
-- `WebSocket /ws` - stream image bytes to receive JSON detections for each frame.
+- `POST /frame` - upload an image file (multipart field `file`) and receive the result in JSON.
+- `WebSocket /ws` - send image bytes as binary messages and receive one JSON result per frame.
+- `GET /health` - what the server is running, without running the model.
+
+### Result format
+
+`POST /frame` and each `/ws` reply return the raw boxes plus the same grouping and verdict the
+camera page shows for a photo (the rules are in `server/grouping.py`):
+
+```json
+{
+  "detections": [
+    {"xmin": 25.0, "ymin": 0.0, "xmax": 35.0, "ymax": 10.0, "confidence": 0.62, "class": 0, "name": "pollen-sac"}
+  ],
+  "width": 4032,
+  "height": 3024,
+  "verdict": "detected",
+  "message": "Pollen detected: 3 sacs in 1 cluster (most confident 62%)",
+  "groups": [
+    {
+      "xmin": 0.0, "ymin": 0.0, "xmax": 60.0, "ymax": 10.0,
+      "count": 3, "top_confidence": 0.62, "strong": true,
+      "members": [{"xmin": 25.0, "ymin": 0.0, "xmax": 35.0, "ymax": 10.0, "confidence": 0.62}]
+    }
+  ]
+}
+```
+
+- `detections` - every box the model returned at or above `CONF_THRESHOLD`, in image pixels (unchanged from earlier versions).
+- `width`, `height` - size of the image as the server decoded it; all boxes are in these pixels.
+- `verdict` - `"detected"` (at least one strong cluster), `"possible"` (only weak clusters: look closer) or `"clear"`.
+- `message` - the verdict in plain words: `Pollen detected: N sacs in M clusters (most confident X%)`, `Possible pollen, look closer: N spots marked` or `No pollen sacs found`.
+- `groups` - the clusters: outline box, `count` (distinct sacs), `top_confidence`, `strong` (this cluster alone means "detected") and `members` (the sacs counted, most confident first). Boxes in `detections` that belong to no group were judged too weak to report.
+
+Each `/ws` reply is judged on that frame alone; the camera page additionally waits for a
+cluster to appear in several frames before announcing it in live mode.
+
+Errors: `POST /frame` answers `400` when the upload is not an image, `413` when it is over
+25 MB or over 40 megapixels (`MAX_UPLOAD_MB`, `MAX_MEGAPIXELS`), each with a JSON `detail`
+text. Over `/ws` a bad frame gets `{"error": "...", "detections": []}` and the connection
+stays open.
+
+`GET /health` returns:
+
+```json
+{"status": "ok", "version": "1.1.0", "model_path": "models/pollen_yolo11s_1280.pt", "model_loaded": true,
+ "image_size": 1280, "device": "0", "conf_threshold": 0.2, "max_upload_bytes": 26214400, "max_pixels": 40000000}
+```
+
+The API tests use a stand-in detector, so they need no GPU or model file:
+
+```bash
+.venv-rocm\Scripts\python.exe tests/test_server_api.py
+```
 
 Start the server from the repository root with either:
 
@@ -29,6 +81,7 @@ Environment variables can be used to customise the model:
 - `IMAGE_SIZE` - tile size in pixels (default `1280`, what the model was trained at). Larger photos are checked in overlapping tiles of this size so small sacs keep their detail.
 - `DEVICE` - `0` for the GPU, `cpu` for the processor (default: GPU when available).
 - `CONF_THRESHOLD` - lowest confidence the server returns (default `0.2`; the page only shows boxes under 0.35 when they sit beside a confirmed cluster).
+- `MAX_UPLOAD_MB`, `MAX_MEGAPIXELS` - largest upload accepted (default `25` and `40`).
 - `HOST` and `PORT` - server network settings (default `0.0.0.0:8000`).
 
 ## Downloading the Dataset
@@ -96,3 +149,20 @@ The models were trained with [Ultralytics YOLO](https://github.com/ultralytics/u
 ## Licence
 
 The code and trained models in this repository are released under the [GNU AGPL-3.0](LICENSE). The dataset labels come from a Roboflow dataset licensed CC BY 4.0.
+
+## Running the tests
+
+The tests in `tests/` check the grouping rules, the scoring, the server's API, the folder and video scanners, and that the two web pages apply the same rules as the Python code. They use a stand-in detector, so they need no GPU, no PyTorch and no trained model.
+
+```
+pip install -r requirements-test.txt
+python tests/run_all.py
+```
+
+On the development machine, where the packages are already installed: `.venv-rocm\Scripts\python.exe tests\run_all.py`.
+
+`run_all.py` runs every `tests/test_*.py` and prints one `PASS`, `FAIL` or `SKIP` line per file; it exits with a non-zero code if any file fails. Add part of a file name to run only some of them, e.g. `python tests/run_all.py grouping`. Each file can also be run on its own: `python tests/test_grouping.py`.
+
+`tests/test_rules_parity.py` needs [Node.js](https://nodejs.org) (`node` on PATH) and is skipped without it. A test file that cannot run because something it needs is missing exits with code 77, which `run_all.py` reports as `SKIP` rather than as a failure.
+
+The same tests run automatically on GitHub for every push and pull request to `main` (`.github/workflows/tests.yml`).

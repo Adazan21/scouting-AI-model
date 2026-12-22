@@ -1,0 +1,70 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_744195385,female_or_no_sacs,1,not_sac,"coverage=none; young vegetative plants seen from above, no flowers; weed seedling leaf on soil"
+inat_744195385,female_or_no_sacs,2,not_sac,weed seedling leaf
+inat_744195385,female_or_no_sacs,3,not_sac,pale leaf of ground weed
+inat_744195385,female_or_no_sacs,4,not_sac,ground weed / soil
+inat_744195385,female_or_no_sacs,5,not_sac,pale leaf of ground weed
+inat_744195385,female_or_no_sacs,6,not_sac,dry fallen leaf on soil
+inat_744195385,female_or_no_sacs,7,not_sac,weed seedling
+inat_744195385,female_or_no_sacs,8,not_sac,weed seedling rosette
+inat_744195385,female_or_no_sacs,9,not_sac,weed seedling leaf
+inat_744195385,female_or_no_sacs,10,not_sac,weed leaf
+inat_744195385,female_or_no_sacs,11,not_sac,soil / weed
+inat_744195385,female_or_no_sacs,12,not_sac,weed leaf
+inat_744169952,female_or_no_sacs,1,not_sac,"coverage=none; vegetative plant from above, no flowers; stipule / young leaf at growth tip"
+inat_744169952,female_or_no_sacs,2,not_sac,other plant (dead-nettle)
+inat_744169952,female_or_no_sacs,3,not_sac,other plant (dead-nettle)
+inat_744169952,female_or_no_sacs,4,not_sac,other plant (dead-nettle)
+inat_744169952,female_or_no_sacs,5,not_sac,other plant (dead-nettle)
+inat_744169952,female_or_no_sacs,6,not_sac,young leaf / stipule at node
+inat_744170225,female_or_no_sacs,1,not_sac,"coverage=none; vegetative shoot, only leaves and stipules at the tip; blurred yellow fallen leaf on pavement"
+inat_744170225,female_or_no_sacs,2,not_sac,leaf edge
+inat_744087922,unclear,1,not_sac,"coverage=none; foreground plant looks female with seeded leafy clusters (no stalked hanging sacs seen), but a blurred pale drooping inflorescence in the background at about x 1330-1450 y 550-950 could be a spent male plant, too blurred to tell; this box: leafy seeded female cluster at shoot tip"
+inat_744087922,unclear,2,not_sac,leaves
+inat_744087922,unclear,3,not_sac,stem and leaf
+inat_744087922,unclear,4,unclear,"small blurred green blob on a background stem, cannot tell"
+inat_744087922,unclear,5,not_sac,leafy seeded female cluster at shoot tip
+inat_744087922,unclear,6,unclear,"small round green body in leafy cluster, probably seeded calyx, too small"
+inat_744087922,unclear,7,unclear,"round green bodies in leafy cluster, probably seeded calyxes, soft focus"
+inat_744087922,unclear,8,not_sac,leafy female cluster
+inat_744087922,unclear,9,not_sac,leaf
+inat_744087922,unclear,10,not_sac,leaf
+inat_744087922,unclear,11,not_sac,stem and leaves
+inat_744087922,unclear,12,unclear,"round green body beside bract, probably seeded calyx, soft focus"
+inat_744087922,unclear,13,not_sac,blurred yellowing background leaf
+inat_744087922,unclear,14,not_sac,leaves
+inat_744087922,unclear,15,not_sac,leafy female cluster
+inat_744087922,unclear,16,not_sac,leafy female cluster
+inat_744087922,unclear,17,not_sac,leaf tip at image edge
+inat_744087922,unclear,18,not_sac,pale leaf fragment
+inat_744087921,female_or_no_sacs,1,not_sac,"coverage=none; female plant with leafy clusters of pointed seeded calyxes, no stalked hanging sacs seen (background plants are blurred); this box: female cluster"
+inat_744087921,female_or_no_sacs,2,not_sac,"swollen seeded calyx, stalkless"
+inat_744087921,female_or_no_sacs,3,not_sac,curled dry leaf / bract
+inat_744023483,female_or_no_sacs,1,not_sac,"coverage=none; seeded female top with ripe brown seeds; background plants blurred, also seeded tops; this box: bract among seeds"
+inat_744023483,female_or_no_sacs,2,not_sac,spot on leaflet
+inat_744023483,female_or_no_sacs,3,not_sac,spot on leaflet
+inat_744002937,female_or_no_sacs,1,not_sac,"coverage=none; small seeded female plants among foxtail grass, seen from a distance, no male sacs visible; this box: dry grass litter"
+inat_744002937,female_or_no_sacs,2,not_sac,grass seed head
+inat_744002937,female_or_no_sacs,3,not_sac,leaf
+inat_744002937,female_or_no_sacs,4,not_sac,dry grass blade
+inat_744002937,female_or_no_sacs,5,not_sac,grass / weed seed head
+inat_744003001,female_or_no_sacs,1,not_sac,"coverage=none; seeded female spike, hairy pointed calyxes with seeds and dried brown bracts; this box: swollen seeded calyx"
+inat_743946071,female_or_no_sacs,1,not_sac,"coverage=none; seeded female plant, pointed calyxes in leafy clusters; this box: seed in calyx at shoot tip"
+inat_743946071,female_or_no_sacs,2,not_sac,female calyx tip
+inat_743946071,female_or_no_sacs,3,not_sac,stipule at stem base of leaf
+inat_743946071,female_or_no_sacs,4,not_sac,bracts / stipules at node
+inat_743946071,female_or_no_sacs,5,not_sac,leaf serration
+inat_743946071,female_or_no_sacs,6,not_sac,leaf serration
+inat_743946136,female_or_no_sacs,1,not_sac,"coverage=none; seeded female plant, all boxed ovals are stalkless swollen seeded calyxes in leafy clusters; this box: seeded calyx"
+inat_743946136,female_or_no_sacs,2,not_sac,young leaf / bract at node
+inat_743946136,female_or_no_sacs,3,not_sac,seeded calyx
+inat_743946136,female_or_no_sacs,4,not_sac,seeded calyx
+inat_743946136,female_or_no_sacs,5,not_sac,seeded calyx with pointed tip
+inat_743946136,female_or_no_sacs,6,not_sac,pointed bract / stipule at node
+inat_743946136,female_or_no_sacs,7,not_sac,seeded calyxes
+inat_743946136,female_or_no_sacs,8,not_sac,leaf edge at image border
+inat_743946136,female_or_no_sacs,9,not_sac,"blurred seeded calyx"
+inat_743946136,female_or_no_sacs,10,not_sac,seeded calyxes
+inat_743946136,female_or_no_sacs,11,not_sac,seeded calyx
+inat_743946136,female_or_no_sacs,12,not_sac,female cluster with seeded calyxes
+inat_743946136,female_or_no_sacs,13,not_sac,blurred leaf / stem

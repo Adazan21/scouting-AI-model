@@ -1,0 +1,98 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_167531862,unclear,1,unclear,"coverage=none; feral hemp at distance, low-res; node clusters look compact/female but too small and blurred to tell sex; pale leaf/bud bit, too small"
+inat_167531862,unclear,2,unclear,"pale blob among leaves, too small"
+inat_167531862,unclear,3,not_sac,dry seed head in grass
+inat_167438983,female_or_no_sacs,1,not_sac,"coverage=none; young vegetative plant, no flowers; leaf base/growth tip"
+inat_167438983,female_or_no_sacs,2,not_sac,sunlit leaf junction
+inat_167438983,female_or_no_sacs,3,not_sac,stipule/node on stem
+inat_167438983,female_or_no_sacs,4,not_sac,stipule/node on stem
+inat_167438983,female_or_no_sacs,5,not_sac,sunlit stem under dried leaf
+inat_167438983,female_or_no_sacs,6,not_sac,grass spikelet
+inat_167438983,female_or_no_sacs,7,not_sac,grass spikelet
+inat_167438983,female_or_no_sacs,8,not_sac,grass spikelet
+inat_167438983,female_or_no_sacs,9,not_sac,leaf tip
+inat_167438983,female_or_no_sacs,10,not_sac,stem/dried leaf
+inat_167438983,female_or_no_sacs,11,not_sac,sunlit leaf
+inat_164007451,female_or_no_sacs,1,not_sac,"coverage=none; senescent seeded female, background blurred; blurred stem at image edge"
+inat_164007451,female_or_no_sacs,2,not_sac,blurred stem
+inat_164007451,female_or_no_sacs,3,not_sac,seeds in female calyx
+inat_164007451,female_or_no_sacs,4,not_sac,seed in female calyx
+inat_164007451,female_or_no_sacs,5,not_sac,seed in female calyx
+inat_164007451,female_or_no_sacs,6,not_sac,blurred background
+inat_164007675,female_or_no_sacs,1,not_sac,"coverage=none; distant seeded female hemp tops beside maize, no sacs visible; maize husk/dry leaf"
+inat_164007675,female_or_no_sacs,2,not_sac,maize husk
+inat_164007675,female_or_no_sacs,3,not_sac,female seed spike
+inat_164007675,female_or_no_sacs,4,not_sac,female seed spike
+inat_164007675,female_or_no_sacs,5,not_sac,female seed spike
+inat_164007675,female_or_no_sacs,6,not_sac,maize husk
+inat_164007675,female_or_no_sacs,7,not_sac,female seed spike
+inat_164007675,female_or_no_sacs,8,not_sac,female seed spike
+inat_164007675,female_or_no_sacs,9,not_sac,female seed spike
+inat_164007675,female_or_no_sacs,10,not_sac,maize leaf
+inat_164007675,female_or_no_sacs,11,not_sac,maize husk
+inat_164007675,female_or_no_sacs,12,not_sac,female seed spike
+inat_164007675,female_or_no_sacs,13,not_sac,female bud/leaves
+inat_164007675,female_or_no_sacs,14,not_sac,female seed spike tip
+inat_164007675,female_or_no_sacs,15,not_sac,female seed spike
+inat_164007675,female_or_no_sacs,16,not_sac,female seed spike
+inat_160918210,female_or_no_sacs,1,not_sac,coverage=none; seeded female flower held in hand; seed
+inat_160918210,female_or_no_sacs,2,not_sac,seed
+inat_160918210,female_or_no_sacs,3,not_sac,seeded female calyx
+inat_160918210,female_or_no_sacs,4,not_sac,seeded female calyx
+inat_160918210,female_or_no_sacs,5,not_sac,seeded female calyx
+inat_160918237,female_or_no_sacs,1,not_sac,"coverage=none; night flash photo, dense seeded female buds; leaf/bud bit"
+inat_160918237,female_or_no_sacs,2,not_sac,leaf at image edge
+inat_160918237,female_or_no_sacs,3,not_sac,leaf/bract
+inat_160918237,female_or_no_sacs,4,not_sac,leaf
+inat_160918237,female_or_no_sacs,5,not_sac,leaf under female bud
+inat_160918237,female_or_no_sacs,6,not_sac,female bud
+inat_160918237,female_or_no_sacs,7,not_sac,female bud tip
+inat_160918237,female_or_no_sacs,8,not_sac,"round seeded calyx or snail, not a sac"
+inat_160918237,female_or_no_sacs,9,unclear,two pale ovals in dark blurred corner
+inat_157174285,unclear,1,not_sac,"coverage=none; thin hemp plant among weeds, small node clusters at top (x 470-560 y 80-650) too blurred to tell sex, look compact/female; all boxes are on other plants or litter; brown litter beside stem"
+inat_157174285,unclear,2,not_sac,dry orange leaf litter
+inat_157174285,unclear,3,not_sac,leaf of other plant
+inat_157174285,unclear,4,not_sac,dry litter
+inat_157174285,unclear,5,not_sac,leaf of other plant
+inat_157174285,unclear,6,not_sac,debris between grass blades
+inat_157174285,unclear,7,not_sac,leaf of other plant
+inat_157174285,unclear,8,not_sac,dry leaf
+inat_157174285,unclear,9,not_sac,other plant stem/leaf
+inat_157174285,unclear,10,not_sac,buds of other plant (not cannabis)
+inat_157174285,unclear,11,not_sac,other plant leaf
+inat_157174285,unclear,12,not_sac,wilted leaf of other plant
+inat_157174285,unclear,13,not_sac,other plant leaf/litter
+inat_153613761,female_or_no_sacs,1,not_sac,coverage=none; close-up of seeded female inflorescence with hairy bracts; hairy female bract/calyx
+inat_153613942,female_or_no_sacs,1,not_sac,"coverage=none; female hemp plant, dense leafy seed spikes, no hanging sacs; female calyx/bract in seed spike"
+inat_153613942,female_or_no_sacs,2,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,3,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,4,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,5,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,6,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,7,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,8,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,9,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,10,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,11,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,12,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,13,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,14,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,15,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,16,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,17,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,18,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,19,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,20,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,21,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,22,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,23,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,24,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,25,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,26,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,27,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,28,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,29,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,30,not_sac,female calyx/bract in seed spike
+inat_153613942,female_or_no_sacs,31,not_sac,female calyx/bract in seed spike
+inat_153613960,female_or_no_sacs,1,not_sac,"coverage=none; distant stand of female-type hemp spikes and other weeds, no sacs visible; female spike"
+inat_153613960,female_or_no_sacs,2,not_sac,female spike

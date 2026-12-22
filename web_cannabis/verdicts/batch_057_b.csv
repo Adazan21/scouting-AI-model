@@ -1,0 +1,113 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_743231803,male_sacs_visible,1,not_sac,"coverage=partial; missed: x 660-900 y 650-1300 (~40 open or spent male flowers and sacs, whole inflorescence, pale tan papery flowers with anthers between leaves); x 500-620 y 1350-1500 (~5 sacs); sex judged from tan open flowers with dangling anthers and a ridged stalked sac, moderately sure; blurred background foliage"
+inat_743231803,male_sacs_visible,2,not_sac,"leaf edge at photo border, off target"
+inat_743231803,male_sacs_visible,3,not_sac,bright gap between leaves
+inat_743231803,male_sacs_visible,4,not_sac,blurred background foliage
+inat_743231803,male_sacs_visible,5,not_sac,blurred background by white post
+inat_743231803,male_sacs_visible,6,not_sac,leaf edge at photo border
+inat_743231803,male_sacs_visible,7,real_sac,ridged oval sac hanging on a stalk at the node
+inat_743231803,male_sacs_visible,8,not_sac,blurred yellow leaf on ground
+inat_743221411,female_or_no_sacs,1,unclear,"coverage=none; young plants with sessile pointed calyxes with brown/orange withered hairs at the tips, soft focus so only moderately sure; pale oval sessile bud in hairy shoot tip, most likely female calyx, too blurred to be certain"
+inat_743221411,female_or_no_sacs,2,not_sac,pointed bract at shoot tip
+inat_743221411,female_or_no_sacs,3,not_sac,pointed calyx in shoot tip
+inat_743221411,female_or_no_sacs,4,not_sac,calyx with orange hair
+inat_743221411,female_or_no_sacs,5,not_sac,whole shoot tip with calyxes
+inat_743168057,female_or_no_sacs,1,not_sac,"coverage=none; seeded female plants, tan seeds visible in bracts along branches; photo is soft and distant, far plants at right cannot be judged; dark leaf whorl in shade"
+inat_743168057,female_or_no_sacs,2,not_sac,leafy shoot tip with bracts
+inat_743168057,female_or_no_sacs,3,not_sac,blurred yellow-green leaf
+inat_743168057,female_or_no_sacs,4,not_sac,blurred shoot tip against wall
+inat_743168057,female_or_no_sacs,5,not_sac,bract cluster on branch
+inat_743168057,female_or_no_sacs,6,not_sac,dark foliage in shade
+inat_743168057,female_or_no_sacs,7,not_sac,dark foliage in shade
+inat_743168057,female_or_no_sacs,8,not_sac,blurred leaf against wall
+inat_743168057,female_or_no_sacs,9,not_sac,watermark letter on hand
+inat_743168057,female_or_no_sacs,10,not_sac,blurred shoot tip against wall
+inat_743168057,female_or_no_sacs,11,not_sac,leaf
+inat_743168057,female_or_no_sacs,12,not_sac,watermark letter on hand
+inat_743168057,female_or_no_sacs,13,not_sac,dark foliage in shade
+inat_743168057,female_or_no_sacs,14,not_sac,female bract cluster
+inat_743168057,female_or_no_sacs,15,not_sac,cluster of seeded female bracts
+inat_743168057,female_or_no_sacs,16,not_sac,"female bract, blurred"
+inat_743168057,female_or_no_sacs,17,not_sac,pale seed in bract
+inat_743168070,female_or_no_sacs,1,not_sac,"coverage=none; seeded female plant, mottled tan seeds visible in curled bracts along the branches; background plants at right too far to judge; pale bract/seed at branch tip"
+inat_743168070,female_or_no_sacs,2,not_sac,leaf
+inat_743168070,female_or_no_sacs,3,not_sac,leaf
+inat_743168070,female_or_no_sacs,4,not_sac,blurred yellow ground plant
+inat_743168070,female_or_no_sacs,5,not_sac,leaf tip
+inat_743168070,female_or_no_sacs,6,not_sac,seeded female bract
+inat_743168070,female_or_no_sacs,7,not_sac,pale dead leaf
+inat_743168070,female_or_no_sacs,8,not_sac,bract at shoot tip
+inat_743168070,female_or_no_sacs,9,not_sac,bract at shoot tip
+inat_743168070,female_or_no_sacs,10,not_sac,seeded bract
+inat_743168070,female_or_no_sacs,11,not_sac,blurred foliage against wall
+inat_743168070,female_or_no_sacs,12,not_sac,seeded female bract
+inat_743168070,female_or_no_sacs,13,not_sac,tan seed in open bract
+inat_743168070,female_or_no_sacs,14,not_sac,leaf
+inat_743168070,female_or_no_sacs,15,not_sac,blurred foliage on roof
+inat_743168070,female_or_no_sacs,16,not_sac,blurred foliage against wall
+inat_743168070,female_or_no_sacs,17,not_sac,bract on branch
+inat_743168070,female_or_no_sacs,18,not_sac,"empty gap beside flower cluster, off target"
+inat_743168070,female_or_no_sacs,19,not_sac,leaf
+inat_743168070,female_or_no_sacs,20,not_sac,blurred foliage on roof
+inat_743168070,female_or_no_sacs,21,not_sac,bract at shoot tip
+inat_743168070,female_or_no_sacs,22,not_sac,bract at shoot tip
+inat_743168070,female_or_no_sacs,23,not_sac,blurred shoot tip of background plant
+inat_743168070,female_or_no_sacs,24,not_sac,blurred shoot tip of background plant
+inat_743168070,female_or_no_sacs,25,not_sac,seeded female bract
+inat_743168070,female_or_no_sacs,26,not_sac,stem and leaf
+inat_743168070,female_or_no_sacs,27,not_sac,blurred ground vegetation
+inat_743168070,female_or_no_sacs,28,not_sac,leaf
+inat_743168070,female_or_no_sacs,29,not_sac,leaf
+inat_743168070,female_or_no_sacs,30,not_sac,blurred yellow leaf at border
+inat_743168070,female_or_no_sacs,31,not_sac,bract at shoot tip
+inat_743168070,female_or_no_sacs,32,not_sac,bract at shoot tip
+inat_743168070,female_or_no_sacs,33,not_sac,bract at shoot tip
+inat_743168070,female_or_no_sacs,34,not_sac,bract on branch
+inat_743168070,female_or_no_sacs,35,not_sac,blurred foliage against wall
+inat_743168070,female_or_no_sacs,36,not_sac,leaf on branch
+inat_743168070,female_or_no_sacs,37,not_sac,leaf
+inat_743168070,female_or_no_sacs,38,not_sac,blurred foliage against wall
+inat_743168070,female_or_no_sacs,39,not_sac,female shoot tip of background plant
+inat_743168070,female_or_no_sacs,40,not_sac,bract at shoot tip
+inat_743168070,female_or_no_sacs,41,not_sac,blurred yellow leaf at border
+inat_743168070,female_or_no_sacs,42,not_sac,bract at shoot tip
+inat_743168070,female_or_no_sacs,43,not_sac,blurred ground vegetation
+inat_743168070,female_or_no_sacs,44,not_sac,blurred ground vegetation
+inat_743168070,female_or_no_sacs,45,not_sac,blurred wall behind branch
+inat_743168070,female_or_no_sacs,46,not_sac,blurred ground vegetation
+inat_743168070,female_or_no_sacs,47,not_sac,bract at shoot tip
+inat_743168070,female_or_no_sacs,48,not_sac,blurred ground vegetation
+inat_743168070,female_or_no_sacs,49,not_sac,blurred shoot tip of background plant
+inat_743168070,female_or_no_sacs,50,not_sac,bract at shoot tip
+inat_743168070,female_or_no_sacs,51,not_sac,bract at shoot tip
+inat_743168070,female_or_no_sacs,52,not_sac,leaf beside seeded bracts
+inat_743167504,female_or_no_sacs,1,not_sac,"coverage=none; tall female plants with leafy bract spikes seen from a distance, no hanging sac bunches anywhere; leafy shoot tip"
+inat_743167504,female_or_no_sacs,2,not_sac,leaf and stem
+inat_743167504,female_or_no_sacs,3,not_sac,female shoot tip
+inat_743167504,female_or_no_sacs,4,not_sac,female shoot tip
+inat_743167504,female_or_no_sacs,5,not_sac,female shoot tip
+inat_743167504,female_or_no_sacs,6,not_sac,female shoot tip
+inat_743167504,female_or_no_sacs,7,not_sac,leaf against sky
+inat_743167504,female_or_no_sacs,8,not_sac,leaf
+inat_743167504,female_or_no_sacs,9,not_sac,leaf
+inat_743167504,female_or_no_sacs,10,not_sac,leafy shoot
+inat_743167504,female_or_no_sacs,11,not_sac,leaf against wall
+inat_743167504,female_or_no_sacs,12,not_sac,female shoot tip
+inat_743167504,female_or_no_sacs,13,not_sac,leaf base against sky
+inat_743167504,female_or_no_sacs,14,not_sac,female shoot tip
+inat_743167504,female_or_no_sacs,15,not_sac,leaf
+inat_743149440,not_cannabis_or_unusable,1,not_sac,"coverage=none; conifer, willow and dry weed stalks against a fence, no cannabis recognisable; small leaf of thin weed"
+inat_743149440,not_cannabis_or_unusable,2,not_sac,small leaf of thin weed
+inat_743047734,female_or_no_sacs,1,not_sac,"coverage=none; young vegetative cannabis plant with no flowers, among other weeds; dead grass bit"
+inat_743047734,female_or_no_sacs,2,not_sac,grass/weed bud
+inat_743047734,female_or_no_sacs,3,not_sac,bud of other plant
+inat_743047734,female_or_no_sacs,4,not_sac,grass spikelet
+inat_743047734,female_or_no_sacs,5,not_sac,grass spikelet
+inat_743047734,female_or_no_sacs,6,not_sac,node of other plant
+inat_743047734,female_or_no_sacs,7,not_sac,blurred stem at border
+inat_742899267,female_or_no_sacs,1,not_sac,"coverage=none; senescent seeded female top, dark seeds in bracts, no sacs; yellow leaflet"
+inat_742899267,female_or_no_sacs,2,not_sac,dead leaf of other plant
+inat_742899267,female_or_no_sacs,3,not_sac,blurred leaf
+inat_742899267,female_or_no_sacs,4,not_sac,yellow leaflet
+inat_742807681,female_or_no_sacs,,,"coverage=none; female plants with white pistils at the tops, no sacs"
+inat_742808236,female_or_no_sacs,1,not_sac,"coverage=none; female plant, tops with white pistils, no sacs; female calyx beside white pistils"

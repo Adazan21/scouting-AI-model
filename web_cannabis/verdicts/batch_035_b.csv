@@ -1,0 +1,64 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_98740794,unclear,1,not_sac,"coverage=none; flowers too blurred to sex: spiky bracts on upper stem look female/seeded, rounded pale lumps at x 930-1010 y 590-720 and x 630-680 y 700-760 could be seeds or male buds; ground litter"
+inat_98740794,unclear,2,not_sac,clover leaf on ground
+inat_98740794,unclear,3,not_sac,dead leaf on ground
+inat_98740794,unclear,4,not_sac,leaf bud / growth tip
+inat_98740794,unclear,5,not_sac,fallen yellow leaf
+inat_98740794,unclear,6,not_sac,ground litter
+inat_98740794,unclear,7,not_sac,dead leaf on ground
+inat_98740794,unclear,8,unclear,blurred node cluster; pointed bracts nearby look female
+inat_98740794,unclear,9,unclear,blurred rounded pale lumps; seeds in bracts or male buds
+inat_98740794,unclear,10,unclear,blurred pale lump in growth tip
+inat_98740794,unclear,11,not_sac,clover leaf on ground
+inat_98740794,unclear,12,not_sac,dead leaf on ground
+inat_98740794,unclear,13,not_sac,spiky leaf bud / bracts
+inat_98740794,unclear,14,not_sac,ground litter
+inat_98740794,unclear,15,not_sac,leaf of other plant
+inat_98740794,unclear,16,unclear,small striped round object in shade; seed or sac
+inat_96822908,female_or_no_sacs,1,not_sac,"coverage=none; female hemp with resinous buds, field behind too far to see sacs; leaf"
+inat_96822908,female_or_no_sacs,2,not_sac,leaf with highlights
+inat_96822908,female_or_no_sacs,3,not_sac,leaf tip
+inat_96822908,female_or_no_sacs,4,not_sac,leaf tip
+inat_96822908,female_or_no_sacs,5,not_sac,leaf
+inat_96822908,female_or_no_sacs,6,not_sac,leaf
+inat_95992561,female_or_no_sacs,1,not_sac,"coverage=none; female plant with long white pistils and seeded calyxes; seeded female calyx"
+inat_95992561,female_or_no_sacs,2,not_sac,seeded female calyxes
+inat_95992561,female_or_no_sacs,3,not_sac,female calyx
+inat_95992561,female_or_no_sacs,4,not_sac,seeded female calyxes
+inat_95992561,female_or_no_sacs,5,not_sac,female calyxes with pistils
+inat_95992561,female_or_no_sacs,6,not_sac,female calyxes with pistils
+inat_95992561,female_or_no_sacs,7,not_sac,seeded female calyx
+inat_95992561,female_or_no_sacs,8,not_sac,female calyxes below pistils
+inat_95992561,female_or_no_sacs,9,not_sac,blurred other plant in background
+inat_84381497,male_sacs_visible,1,not_sac,"coverage=none; mixed hemp field: plants with white pistils (female) plus small hanging bunches of male buds; leaf serration; missed: x 440-500 y 820-1010 (~15 sacs, two small hanging bunches); x 630-720 y 60-300 (~20 immature buds on top of main stem, blurred, less certain)"
+inat_84381497,male_sacs_visible,2,unclear,single small ridged oval bud at node; likely male preflower but tiny
+inat_84381497,male_sacs_visible,3,unclear,blurred lumps below a tip with pistils
+inat_84381497,male_sacs_visible,4,not_sac,female top with white pistils
+inat_79769923,male_sacs_visible,1,real_sac,"coverage=partial; male plant; missed: x 450-720 y 80-800 (~70 sacs, whole inflorescence, top part out of focus)"
+inat_79769923,male_sacs_visible,2,real_sac,
+inat_79769923,male_sacs_visible,3,not_sac,grass
+inat_79769923,male_sacs_visible,4,not_sac,grass highlight
+inat_79769923,male_sacs_visible,5,not_sac,grass
+inat_79769923,male_sacs_visible,6,real_sac,"cluster, box loose"
+inat_79769923,male_sacs_visible,7,not_sac,blurred grass highlight
+inat_77159902,male_sacs_visible,1,real_sac,"coverage=partial; male plant; missed: x 590-960 y 160-340 (~35 sacs)"
+inat_77159902,male_sacs_visible,2,real_sac,cluster
+inat_77160222,male_sacs_visible,1,real_sac,"coverage=partial; male plant, small sac in top cluster; missed: x 590-720 y 50-180 (~30 sacs); x 440-560 y 250-340 (~15 sacs)"
+inat_76549048,male_sacs_visible,1,real_sac,"coverage=partial; cluster of 2; young male plant among sunflowers; missed: x 780-930 y 350-560 (~25 small buds at top); x 690-760 y 880-960 (~4 sacs)"
+inat_76549048,male_sacs_visible,2,real_sac,
+inat_76549096,male_sacs_visible,1,real_sac,"coverage=partial; young male top; missed: x 600-880 y 470-720 (~15 immature buds between boxes); x 380-520 y 700-1020 (~10 small buds at lower nodes, blurred)"
+inat_76549096,male_sacs_visible,2,real_sac,immature round bud
+inat_76549096,male_sacs_visible,3,not_sac,stipules / leaf bud
+inat_76549096,male_sacs_visible,4,real_sac,immature bud; same bud as box 10
+inat_76549096,male_sacs_visible,5,unclear,out-of-focus round buds in shade
+inat_76549096,male_sacs_visible,6,real_sac,immature round bud
+inat_76549096,male_sacs_visible,7,unclear,pale bud partly under a stipule
+inat_76549096,male_sacs_visible,8,unclear,loose box over blurred buds below box 4
+inat_76549096,male_sacs_visible,9,unclear,bud wrapped in purple stipules; may be growth tip
+inat_76549096,male_sacs_visible,10,real_sac,immature round bud
+inat_76549096,male_sacs_visible,11,real_sac,cluster of immature buds
+inat_76549096,male_sacs_visible,12,real_sac,"cluster, overlaps boxes 2 and 6"
+inat_76549096,male_sacs_visible,13,unclear,oversized duplicate of box 1 (about 4x the sac)
+inat_73395251,unclear,1,not_sac,"coverage=none; young cannabis seen from a distance, flowers too small/blurred to sex; probable male spike at x 630-680 y 110-210 and budding tops at x 620-700 y 420-600 and x 1150-1220 y 500-570 not confirmable; ground litter"
+inat_73395251,unclear,2,not_sac,ground litter
+inat_73395251,unclear,3,not_sac,ground litter

@@ -1,0 +1,50 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_740686326,unclear,1,not_sac,"coverage=none; box is on a person's face; night selfie, plants motion-blurred, flower tops cannot be told male from female"
+inat_740642554,female_or_no_sacs,1,not_sac,"coverage=none; leaf base / petiole junction; female plant with swollen seeded calyxes and brown hairs"
+inat_740642557,female_or_no_sacs,1,not_sac,"coverage=none; yellow leaf on ground; distant view of the same female plant, no male sacs seen"
+inat_740642557,female_or_no_sacs,2,not_sac,stem node with leaf buds
+inat_740642557,female_or_no_sacs,3,not_sac,leaf
+inat_740560493,male_sacs_visible,1,real_sac,"coverage=partial; missed: x 370-450 y 210-390 (~10 sacs); x 310-430 y 410-490 (~12 sacs); x 290-410 y 520-600 (~6 sacs); second plant at x 560-660 y 860-960 is female (white hairs)"
+inat_740560493,male_sacs_visible,2,real_sac,
+inat_740560493,male_sacs_visible,3,real_sac,
+inat_740560493,male_sacs_visible,4,real_sac,
+inat_740560493,male_sacs_visible,5,real_sac,partly behind stem
+inat_740560493,male_sacs_visible,6,real_sac,
+inat_740560493,male_sacs_visible,7,real_sac,
+inat_740560493,male_sacs_visible,8,unclear,tiny box at stem node
+inat_740560603,male_sacs_visible,1,real_sac,"coverage=partial; missed: x 370-440 y 190-340 (~10 sacs); x 320-440 y 370-440 (~12 sacs); x 330-420 y 480-540 (~5 sacs); second plant at x 570-660 y 790-880 is female (white hairs)"
+inat_740560603,male_sacs_visible,2,real_sac,
+inat_740560603,male_sacs_visible,3,real_sac,
+inat_740560603,male_sacs_visible,4,real_sac,
+inat_740560603,male_sacs_visible,5,unclear,small box between flowers
+inat_740559750,female_or_no_sacs,,,"coverage=none; young female plant, white/pink hairs at top, no sacs"
+inat_740560028,female_or_no_sacs,,,"coverage=none; young female plant, white/pink hairs at top, no sacs"
+inat_740559190,male_sacs_visible,1,real_sac,"coverage=partial; open male flower, hanging stamens; missed: x 400-530 y 160-480 (~25 open flowers/sacs); x 410-570 y 570-670 (~6); x 510-570 y 960-1010 (~2); x 500-550 y 1070-1110 (~1)"
+inat_740559190,male_sacs_visible,2,real_sac,open flower stamens
+inat_740559190,male_sacs_visible,3,real_sac,open flower stamens
+inat_740559190,male_sacs_visible,4,real_sac,open flower stamens
+inat_740559190,male_sacs_visible,5,real_sac,open flower stamens
+inat_740559190,male_sacs_visible,6,real_sac,open flower stamens
+inat_740559190,male_sacs_visible,7,real_sac,stamens partly behind stem
+inat_740559190,male_sacs_visible,8,real_sac,open flower stamens
+inat_740559190,male_sacs_visible,9,real_sac,cluster
+inat_740559190,male_sacs_visible,10,real_sac,
+inat_740559190,male_sacs_visible,11,not_sac,off target (thin strip under flower)
+inat_740559190,male_sacs_visible,12,unclear,sepals of an open flower only
+inat_740559190,male_sacs_visible,13,real_sac,open flower stamens
+inat_740559190,male_sacs_visible,14,unclear,mostly stem
+inat_740559190,male_sacs_visible,15,not_sac,bud of another plant
+inat_740559190,male_sacs_visible,16,real_sac,cluster
+inat_740559190,male_sacs_visible,17,not_sac,tiny patch of sepal
+inat_740559220,male_sacs_visible,1,real_sac,"coverage=partial; open male flower, hanging stamens; missed: x 430-570 y 100-460 (~30 open flowers/sacs); x 430-590 y 510-640 (~6); x 510-550 y 1040-1080 (~1)"
+inat_740559220,male_sacs_visible,2,not_sac,leaf at photo edge
+inat_740559220,male_sacs_visible,3,unclear,half of the same stamens as box 1
+inat_740559220,male_sacs_visible,4,not_sac,tiny patch of sepal
+inat_740559220,male_sacs_visible,5,unclear,pale shape partly behind stem
+inat_740559220,male_sacs_visible,6,real_sac,open flower stamens
+inat_740559220,male_sacs_visible,7,real_sac,open flower stamens
+inat_740559220,male_sacs_visible,8,not_sac,bud of another plant
+inat_740559220,male_sacs_visible,9,not_sac,off target (bottom edge of box 1 stamens)
+inat_740559220,male_sacs_visible,10,not_sac,other plant
+inat_740559220,male_sacs_visible,11,not_sac,ground plant
+inat_740558872,female_or_no_sacs,,,"coverage=none; young female plant seen from above, white hairs at top, no sacs"

@@ -1,0 +1,62 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_759577923,male_sacs_visible,1,real_sac,"coverage=partial; missed: x 290-1090 y 280-1450 (~50 sacs, whole inflorescence, only a few boxed); small immature sac inside young bud cluster, blurred"
+inat_759577923,male_sacs_visible,2,real_sac,cluster of tiny immature male buds
+inat_759577923,male_sacs_visible,3,real_sac,small immature sac inside young bud cluster (overlaps box 2)
+inat_759577923,male_sacs_visible,4,real_sac,cluster of tiny immature male buds
+inat_759577923,male_sacs_visible,5,real_sac,single sac; box somewhat loose
+inat_759577923,male_sacs_visible,6,real_sac,single sac
+inat_759577923,male_sacs_visible,7,unclear,blurred part of young bud cluster already covered by box 2
+inat_759577923,male_sacs_visible,8,unclear,gap between tiny buds inside box 2; blurred
+inat_759577923,male_sacs_visible,9,unclear,gap between tiny buds inside box 2; blurred
+inat_759577923,male_sacs_visible,10,unclear,"oversized box over about 10 separate sacs, not one tight bunch"
+inat_759577923,male_sacs_visible,11,unclear,loose box mostly leaf with 2-3 out of focus sacs in its left half
+inat_759577923,male_sacs_visible,12,unclear,"oversized box over about 6 separate sacs"
+inat_759577923,male_sacs_visible,13,unclear,covers only the upper half of one large sac plus background
+inat_759578100,female_or_no_sacs,,,coverage=none; vegetative top with leaves only (small caterpillar on a leaf)
+inat_736999996,female_or_no_sacs,1,not_sac,"coverage=none; female hemp, node clusters are stalkless pointed bracts, other weeds in flower top right; box is a yellow dead leaf on the ground"
+inat_736999996,female_or_no_sacs,2,not_sac,bracts and stipules at a node
+inat_736999996,female_or_no_sacs,3,not_sac,blurred background
+inat_736999996,female_or_no_sacs,4,not_sac,bracts and stipules at a node
+inat_736999996,female_or_no_sacs,5,not_sac,pebble on the ground
+inat_736999996,female_or_no_sacs,6,not_sac,bracts and stipules at a node
+inat_736999996,female_or_no_sacs,7,not_sac,blurred node of a female cluster
+inat_736999996,female_or_no_sacs,8,not_sac,leaves of another plant at the top edge
+inat_736999996,female_or_no_sacs,9,not_sac,blurred node with stipule
+inat_736999996,female_or_no_sacs,10,not_sac,bracts and stipules at a node
+inat_736888789,unclear,1,unclear,"coverage=none; plant itself is female (bumpy seeded bracts top right) but a bunch of dried cream-coloured flowers that look like spent male flowers hangs on the stem at the right edge (review x 1150-1200 y 600-700), so not safe as a negative; this box is that dried bunch"
+inat_736888789,unclear,2,unclear,right part of the dried flower bunch
+inat_736888789,unclear,3,not_sac,stem and leaf stalk junction
+inat_736888789,unclear,4,not_sac,leaf tip at the top edge
+inat_736888789,unclear,5,unclear,out of focus pale green lump in a female cluster at the left edge
+inat_736888789,unclear,6,unclear,small bud at the top of the dried flower bunch
+inat_736888789,unclear,7,unclear,one dried open flower of the bunch (probably a spent male flower)
+inat_736888789,unclear,8,unclear,one dried open flower of the bunch (probably a spent male flower)
+inat_736888789,unclear,9,not_sac,stipule at the right edge
+inat_736888789,unclear,10,not_sac,yellowish stipule or small bract in a female top
+inat_736888789,unclear,11,unclear,"dried pale oval bud on a thin stalk above the bunch, could be an unopened dried male sac"
+inat_735962109,female_or_no_sacs,1,not_sac,coverage=none; female tops with white pistil hairs; box is a stipule at a node
+inat_725538840,female_or_no_sacs,,,coverage=none; female flower clusters with pale hairs and pointed bracts
+inat_725538841,female_or_no_sacs,1,unclear,"coverage=none; photo is mostly stem and leaves, no sacs seen; box is a pale axillary bud at a node, most likely a leaf bud but too smoothed to be sure"
+inat_725538841,female_or_no_sacs,2,not_sac,stipule on a branch
+inat_725538841,female_or_no_sacs,3,not_sac,yellowed leaf edge beside the stem
+inat_720882746,female_or_no_sacs,1,not_sac,"coverage=none; cannabis has leaves and young tops only, the flowering spikes lower left are motherwort not cannabis; box is a yellow wildflower bud"
+inat_720882746,female_or_no_sacs,2,not_sac,sunlit leaf of motherwort
+inat_720882746,female_or_no_sacs,3,not_sac,yellow wildflower bud
+inat_720882746,female_or_no_sacs,4,not_sac,yellow wildflower bud
+inat_720882746,female_or_no_sacs,5,not_sac,yellow wildflower
+inat_720882746,female_or_no_sacs,6,not_sac,leaf fragment
+inat_720882746,female_or_no_sacs,7,not_sac,yellow wildflower
+inat_720882746,female_or_no_sacs,8,not_sac,yellow wildflower
+inat_720882746,female_or_no_sacs,9,not_sac,orange lichen on a tree trunk
+inat_720882746,female_or_no_sacs,10,not_sac,yellow wildflower
+inat_720882746,female_or_no_sacs,11,not_sac,leaf of motherwort
+inat_720882746,female_or_no_sacs,12,not_sac,sunlit leaf patch
+inat_720882746,female_or_no_sacs,13,not_sac,sunlit leaf patch
+inat_720882746,female_or_no_sacs,14,not_sac,sunlit leaf patch
+inat_720882746,female_or_no_sacs,15,not_sac,leaf fragment
+inat_720882746,female_or_no_sacs,16,not_sac,out of focus background leaf
+inat_720882746,female_or_no_sacs,17,not_sac,yellow wildflower
+inat_717899823,female_or_no_sacs,,,coverage=none; young female tops with white pistil hairs
+inat_717799141,unclear,1,not_sac,"coverage=none; main cannabis top looks female or vegetative, but photo edges are badly smeared and bead-like flower strings hang among cannabis leaves top right (review x 950-1230 y 50-250) that cannot be told apart from male panicles, so not safe as a negative; this box is a smeared flower string on a hop-like vine, not cannabis"
+inat_717799141,unclear,2,not_sac,smeared flower string on a hop-like vine
+inat_717799141,unclear,3,not_sac,smeared leaf and flower string on a hop-like vine

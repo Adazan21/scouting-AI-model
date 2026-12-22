@@ -1,0 +1,140 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_742072058,unclear,1,not_sac,"coverage=none; cannabis tops too small/low-res to sex (no clear hanging sacs seen); granular bluish clusters top right x 880-1160 y 30-430 look like goosefoot (Chenopodium) not cannabis; mealy glomerule of another plant (Chenopodium-like), not a smooth stalked sac"
+inat_742072058,unclear,2,not_sac,glomerule of other plant
+inat_742072058,unclear,3,not_sac,glomerules of other plant
+inat_742072058,unclear,4,not_sac,small leaf
+inat_741957170,male_sacs_visible,1,real_sac,coverage=partial; missed: x 230-390 y 90-200 (~15 sacs); x 120-240 y 190-290 (~8 sacs); x 760-860 y 60-220 (~12 sacs); x 310-360 y 790-860 (~3 sacs); x 410-470 y 880-950 (~4 sacs); x 520-660 y 880-950 (~6 sacs); x 470-490 y 50-80 (~1 sac)
+inat_741957170,male_sacs_visible,2,real_sac,
+inat_741957170,male_sacs_visible,3,real_sac,one sac in bunch
+inat_741957170,male_sacs_visible,4,real_sac,
+inat_741957170,male_sacs_visible,5,real_sac,
+inat_741957170,male_sacs_visible,6,real_sac,
+inat_741957170,male_sacs_visible,7,unclear,"tiny bud at node, too small"
+inat_741957170,male_sacs_visible,8,real_sac,cluster
+inat_741957170,male_sacs_visible,9,real_sac,cluster
+inat_741957170,male_sacs_visible,10,real_sac,
+inat_741957170,male_sacs_visible,11,real_sac,
+inat_741957170,male_sacs_visible,12,real_sac,
+inat_741957170,male_sacs_visible,13,unclear,"tiny buds at node, too small"
+inat_741957170,male_sacs_visible,14,real_sac,
+inat_741957170,male_sacs_visible,15,unclear,small partly hidden bud at photo edge
+inat_741957170,male_sacs_visible,16,unclear,"tiny bud at node, duplicate area of 7/13"
+inat_741957170,male_sacs_visible,17,real_sac,
+inat_741957170,male_sacs_visible,18,unclear,cut by top edge of photo
+inat_741957170,male_sacs_visible,19,real_sac,cluster
+inat_741957170,male_sacs_visible,20,real_sac,box a bit loose
+inat_741957170,male_sacs_visible,21,real_sac,cluster
+inat_741957170,male_sacs_visible,22,unclear,"off-centre duplicate of 4, mostly stem"
+inat_741957170,male_sacs_visible,23,real_sac,same sac as 20
+inat_741957170,male_sacs_visible,24,unclear,"off-centre duplicate of 6, sac at box edge"
+inat_741957244,male_sacs_visible,1,real_sac,"coverage=most; missed: x 1020-1060 y 380-420 (~1 sac, blurred); x 320-350 y 840-870 (~1 sac, blurred); x 890-920 y 1000-1030 (~1 sac); x 550-580 y 1180-1210 (~1 sac, blurred); x 940-1000 y 860-900 (~2 sacs)"
+inat_741957244,male_sacs_visible,2,real_sac,
+inat_741957244,male_sacs_visible,3,real_sac,
+inat_741957244,male_sacs_visible,4,real_sac,
+inat_741957244,male_sacs_visible,5,real_sac,
+inat_741957244,male_sacs_visible,6,real_sac,
+inat_741957244,male_sacs_visible,7,real_sac,sac lying sideways
+inat_741957244,male_sacs_visible,8,real_sac,
+inat_741957244,male_sacs_visible,9,real_sac,
+inat_741957244,male_sacs_visible,10,real_sac,
+inat_741957244,male_sacs_visible,11,real_sac,out of focus
+inat_741957244,male_sacs_visible,12,real_sac,
+inat_741957244,male_sacs_visible,13,real_sac,
+inat_741957244,male_sacs_visible,14,real_sac,out of focus
+inat_741957244,male_sacs_visible,15,real_sac,out of focus
+inat_741957244,male_sacs_visible,16,real_sac,partly behind stem
+inat_741957244,male_sacs_visible,17,unclear,"small bud and stalk, box off-centre"
+inat_741957244,male_sacs_visible,18,real_sac,"open male flower, lower part"
+inat_741957244,male_sacs_visible,19,unclear,between open flower and sac
+inat_741957244,male_sacs_visible,20,real_sac,out of focus
+inat_741957244,male_sacs_visible,21,real_sac,small sac
+inat_741957244,male_sacs_visible,22,real_sac,out of focus
+inat_741957244,male_sacs_visible,23,real_sac,cluster
+inat_741957244,male_sacs_visible,24,unclear,thin strip across anther tips of open flower
+inat_741957244,male_sacs_visible,25,unclear,"gap between anthers and sac, off target"
+inat_741957244,male_sacs_visible,26,real_sac,overlaps 23
+inat_741957244,male_sacs_visible,27,unclear,"partial, lower anthers of open flower (dup of 18)"
+inat_741957244,male_sacs_visible,28,real_sac,sac partly hidden
+inat_741957244,male_sacs_visible,29,real_sac,
+inat_741957244,male_sacs_visible,30,unclear,blurred blob at leaf base
+inat_741957244,male_sacs_visible,31,real_sac,open male flower
+inat_741957244,male_sacs_visible,32,unclear,oversized box over open flowers and sacs
+inat_741957244,male_sacs_visible,33,real_sac,open male flower
+inat_741957244,male_sacs_visible,34,real_sac,cluster
+inat_741957244,male_sacs_visible,35,real_sac,cluster
+inat_741957244,male_sacs_visible,36,unclear,tiny buds at node
+inat_741957244,male_sacs_visible,37,unclear,"stalks and sac tops, off-centre"
+inat_741957244,male_sacs_visible,38,unclear,"blurred sacs, loose box"
+inat_741957244,male_sacs_visible,39,real_sac,cluster
+inat_741957244,male_sacs_visible,40,unclear,loose duplicate of 7
+inat_741957244,male_sacs_visible,41,not_sac,dark background
+inat_741957244,male_sacs_visible,42,not_sac,leaf
+inat_741957244,male_sacs_visible,43,not_sac,stipule/bract
+inat_741957244,male_sacs_visible,44,unclear,oversized box over flower group
+inat_741957244,male_sacs_visible,45,unclear,"blurred, cut by top edge"
+inat_741957244,male_sacs_visible,46,unclear,"blurred blob, dup of 30"
+inat_741957244,male_sacs_visible,47,unclear,blurred small sac cluster
+inat_741957244,male_sacs_visible,48,real_sac,open male flower (dup of 31)
+inat_741957244,male_sacs_visible,49,real_sac,"cluster, overlaps 12"
+inat_741957244,male_sacs_visible,50,unclear,"blurred, top edge"
+inat_741957244,male_sacs_visible,51,unclear,strip across tops of two sacs
+inat_741957244,male_sacs_visible,52,not_sac,blurred leaf
+inat_741806211,female_or_no_sacs,,,coverage=none; single detached leaf on a knee
+inat_741749500,female_or_no_sacs,1,not_sac,"coverage=none; distant plant, compact leafy flower heads look female/seeded, no hanging sacs seen (small in frame); leaf of other plant"
+inat_741749500,female_or_no_sacs,2,not_sac,yellow leaflet
+inat_741749500,female_or_no_sacs,3,not_sac,"leafy flower head, no sac shape"
+inat_741749500,female_or_no_sacs,4,not_sac,pale bract/leaf tip
+inat_741749500,female_or_no_sacs,5,not_sac,other plant
+inat_741749500,female_or_no_sacs,6,not_sac,other plant flower spike
+inat_741749500,female_or_no_sacs,7,not_sac,leafy tip
+inat_741750490,female_or_no_sacs,1,not_sac,coverage=none; field of female plants with white-haired colas; leaf
+inat_741750490,female_or_no_sacs,2,not_sac,leaf
+inat_741750490,female_or_no_sacs,3,not_sac,leaf
+inat_741750490,female_or_no_sacs,4,not_sac,leaf
+inat_741750490,female_or_no_sacs,5,not_sac,leaf
+inat_741750490,female_or_no_sacs,6,not_sac,leaf
+inat_741750490,female_or_no_sacs,7,not_sac,leaf
+inat_741750490,female_or_no_sacs,8,not_sac,leaf
+inat_741750490,female_or_no_sacs,9,not_sac,leaf
+inat_741750490,female_or_no_sacs,10,not_sac,leaf
+inat_741750490,female_or_no_sacs,11,not_sac,leaf
+inat_741750490,female_or_no_sacs,12,not_sac,leaf
+inat_741750490,female_or_no_sacs,13,not_sac,leaf
+inat_741750490,female_or_no_sacs,14,not_sac,leaf
+inat_741750490,female_or_no_sacs,15,not_sac,leaf
+inat_741750490,female_or_no_sacs,16,not_sac,leaf
+inat_741750490,female_or_no_sacs,17,not_sac,leaf
+inat_741743734,female_or_no_sacs,1,not_sac,coverage=none; seeded female hemp plant; leaf/bract
+inat_741743734,female_or_no_sacs,2,not_sac,bract
+inat_741743734,female_or_no_sacs,3,not_sac,seed in female calyx
+inat_741743734,female_or_no_sacs,4,not_sac,pale calyx/seed in leafy top
+inat_741743734,female_or_no_sacs,5,not_sac,seed/calyx
+inat_741743734,female_or_no_sacs,6,not_sac,seed/calyx
+inat_741743734,female_or_no_sacs,7,not_sac,leaf base
+inat_741743734,female_or_no_sacs,8,not_sac,calyx in leafy top
+inat_741743734,female_or_no_sacs,9,not_sac,bright spot on ground litter
+inat_741743734,female_or_no_sacs,10,not_sac,seed in calyx
+inat_741743734,female_or_no_sacs,11,not_sac,leaf detail
+inat_741743734,female_or_no_sacs,12,not_sac,seed/calyx
+inat_741743734,female_or_no_sacs,13,not_sac,leaf tip in female top
+inat_741743750,female_or_no_sacs,1,not_sac,"coverage=none; seeded female hemp plant, seeds in bracts; seed in female bract, stalkless"
+inat_741743750,female_or_no_sacs,2,not_sac,small leaflets
+inat_741743750,female_or_no_sacs,3,not_sac,dried bracts
+inat_741743750,female_or_no_sacs,4,not_sac,seeded calyx
+inat_741743750,female_or_no_sacs,5,not_sac,leaf/bract
+inat_741743750,female_or_no_sacs,6,not_sac,seeded calyx
+inat_741743750,female_or_no_sacs,7,not_sac,leaf next to dry bract
+inat_741743750,female_or_no_sacs,8,not_sac,bracts
+inat_741721383,female_or_no_sacs,1,not_sac,coverage=none; female with seeded calyxes and dried brown stigmas; out-of-focus pale calyx/seed husk
+inat_741721383,female_or_no_sacs,2,not_sac,blurred background
+inat_741719141,female_or_no_sacs,1,not_sac,"coverage=none; leaf held in hand, small female cluster at node; blurred background vegetation"
+inat_741719141,female_or_no_sacs,2,not_sac,blurred background vegetation
+inat_741719141,female_or_no_sacs,3,not_sac,blurred background vegetation
+inat_741719141,female_or_no_sacs,4,not_sac,blurred background vegetation
+inat_741719141,female_or_no_sacs,5,not_sac,blurred background vegetation
+inat_741719141,female_or_no_sacs,6,not_sac,blurred background vegetation
+inat_741719141,female_or_no_sacs,7,not_sac,blurred background vegetation
+inat_741719141,female_or_no_sacs,8,not_sac,blurred background vegetation
+inat_741719141,female_or_no_sacs,9,not_sac,blurred background vegetation
+inat_741719141,female_or_no_sacs,10,not_sac,blurred background vegetation
+inat_741719141,female_or_no_sacs,11,not_sac,blurred background vegetation

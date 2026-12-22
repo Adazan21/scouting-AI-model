@@ -1,0 +1,10 @@
+file,n_clusters,confidence(high/medium/low),note
+inaturalist_71737257.jpg,10,high,"Sharp close-up; 7 clear clusters along stem plus 3 blurred/edge-cut ones (top edge, two at bottom edge)"
+inaturalist_722926783.jpg,33,medium,"Many tiny node clusters (10-50 px); boxes 1-5 are blurred background clusters; a few more out-of-focus clusters at right edge/bottom not boxed"
+inaturalist_744557262.jpg,32,medium,"Full-bloom plant; one box per panicle or panicle segment, long diagonal panicles split so boxes stay snug; scattered loose sacs in the centre and lower stem not all covered"
+inaturalist_84464863.jpg,10,high,"Single flowering branch; each node bunch boxed, last one cut by bottom edge"
+inaturalist_89439137.jpg,11,low,"Macro of one continuous inflorescence filling the frame; split into 11 adjacent sub-clusters, partition is arbitrary (top two are out of focus); could equally be 1-4 big boxes"
+inaturalist_89439171.jpg,20,low,"Distant plant; boxes are whole panicles/segments, individual sacs not resolvable; upper panicles reliable, lower-left branches mixed with dry grass left unboxed (incomplete)"
+inaturalist_90286539.jpg,15,medium,"Small male plant among nettles; tiny (15-30 px) clusters of open cream flowers along main stem and a second stem lower right; boxes 9 and 12 weakest"
+inaturalist_90286559.jpg,3,medium,"Two out-of-focus purple-tinged sac groups either side of stem at top centre, one small open-flower cluster at right edge; possible single flower at mid-stem node (x375 y575) not boxed"
+inaturalist_9597096.jpg,5,high,"Sharp macro; two blurred sac groups at top, left bunch, centre open flower with stamens, bottom bunch incl. open flower"

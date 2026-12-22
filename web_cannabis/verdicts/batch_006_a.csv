@@ -1,0 +1,169 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_396528265,male_sacs_visible,1,real_sac,coverage=partial; missed: x 470-650 y 290-580 (~25 sacs); x 540-700 y 590-830 (~20 sacs); x 570-700 y 930-1010 (~10 sacs)
+inat_396528265,male_sacs_visible,2,real_sac,
+inat_396528265,male_sacs_visible,3,real_sac,
+inat_396528265,male_sacs_visible,4,real_sac,
+inat_396528265,male_sacs_visible,5,real_sac,
+inat_396528265,male_sacs_visible,6,real_sac,
+inat_396528265,male_sacs_visible,7,real_sac,slightly blurred
+inat_396528265,male_sacs_visible,8,unclear,"whole inflorescence in one box, overlaps single-sac boxes"
+inat_396528265,male_sacs_visible,9,unclear,blurred shadow between sacs
+inat_396528265,male_sacs_visible,10,real_sac,
+inat_396528265,male_sacs_visible,11,real_sac,
+inat_396528265,male_sacs_visible,12,unclear,"whole inflorescence in one box, overlaps single-sac boxes"
+inat_396528265,male_sacs_visible,13,real_sac,
+inat_396528265,male_sacs_visible,14,real_sac,blurred
+inat_396528265,male_sacs_visible,15,real_sac,blurred
+inat_396528265,male_sacs_visible,16,unclear,"whole inflorescence in one box, overlaps single-sac boxes"
+inat_396528265,male_sacs_visible,17,real_sac,
+inat_396528265,male_sacs_visible,18,real_sac,
+inat_396528265,male_sacs_visible,19,real_sac,cluster
+inat_396528265,male_sacs_visible,20,unclear,"blurred, box between sacs"
+inat_396528265,male_sacs_visible,21,real_sac,
+inat_396528265,male_sacs_visible,22,real_sac,blurred
+inat_396528265,male_sacs_visible,23,unclear,"tip spike of tiny immature buds, blurred"
+inat_396528265,male_sacs_visible,24,real_sac,
+inat_396528265,male_sacs_visible,25,unclear,small box between sacs
+inat_396528265,male_sacs_visible,26,real_sac,
+inat_396528265,male_sacs_visible,27,real_sac,cluster
+inat_396528265,male_sacs_visible,28,unclear,blurred small buds
+inat_396528265,male_sacs_visible,29,unclear,small box on stem beside sac
+inat_396528265,male_sacs_visible,30,real_sac,blurred
+inat_396528265,male_sacs_visible,31,unclear,"pale object beside sac, maybe opening flower"
+inat_396528265,male_sacs_visible,32,real_sac,cluster
+inat_396393483,unclear,1,not_sac,"coverage=none; young plant seen from above, growing tip (x 730-830 y 610-680) blurred, cannot tell if tiny buds are male; box 1: leaf of another plant"
+inat_396393483,unclear,2,not_sac,soil
+inat_396393483,unclear,3,not_sac,leaf of another plant
+inat_396393501,unclear,1,not_sac,"coverage=none; tiny rounded buds at growing tip (x 700-800 y 570-650) could be very young male buds, too small to tell; box 1: stipule / petiole base"
+inat_398223239,male_sacs_visible,1,real_sac,coverage=partial; immature pointed male buds; missed: x 290-450 y 220-520 (~25 sacs); x 440-610 y 570-680 (~10 sacs); x 570-720 y 800-960 (~8 sacs)
+inat_398223239,male_sacs_visible,2,real_sac,
+inat_398223239,male_sacs_visible,3,real_sac,
+inat_398223239,male_sacs_visible,4,real_sac,
+inat_398223239,male_sacs_visible,5,unclear,blurred lone bud at lower node
+inat_398223239,male_sacs_visible,6,real_sac,
+inat_398223239,male_sacs_visible,7,real_sac,
+inat_398223239,male_sacs_visible,8,real_sac,
+inat_398223239,male_sacs_visible,9,real_sac,
+inat_398223239,male_sacs_visible,10,real_sac,
+inat_398223239,male_sacs_visible,11,real_sac,
+inat_398223239,male_sacs_visible,12,real_sac,
+inat_398223239,male_sacs_visible,13,real_sac,cluster
+inat_398223239,male_sacs_visible,14,real_sac,
+inat_398223239,male_sacs_visible,15,not_sac,background blob
+inat_398223239,male_sacs_visible,16,real_sac,
+inat_398223239,male_sacs_visible,17,unclear,"mostly stem, sac at edge"
+inat_398223239,male_sacs_visible,18,unclear,"off target, bud at box edge"
+inat_398223239,male_sacs_visible,19,real_sac,
+inat_398223239,male_sacs_visible,20,real_sac,cluster
+inat_398223239,male_sacs_visible,21,not_sac,background
+inat_398223239,male_sacs_visible,22,real_sac,cluster
+inat_398223239,male_sacs_visible,23,not_sac,background
+inat_391467662,male_sacs_visible,1,real_sac,coverage=partial; cluster; missed: x 540-640 y 540-690 (~12 sacs); box 1: cluster
+inat_391467662,male_sacs_visible,2,real_sac,cluster
+inat_391467662,male_sacs_visible,3,real_sac,
+inat_384080038,male_sacs_visible,1,unclear,coverage=partial; box 1 covers only top of a sac plus stipule; missed: x 1190-1290 y 90-250 (~12 sacs); x 1130-1330 y 250-420 (~10 sacs); x 1090-1180 y 470-520 (~4 sacs)
+inat_384080038,male_sacs_visible,2,real_sac,
+inat_384080038,male_sacs_visible,3,real_sac,
+inat_384080038,male_sacs_visible,4,real_sac,
+inat_384080038,male_sacs_visible,5,real_sac,
+inat_384080038,male_sacs_visible,6,real_sac,
+inat_384080038,male_sacs_visible,7,real_sac,
+inat_384080038,male_sacs_visible,8,real_sac,
+inat_384080038,male_sacs_visible,9,real_sac,
+inat_384080038,male_sacs_visible,10,not_sac,stipule / petiole
+inat_384080038,male_sacs_visible,11,real_sac,
+inat_384080038,male_sacs_visible,12,real_sac,cluster
+inat_384080038,male_sacs_visible,13,real_sac,
+inat_384080038,male_sacs_visible,14,unclear,blurred dark gap between sacs
+inat_384080038,male_sacs_visible,15,real_sac,
+inat_384080038,male_sacs_visible,16,unclear,"shadowed, sac partly hidden"
+inat_384080038,male_sacs_visible,17,real_sac,
+inat_384080038,male_sacs_visible,18,not_sac,leaf bud
+inat_384080038,male_sacs_visible,19,unclear,shadowed gap between sacs
+inat_384080038,male_sacs_visible,20,real_sac,blurred
+inat_384080038,male_sacs_visible,21,real_sac,
+inat_384080038,male_sacs_visible,22,not_sac,pale bract / leaf
+inat_384080038,male_sacs_visible,23,not_sac,stipule
+inat_361208044,male_sacs_visible,1,real_sac,coverage=partial; missed: x 640-760 y 390-490 (~6 sacs); x 680-760 y 490-570 (~8 small sacs); x 620-760 y 260-350 (~5 small buds)
+inat_361208044,male_sacs_visible,2,real_sac,
+inat_361208044,male_sacs_visible,3,real_sac,
+inat_361208044,male_sacs_visible,4,real_sac,
+inat_361208044,male_sacs_visible,5,real_sac,
+inat_361208044,male_sacs_visible,6,real_sac,
+inat_361208044,male_sacs_visible,7,unclear,"mostly background, small sacs at left edge"
+inat_361208044,male_sacs_visible,8,unclear,tiny immature buds
+inat_361208044,male_sacs_visible,9,unclear,tiny immature buds
+inat_361208044,male_sacs_visible,10,unclear,tiny immature buds
+inat_361208044,male_sacs_visible,11,real_sac,
+inat_361208044,male_sacs_visible,12,real_sac,
+inat_361208044,male_sacs_visible,13,unclear,"tiny, cannot tell"
+inat_361208044,male_sacs_visible,14,real_sac,cluster
+inat_359297101,male_sacs_visible,1,real_sac,coverage=most; missed: x 900-1000 y 860-960 (~8 sacs and open flowers); x 920-1010 y 180-300 (~5 sacs)
+inat_359297101,male_sacs_visible,2,real_sac,
+inat_359297101,male_sacs_visible,3,real_sac,
+inat_359297101,male_sacs_visible,4,real_sac,
+inat_359297101,male_sacs_visible,5,real_sac,
+inat_359297101,male_sacs_visible,6,real_sac,
+inat_359297101,male_sacs_visible,7,real_sac,
+inat_359297101,male_sacs_visible,8,real_sac,
+inat_359297101,male_sacs_visible,9,real_sac,
+inat_359297101,male_sacs_visible,10,real_sac,
+inat_359297101,male_sacs_visible,11,real_sac,
+inat_359297101,male_sacs_visible,12,real_sac,
+inat_359297101,male_sacs_visible,13,real_sac,blurred
+inat_359297101,male_sacs_visible,14,real_sac,open flower
+inat_359297101,male_sacs_visible,15,real_sac,
+inat_359297101,male_sacs_visible,16,real_sac,blurred
+inat_359297101,male_sacs_visible,17,real_sac,open flower
+inat_359297101,male_sacs_visible,18,unclear,blurred small buds
+inat_359297101,male_sacs_visible,19,real_sac,
+inat_359297101,male_sacs_visible,20,real_sac,open flower
+inat_359297101,male_sacs_visible,21,real_sac,cluster
+inat_359297101,male_sacs_visible,22,real_sac,open flower
+inat_359297101,male_sacs_visible,23,real_sac,blurred
+inat_359297101,male_sacs_visible,24,real_sac,"cluster, open flower"
+inat_359297101,male_sacs_visible,25,real_sac,open flower
+inat_359297101,male_sacs_visible,26,unclear,"mostly stem, sac partly hidden"
+inat_359297101,male_sacs_visible,27,unclear,blurred
+inat_359297101,male_sacs_visible,28,real_sac,
+inat_359297101,male_sacs_visible,29,real_sac,
+inat_359297101,male_sacs_visible,30,real_sac,cluster
+inat_359297101,male_sacs_visible,31,real_sac,
+inat_359297101,male_sacs_visible,32,not_sac,"off target, background"
+inat_359297101,male_sacs_visible,33,real_sac,"cluster, open flower"
+inat_359297101,male_sacs_visible,34,not_sac,background
+inat_359297101,male_sacs_visible,35,unclear,blurred open flower parts
+inat_359297101,male_sacs_visible,36,unclear,thin box on sac edge
+inat_359297101,male_sacs_visible,37,unclear,gap between buds
+inat_359297101,male_sacs_visible,38,unclear,between sacs
+inat_359297101,male_sacs_visible,39,unclear,between sacs
+inat_359297101,male_sacs_visible,40,unclear,between sacs
+inat_359297101,male_sacs_visible,41,unclear,stalk between sacs
+inat_359297101,male_sacs_visible,42,unclear,blurred
+inat_359297101,male_sacs_visible,43,real_sac,
+inat_359297101,male_sacs_visible,44,real_sac,open flower
+inat_359297101,male_sacs_visible,45,real_sac,blurred
+inat_359297101,male_sacs_visible,46,unclear,blurred
+inat_359297101,male_sacs_visible,47,not_sac,background
+inat_359297101,male_sacs_visible,48,unclear,blurred bud
+inat_359297101,male_sacs_visible,49,real_sac,
+inat_359297101,male_sacs_visible,50,unclear,large box on small bud cluster
+inat_359297101,male_sacs_visible,51,real_sac,open flower
+inat_359297101,male_sacs_visible,52,unclear,small blurred bud
+inat_359297101,male_sacs_visible,53,unclear,blurred small buds
+inat_359297101,male_sacs_visible,54,unclear,blurred small buds
+inat_359297101,male_sacs_visible,55,unclear,blurred
+inat_359297101,male_sacs_visible,56,unclear,"tip of immature buds, blurred"
+inat_359297864,male_sacs_visible,1,real_sac,"coverage=partial; macro; missed: x 680-1020 y 520-820 (~7 sharp sacs); x 850-1050 y 40-320 (~3 sacs); x 440-680 y 600-920 (~3 open flowers, blurred); x 500-1050 y 950-1200 (~10 blurred sacs)"
+inat_359297864,male_sacs_visible,2,real_sac,
+inat_359297864,male_sacs_visible,3,real_sac,box somewhat large
+inat_359297864,male_sacs_visible,4,unclear,sac cut by image edge
+inat_359297864,male_sacs_visible,5,unclear,lower half of sac in box 1
+inat_359297864,male_sacs_visible,6,unclear,blurred stalk / open flower
+inat_359297864,male_sacs_visible,7,unclear,blurred open flower
+inat_359297864,male_sacs_visible,8,unclear,blurred
+inat_359297864,male_sacs_visible,9,not_sac,"off target, thin box below sac"
+inat_359297864,male_sacs_visible,10,unclear,"off target, bottom of sac at edge"
+inat_359298115,unclear,1,not_sac,"coverage=none; young plant, only one possible pre-flower bud at node (box 3), too small to tell; box 1: stipule on stem"
+inat_359298115,unclear,2,not_sac,leaf buds
+inat_359298115,unclear,3,unclear,"small round bud at node, maybe male pre-flower"

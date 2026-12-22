@@ -1,0 +1,13 @@
+id,verdict,note
+M0145,real_sac,single pale ridged oval on short stalk at node beside stipule; early preflower
+M0146,unclear,smooth oval body hanging in female bud under orange light; similar to labelled ones above but could be calyx
+M0147,not_sac,blurred leaf and small stipule next to a labelled sac
+M0148,not_sac,box sits on the junction between two labelled sacs; no separate sac; inside cluster label
+M0149,real_sac,box covers several sacs; overlaps existing single-sac labels
+M0150,real_sac,box covers a whole cluster of about six sacs; same photo as M0151
+M0151,real_sac,box covers a whole cluster of about six sacs; same photo as M0150 (train and valid)
+M0152,not_sac,leaf and hairy stem
+M0153,not_sac,blurred pinkish round patch at base of a female flower with pistils; same photo as M0155
+M0154,real_sac,cluster of several tiny young sacs at bottom-left corner of photo
+M0155,not_sac,blurred pinkish round patch at base of a female flower with pistils; same photo as M0153
+M0156,unclear,blurred pale lump behind an opening sac at photo edge; box mostly off any clear sac

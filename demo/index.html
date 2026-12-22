@@ -66,6 +66,9 @@
     #placeholder { color: #777; padding: 5em 1em; }
 
     #status { color: #9a9a9a; font-size: 0.85em; margin-top: 0.7em; min-height: 1.2em; }
+    #reportRow { max-width: 640px; margin: 0.8em auto 0; }
+    #wrongBtn { font-size: 0.9em; padding: 0.8em 1.1em; color: #ddd; }
+    #reportNote { color: #bdbdbd; font-size: 0.85em; margin-top: 0.5em; min-height: 1.2em; overflow-wrap: anywhere; }
     .note { color: #777; font-size: 0.8em; max-width: 640px; margin: 1.5em auto 0; }
   </style>
 </head>
@@ -92,11 +95,17 @@
   </div>
 
   <div id="status"></div>
+
+  <div id="reportRow" class="hidden">
+    <button id="wrongBtn">This result is wrong</button>
+    <div id="reportNote"></div>
+  </div>
   <p class="note">Early test version. It can miss sacs that are small or far away, and can occasionally mark
     something that is not a pollen sac. Check the plant yourself before acting on a result.</p>
 
   <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/ort.webgpu.min.js"></script>
   <script>
+    const PAGE_VERSION = "demo-2026-12-22";   // written into "This result is wrong" reports
     const MODEL_URL = "pollen.onnx";
     const MODEL_CACHE = "pollen-model-v2";
     const TILE = 1280;          // the model looks at 1280 x 1280 pieces
@@ -115,6 +124,9 @@
     const statusBox = document.getElementById("status");
     const liveBtn = document.getElementById("liveBtn");
     const fileInput = document.getElementById("fileInput");
+    const reportRow = document.getElementById("reportRow");
+    const wrongBtn = document.getElementById("wrongBtn");
+    const reportNote = document.getElementById("reportNote");
     const fileLabel = document.getElementById("fileLabel");
     const thorough = document.getElementById("thorough");
 
@@ -127,6 +139,10 @@
     let engine = "";
     let streaming = false;
     let busy = false;
+    // Live frames are copied here before checking, so the exact picture that was judged can be
+    // saved by "This result is wrong". Two take turns: one is being checked, one was last reported.
+    const frames = [document.createElement("canvas"), document.createElement("canvas")];
+    let frameTurn = 0;
 
     function show(el) {
       for (const e of [placeholder, video, photo]) e.classList.toggle("hidden", e !== el);
@@ -276,13 +292,14 @@
     }
 
     const STATUS_SUFFIX = () => ` on this device's ${engine}`;
+    const ENGINE_NAME = () => "in the browser, on the " + engine;
 
     // Nearby boxes are merged into one group. Measured on the test photos: groups of two or more
     // boxes were real 96-100% of the time, a lone low-confidence box only about half the time.
     const CORE_CONF = 0.35;   // a detection this confident can start or form a cluster
     function groupDetections(all) {
       const detections = all.filter(d => d.confidence >= CORE_CONF);
-      const weak = all.filter(d => d.confidence < CORE_CONF);
+      const weak = all.filter(d => d.confidence < CORE_CONF && d.confidence >= 0.2);   // same floor as the server and scoring tools
       const n = detections.length;
       const parent = detections.map((_, i) => i);
       const find = i => { while (parent[i] !== i) { parent[i] = parent[parent[i]]; i = parent[i]; } return i; };
@@ -342,22 +359,173 @@
       return groups;
     }
 
-    function report(detections, width, height, ms) {
-      const groups = groupDetections(detections);
-      drawGroups(groups, width, height);
+    // ---------- Live camera: confirm over several frames ----------
+    // One frame on its own can be a false alarm, so in live mode a strong cluster only counts as
+    // "Pollen detected" once it has been seen in about the same place in LIVE_NEEDED of the last
+    // LIVE_WINDOW frames. Once confirmed it stays until LIVE_GRACE frames in a row miss it, so the
+    // banner does not flicker.
+    const LIVE_WINDOW = 3, LIVE_NEEDED = 2, LIVE_GRACE = 2;
+    const newLiveState = () => ({ tracks: [] });
+
+    // Pure: takes the previous state and this frame's groups (from groupDetections) and returns
+    //   state  - the new state, to pass in with the next frame
+    //   level  - "found" (a confirmed cluster), "confirming" (a strong cluster not yet confirmed),
+    //            "possible" (only weak spots) or "clear"
+    //   groups - what to draw: confirmed clusters as strong, everything else as "possible"
+    // longSide is the longer side of the frame in pixels. Nothing passed in is changed.
+    function trackLive(prev, groups, longSide) {
+      // The camera moves between frames, so boxes are grown generously before comparing them:
+      // by half the cluster's size, and never less than 5% of the frame.
+      const grow = g => {
+        const m = Math.max(0.5 * Math.max(g.xmax - g.xmin, g.ymax - g.ymin), 0.05 * longSide);
+        return [g.xmin - m, g.ymin - m, g.xmax + m, g.ymax + m];
+      };
+      const touches = (a, b) => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3];
       const strong = groups.filter(g => g.strong);
+      const used = new Set();
+      const tracks = [];
+      // Clusters already being followed: seen again in this frame, or missed?
+      for (const t of prev.tracks) {
+        const box = grow(t.group);
+        const i = strong.findIndex((g, k) => !used.has(k) && touches(box, grow(g)));
+        if (i >= 0) used.add(i);
+        const seen = i >= 0;
+        const hits = [...t.hits, seen].slice(-LIVE_WINDOW);
+        const misses = seen ? 0 : t.misses + 1;
+        if (misses >= LIVE_GRACE) continue;                  // gone: stop following it
+        tracks.push({
+          group: seen ? strong[i] : t.group,                 // a missed cluster keeps its last position
+          hits, misses,
+          confirmed: t.confirmed || hits.filter(Boolean).length >= LIVE_NEEDED,
+        });
+      }
+      // Strong clusters that match nothing followed so far start a new, unconfirmed track.
+      strong.forEach((g, k) => {
+        if (!used.has(k)) tracks.push({ group: g, hits: [true], misses: 0, confirmed: false });
+      });
+
+      const confirmed = tracks.filter(t => t.confirmed);
+      const pending = tracks.filter(t => !t.confirmed && t.misses === 0);
+      const held = confirmed.filter(t => t.misses > 0).map(t => grow(t.group));
+      // Weak spots are shown as they are, except where a confirmed cluster is being held over.
+      const weak = groups.filter(g => !g.strong && !held.some(h => touches(h, grow(g))));
+      const shown = [
+        ...confirmed.map(t => ({ ...t.group, strong: true })),
+        ...pending.map(t => ({ ...t.group, strong: false })),
+        ...weak,
+      ];
+      const level = confirmed.length ? "found" : pending.length ? "confirming" : weak.length ? "possible" : "clear";
+      return { state: { tracks }, level, groups: shown };
+    }
+
+    let liveState = newLiveState();
+    let lastResult = null;   // what the page last told the user, kept for "This result is wrong"
+
+    // live: true for camera frames. image: the picture that was checked (a file, blob or canvas).
+    function report(detections, width, height, ms, live, image) {
+      const groups = groupDetections(detections);
+      let shown = groups;
+      let level = groups.some(g => g.strong) ? "found" : groups.length ? "possible" : "clear";
+      if (live) {
+        const tracked = trackLive(liveState, groups, Math.max(width, height));
+        liveState = tracked.state;
+        shown = tracked.groups;
+        level = tracked.level;
+      }
+      drawGroups(shown, width, height);
+      const strong = shown.filter(g => g.strong);
       const sacs = list => list.reduce((s, g) => s + g.count, 0);
       const plural = (k, word) => `${k} ${word}${k === 1 ? "" : "s"}`;
-      if (strong.length) {
+      if (level === "found") {
         const top = Math.max(...strong.map(g => g.top));
         setVerdict(`Pollen detected: ${plural(sacs(strong), "sac")} in ${plural(strong.length, "cluster")} (most confident ${Math.round(top * 100)}%)`, "found");
-      } else if (groups.length) {
-        setVerdict(`Possible pollen, look closer: ${plural(groups.length, "spot")} marked`, "error");
+      } else if (level === "confirming") {
+        setVerdict("Possible pollen, hold steady...", "error");
+      } else if (level === "possible") {
+        setVerdict(`Possible pollen, look closer: ${plural(shown.length, "spot")} marked`, "error");
       } else {
         setVerdict("No pollen sacs found", "clear");
       }
       statusBox.textContent = `Checked a ${width} x ${height} image in ${(ms / 1000).toFixed(1)} s` + STATUS_SUFFIX();
+      lastResult = { live: !!live, width, height, detections, groups, shown, level, text: verdict.textContent, image };
+      reportRow.classList.remove("hidden");
     }
+
+    // ---------- "This result is wrong": save the picture and the result on this device ----------
+    function hideReport() {
+      lastResult = null;
+      reportRow.classList.add("hidden");
+      reportNote.textContent = "";
+    }
+
+    // An ordinary browser download. Nothing is sent anywhere.
+    function saveFile(blob, name) {
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(blob);
+      link.download = name;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(link.href), 60000);
+    }
+
+    // The checked picture as a JPEG: a JPEG file is kept exactly as it is, anything else is converted.
+    async function reportImage(image) {
+      if (image instanceof Blob && image.type === "image/jpeg") return image;
+      let canvas = image;
+      if (image instanceof Blob) {
+        const bitmap = await createImageBitmap(image);
+        canvas = document.createElement("canvas");
+        canvas.width = bitmap.width;
+        canvas.height = bitmap.height;
+        canvas.getContext("2d").drawImage(bitmap, 0, 0);
+      }
+      const blob = await new Promise(done => canvas.toBlob(done, "image/jpeg", 0.92));
+      if (!blob) throw new Error("the picture could not be saved");
+      return blob;
+    }
+
+    function reportDetails(r, when, imageName) {
+      const n = v => Math.round(v * 10) / 10;
+      const box = d => ({ xmin: n(d.xmin), ymin: n(d.ymin), xmax: n(d.xmax), ymax: n(d.ymax) });
+      const sac = d => ({ ...box(d), confidence: Math.round(d.confidence * 1000) / 1000 });
+      const group = g => ({ ...box(g), sacs: g.count, top_confidence: Math.round(g.top * 1000) / 1000, strong: g.strong, members: g.members.map(sac) });
+      return {
+        page_version: PAGE_VERSION,
+        engine: ENGINE_NAME(),
+        date: when.toISOString(),
+        mode: r.live ? "live camera" : "photo",
+        image: { file: imageName, width: r.width, height: r.height },
+        verdict: { level: r.level, text: r.text },
+        boxes: r.detections.map(sac),            // every box the detector returned
+        groups: r.groups.map(group),             // how this picture's boxes were grouped
+        shown: r.shown.map(group),               // what was drawn (live mode: after confirming over frames)
+        browser: navigator.userAgent,
+      };
+    }
+
+    async function saveReport() {
+      const r = lastResult;
+      if (!r) return;
+      wrongBtn.disabled = true;
+      try {
+        const when = new Date();
+        const two = v => String(v).padStart(2, "0");
+        const base = `pollen-report-${when.getFullYear()}${two(when.getMonth() + 1)}${two(when.getDate())}` +
+                     `-${two(when.getHours())}${two(when.getMinutes())}${two(when.getSeconds())}`;
+        const details = reportDetails(r, when, base + ".jpg");
+        saveFile(await reportImage(r.image), base + ".jpg");
+        await new Promise(done => setTimeout(done, 500));   // browsers can drop two downloads at once
+        saveFile(new Blob([JSON.stringify(details, null, 2)], { type: "application/json" }), base + ".json");
+        reportNote.textContent = `Saved two files on this device: ${base}.jpg and ${base}.json. ` +
+          "Please send both to whoever gave you this link.";
+      } catch (err) {
+        console.error(err);
+        reportNote.textContent = "Could not save the report: " + err.message;
+      }
+      wrongBtn.disabled = false;
+    }
+    wrongBtn.addEventListener("click", saveReport);
 
     function drawGroups(groups, width, height) {
       overlay.width = width;
@@ -420,6 +588,8 @@
         return;
       }
       clearOverlay();
+      hideReport();
+      liveState = newLiveState();
       video.srcObject = stream;
       show(video);
       streaming = true;
@@ -436,12 +606,17 @@
         const started = performance.now();
         try {
           const w = video.videoWidth, h = video.videoHeight;
-          const detections = await detect(video, w, h, LIVE_MAX_SIDE);
-          if (streaming) report(detections, w, h, performance.now() - started);
+          const frame = frames[frameTurn ^= 1];
+          frame.width = w;
+          frame.height = h;
+          frame.getContext("2d").drawImage(video, 0, 0, w, h);
+          const detections = await detect(frame, w, h, LIVE_MAX_SIDE);
+          if (streaming) report(detections, w, h, performance.now() - started, true, frame);
         } catch (err) {
           console.error(err);
           setVerdict("The detector stopped: " + err.message, "error");
           stopLive();
+          hideReport();
         }
         busy = false;
         await new Promise(r => setTimeout(r, 100));
@@ -460,6 +635,7 @@
       if (streaming) {
         stopLive();
         clearOverlay();
+        hideReport();
         show(placeholder);
         setVerdict("Ready. Start the camera or choose a photo.");
         statusBox.textContent = "";
@@ -477,6 +653,7 @@
       while (busy) await new Promise(r => setTimeout(r, 100));
       busy = true;
       clearOverlay();
+      hideReport();
       photo.src = URL.createObjectURL(file);
       show(photo);
       setVerdict("Checking the photo...");
@@ -488,7 +665,7 @@
         const detections = await detect(photo, w, h, thorough.checked ? 0 : PHOTO_MAX_SIDE, (done, total) => {
           if (total > 1) setVerdict(`Checking the photo... part ${done} of ${total}`);
         });
-        report(detections, w, h, performance.now() - started);
+        report(detections, w, h, performance.now() - started, false, file);
       } catch (err) {
         console.error(err);
         setVerdict("Could not check that photo: " + err.message, "error");

@@ -1,0 +1,134 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_115387572,female_or_no_sacs,1,not_sac,coverage=none; female bud with white pistils; female pistils / background
+inat_115387572,female_or_no_sacs,2,not_sac,female pistils
+inat_115387572,female_or_no_sacs,3,not_sac,female calyx with white hairs
+inat_115387572,female_or_no_sacs,4,not_sac,blurred female flowers
+inat_115387572,female_or_no_sacs,5,not_sac,pistil hairs / background
+inat_115387663,female_or_no_sacs,1,not_sac,coverage=none; female top with white pistils; blurred leaf
+inat_115387728,female_or_no_sacs,,,coverage=none; female top with white pistils
+inat_113503792,male_sacs_visible,1,real_sac,coverage=partial; missed: x 460-570 y 100-310 (~25 sacs); x 430-560 y 380-560 (~15 sacs); x 380-600 y 720-990 (~25 sacs incl. open flowers); x 530-600 y 1400-1500 (~8 sacs); cluster
+inat_113503792,male_sacs_visible,2,real_sac,
+inat_113503792,male_sacs_visible,3,real_sac,cluster
+inat_113503792,male_sacs_visible,4,real_sac,
+inat_113503792,male_sacs_visible,5,real_sac,cluster of small buds
+inat_113503792,male_sacs_visible,6,real_sac,cluster
+inat_113503792,male_sacs_visible,7,real_sac,
+inat_113503792,male_sacs_visible,8,real_sac,sac starting to open
+inat_113503792,male_sacs_visible,9,real_sac,
+inat_113503792,male_sacs_visible,10,real_sac,small
+inat_113503792,male_sacs_visible,11,real_sac,cluster; inside box 3
+inat_113503792,male_sacs_visible,12,unclear,"tiny buds at node, too small to tell"
+inat_113503792,male_sacs_visible,13,real_sac,cluster; overlaps box 7
+inat_113504345,male_sacs_visible,1,real_sac,coverage=partial; missed: x 300-560 y 780-1000 (~20 sacs and open flowers)
+inat_113504345,male_sacs_visible,2,unclear,"duplicate of box 1, cuts off lower half of the sac"
+inat_113504345,male_sacs_visible,3,unclear,small bud or stipule at node
+inat_113504401,male_sacs_visible,1,not_sac,coverage=partial; missed: x 330-430 y 280-430 (~15 sacs); x 400-520 y 520-620 (~15 sacs and open flowers); x 380-560 y 720-790 (~6 sacs); x 580-640 y 890-950 (~3 sacs); blurred leaf of another plant
+inat_113504401,male_sacs_visible,2,not_sac,grass spikelet anther
+inat_113504401,male_sacs_visible,3,not_sac,grass spikelet anther
+inat_113504401,male_sacs_visible,4,real_sac,cluster; box also holds some leaf
+inat_113504401,male_sacs_visible,5,real_sac,
+inat_113504401,male_sacs_visible,6,real_sac,cluster; overlaps boxes 5 and 7
+inat_113504401,male_sacs_visible,7,real_sac,
+inat_113087267,female_or_no_sacs,1,not_sac,"coverage=none; whole female plant seen from far, pistillate tops, no male sacs found on enlargement; stone / gravel"
+inat_113087267,female_or_no_sacs,2,not_sac,leaf of another plant
+inat_113087267,female_or_no_sacs,3,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,4,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,5,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,6,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,7,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,8,not_sac,leaf of another plant
+inat_113087267,female_or_no_sacs,9,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,10,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,11,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,12,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,13,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,14,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,15,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,16,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,17,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,18,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,19,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,20,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,21,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,22,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,23,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,24,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,25,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,26,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,27,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,28,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,29,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,30,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,31,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,32,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,33,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,34,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,35,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,36,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,37,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,38,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,39,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,40,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,41,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,42,not_sac,leaf of another plant
+inat_113087267,female_or_no_sacs,43,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,44,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,45,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,46,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,47,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,48,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,49,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,50,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,51,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,52,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,53,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,54,not_sac,leaf of another plant
+inat_113087267,female_or_no_sacs,55,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,56,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,57,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,58,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,59,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,60,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,61,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,62,not_sac,stone / gravel
+inat_113087267,female_or_no_sacs,63,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,64,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,65,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,66,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087267,female_or_no_sacs,67,not_sac,"leaf or female flower part, plant seen from far"
+inat_113087273,female_or_no_sacs,1,not_sac,coverage=none; female plant with pistils; leaf serration / leaf
+inat_113087273,female_or_no_sacs,2,not_sac,female calyx
+inat_113087273,female_or_no_sacs,3,not_sac,leaf serration / leaf
+inat_113087273,female_or_no_sacs,4,not_sac,leaf serration / leaf
+inat_113087273,female_or_no_sacs,5,not_sac,stone
+inat_113087273,female_or_no_sacs,6,not_sac,female flower
+inat_113087273,female_or_no_sacs,7,not_sac,leaf serration / leaf
+inat_113087273,female_or_no_sacs,8,not_sac,leaf serration / leaf
+inat_113087273,female_or_no_sacs,9,not_sac,leaf serration / leaf
+inat_113087273,female_or_no_sacs,10,not_sac,leaf serration / leaf
+inat_113087273,female_or_no_sacs,11,not_sac,leaf serration / leaf
+inat_113087273,female_or_no_sacs,12,not_sac,leaf serration / leaf
+inat_113087273,female_or_no_sacs,13,not_sac,leaf serration / leaf
+inat_113087273,female_or_no_sacs,14,not_sac,female flower
+inat_113087273,female_or_no_sacs,15,not_sac,leaf serration / leaf
+inat_113087273,female_or_no_sacs,16,not_sac,leaf serration / leaf
+inat_113087273,female_or_no_sacs,17,not_sac,leaf serration / leaf
+inat_113087273,female_or_no_sacs,18,not_sac,leaf tip
+inat_113087273,female_or_no_sacs,19,not_sac,leaf serration / leaf
+inat_113087277,female_or_no_sacs,1,not_sac,coverage=none; female tops with pistils; pistil
+inat_113087277,female_or_no_sacs,2,not_sac,leaf / leaf tip
+inat_113087277,female_or_no_sacs,3,not_sac,female calyx with hairs
+inat_113087277,female_or_no_sacs,4,not_sac,leaf / leaf tip
+inat_113087277,female_or_no_sacs,5,not_sac,leaf / leaf tip
+inat_113087277,female_or_no_sacs,6,not_sac,pistil hairs
+inat_113087277,female_or_no_sacs,7,not_sac,female calyx
+inat_113087277,female_or_no_sacs,8,not_sac,leaf / leaf tip
+inat_113087277,female_or_no_sacs,9,not_sac,leaf / leaf tip
+inat_113087277,female_or_no_sacs,10,not_sac,female flowers
+inat_113087277,female_or_no_sacs,11,not_sac,leaf / leaf tip
+inat_113087277,female_or_no_sacs,12,not_sac,leaf / leaf tip
+inat_113087277,female_or_no_sacs,13,not_sac,female calyx cluster
+inat_113087277,female_or_no_sacs,14,not_sac,leaf / leaf tip
+inat_113087277,female_or_no_sacs,15,not_sac,leaf / leaf tip
+inat_113087277,female_or_no_sacs,16,not_sac,leaf / leaf tip
+inat_110369159,female_or_no_sacs,,,coverage=none; female hemp top with seeded calyxes

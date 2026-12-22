@@ -1,0 +1,34 @@
+split,file,line,verdict,note
+train,IMG_0971_JPEG.rf.5ae010e06dac7f8d801aa4996f10c9f0.jpg,0,unclear,pale yellow rounded body half hidden behind a small leaf beside pistils; could be closed sac. NB unlabelled open male flower lower-left of it
+test,IMG_0970_JPEG.rf.17d4890d12bbc0f5ebde8f3e1098bf31.jpg,0,unclear,same object as IMG_0971 line 0: pale yellow rounded body hidden behind small leaf
+test,IMG_0970_JPEG.rf.17d4890d12bbc0f5ebde8f3e1098bf31.jpg,1,real_sac,open male flower: spread tepals with dangling cream stamens
+train,IMG_1070_JPEG.rf.c680f2ad1a4af90d09b3f1e6384f2635.jpg,0,not_sac,"flat pointed keeled bract/young calyx with hairy margin, sessile tight to stem, no stalk, not a smooth oval"
+valid,IMG_1070_JPEG.rf.576ebe90358758961e91bc561616d259.jpg,0,not_sac,identical photo to train IMG_1070: flat pointed hairy-edged bract/calyx tight to stem (also train/valid duplicate)
+train,IMG_1075_JPEG.rf.c99c1856bb97d3f5bbafb1ffa6fce9a9.jpg,0,not_sac,same node as IMG_1070: pointed hairy-edged bract/calyx tight to stem under pistil cluster
+train,IMG_1083_JPEG.rf.035b4a84a25bdf8613f70fc889196725.jpg,0,unclear,"smooth pale pointed teardrop sessile under pistil cluster, no hair; likely same bract as IMG_1070/1075 but smooth here"
+train,IMG_1083_JPEG.rf.1f27abe72e3ed0c3d6e04eaac25e2d53.jpg,0,unclear,"same object as other IMG_1083 copy: smooth pointed teardrop, no hair, sessile"
+train,IMG_1083_JPEG.rf.1f27abe72e3ed0c3d6e04eaac25e2d53.jpg,1,not_sac,swollen calyx with pistils sprouting from its top
+train,IMG_1107_JPEG.rf.ff29c741a4fee532b4aab05f63cafcdb.jpg,0,unclear,pale straw ribbed oval at node; ribs suggest sac but pistils appear to rise from its tip
+test,IMG_1107_JPEG.rf.c284c40e9a98ab1f5ba47737c62376b4.jpg,0,unclear,pale straw ribbed oval at node; ribs suggest sac but pistils appear to rise from its tip
+test,IMG_1107_JPEG.rf.c284c40e9a98ab1f5ba47737c62376b4.jpg,1,unclear,darker body partly hidden under bract behind line 0; cannot resolve
+train,IMG_1113_JPEG.rf.9857a33d27483555233e3aacd2f9953b.jpg,0,unclear,"green pointed teardrop tight to stem, no stalk; white hairs near tip may belong to neighbour"
+train,IMG_1113_JPEG.rf.9857a33d27483555233e3aacd2f9953b.jpg,1,not_sac,"crumpled fuzzy bract/young calyx cluster with white hairs, not a smooth oval"
+train,IMG_1124_JPEG.rf.1cfd1d223a9f742b676cd3de8a97e0ea.jpg,0,not_sac,tiny leaf shoot: pointed serrated leaflets
+train,IMG_1124_JPEG.rf.1cfd1d223a9f742b676cd3de8a97e0ea.jpg,1,unclear,pale ribbed elongated body lying along stem; sac-like ribs but among pistils
+train,IMG_1124_JPEG.rf.1cfd1d223a9f742b676cd3de8a97e0ea.jpg,2,unclear,elongated pale body with pistils around its tip; leaning calyx
+train,IMG_1124_JPEG.rf.1cfd1d223a9f742b676cd3de8a97e0ea.jpg,3,unclear,"small brownish ribbed body, too blurred"
+train,IMG_1124_JPEG.rf.1cfd1d223a9f742b676cd3de8a97e0ea.jpg,4,unclear,out-of-focus green nub between pointed stipules at leaf axil; leaning axillary bud
+train,IMG_1164_JPEG.rf.eb4083033940294f964eb16ca39b62ad.jpg,0,unclear,14 px smooth yellow-green nub at node among pistils; too small to resolve
+train,IMG_1165_JPEG.rf.a4d966371e1582c79a73e959590e0f37.jpg,0,unclear,yellowish pointed tip of a long ribbed green body (possibly large calyx/bract)
+train,IMG_1165_JPEG.rf.a4d966371e1582c79a73e959590e0f37.jpg,1,real_sac,"bunch of 2-3 small smooth yellow-green ovals at the node, no hairs"
+valid,IMG_1087_JPEG.rf.404ed26295137d026ad6df7a80c4a0c7.jpg,0,real_sac,"smooth pale ribbed pointed oval on short stalk with small nubs at base, no hair"
+valid,IMG_1087_JPEG.rf.404ed26295137d026ad6df7a80c4a0c7.jpg,1,unclear,brownish ribbed bodies under bract with pistils adjacent; cannot separate
+valid,IMG_1087_JPEG.rf.f68f8e0c9949a71f1d015ebf141a7398.jpg,0,real_sac,"duplicate of other IMG_1087 copy: ribbed pointed oval on short stalk, no hair"
+valid,IMG_1087_JPEG.rf.f68f8e0c9949a71f1d015ebf141a7398.jpg,1,unclear,duplicate: brownish ribbed bodies under bract with pistils adjacent
+valid,help-are-these-pollen-sacs_jpeg.rf.5d9e88fab9495977416592c4b3991ec6.jpg,0,not_sac,small calyx with a white curled pistil coming out of its tip
+valid,help-are-these-pollen-sacs_jpeg.rf.5d9e88fab9495977416592c4b3991ec6.jpg,1,real_sac,hanging yellow ribbed oval sac
+valid,help-are-these-pollen-sacs_jpeg.rf.5d9e88fab9495977416592c4b3991ec6.jpg,2,real_sac,hanging yellow ribbed oval sac
+valid,help-are-these-pollen-sacs_jpeg.rf.5d9e88fab9495977416592c4b3991ec6.jpg,3,real_sac,hanging yellow ribbed oval sac
+valid,help-are-these-pollen-sacs_jpeg.rf.5d9e88fab9495977416592c4b3991ec6.jpg,4,unclear,pale cream pointed body tight to stem among pointed bracts; opening sac or calyx
+test,IMG_1062_JPEG.rf.56bdf935d467bfe361b3edf20e0e081d.jpg,0,unclear,"smooth yellow-green banana-shaped body at female node, no hair; banana sac or thick stipule"
+test,IMG_1240_MP4-0000_jpg.rf.4cba01d443fd8035cfce1d882b06bf1f.jpg,0,unclear,"tan flat oval with pale rim nested in bracts with pistils around; leaning exposed seed, blurry video frame"

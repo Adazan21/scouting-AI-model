@@ -1,0 +1,75 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_368182659,male_sacs_visible,1,real_sac,"coverage=most; tiny male plant in macro, tip buds x 330-430 y 330-520 only partly boxed"
+inat_368182659,male_sacs_visible,2,real_sac,cluster
+inat_368182659,male_sacs_visible,3,real_sac,small bud
+inat_368182659,male_sacs_visible,4,real_sac,
+inat_368182659,male_sacs_visible,5,real_sac,striped bud on red stalk
+inat_368182659,male_sacs_visible,6,real_sac,
+inat_368182659,male_sacs_visible,7,real_sac,striped bud on red stalk
+inat_368182659,male_sacs_visible,8,unclear,blurred pink-tipped bud at lower node
+inat_368182659,male_sacs_visible,9,unclear,pale blurred bud under box 4
+inat_368182659,male_sacs_visible,10,unclear,"mostly stalk between buds, overlaps box 3"
+inat_368182659,male_sacs_visible,11,unclear,loose box over boxes 4 and 9
+inat_368182659,male_sacs_visible,12,real_sac,inside box 2
+inat_368182659,male_sacs_visible,13,not_sac,blurred background
+inat_368182659,male_sacs_visible,14,real_sac,"bud, soft focus"
+inat_368182659,male_sacs_visible,15,not_sac,brown pointed bract/stipule
+inat_368182659,male_sacs_visible,16,unclear,"young bud cluster with stipules, loose box"
+inat_368182659,male_sacs_visible,17,real_sac,young bud
+inat_368182659,male_sacs_visible,18,real_sac,cluster
+inat_368182659,male_sacs_visible,19,unclear,"growth tip, tiny buds and stipules"
+inat_368182659,male_sacs_visible,20,not_sac,blurred background
+inat_328455615,female_or_no_sacs,,,coverage=none; leaves only
+inat_328455614,unclear,,,"coverage=none; leaves plus growth tip at x 730-850 y 240-400 with tiny tan lumps among stipules, possibly very young buds, sex not determinable (low detail)"
+inat_322284018,female_or_no_sacs,1,not_sac,coverage=none; seeded female plant with brown calyxes; leaf/stem
+inat_322284018,female_or_no_sacs,2,not_sac,leaf in front of gate
+inat_322284018,female_or_no_sacs,3,not_sac,female bud foliage
+inat_322284018,female_or_no_sacs,4,not_sac,leaf
+inat_322284018,female_or_no_sacs,5,not_sac,leaf
+inat_322284018,female_or_no_sacs,6,not_sac,female bud tip
+inat_322284018,female_or_no_sacs,7,not_sac,female bud tip
+inat_322284018,female_or_no_sacs,8,not_sac,female bud tip
+inat_322420481,female_or_no_sacs,1,not_sac,"coverage=none; foreground plant is seeded female cola, second plant at x 580-850 y 400-850 small but looks the same; fence/grass background"
+inat_322420481,female_or_no_sacs,2,not_sac,background leaf by shed
+inat_322146873,male_sacs_visible,,,"coverage=none; missed: x 250-350 y 520-700 (~10 sacs, top cluster); x 290-390 y 970-1050 (~6 sacs, striped buds at node); x 110-180 y 600-690 (~5 sacs, blurred side top); grey-blue clusters lower down (y 1200-1450) are another plant, not sacs"
+inat_321855006,female_or_no_sacs,1,not_sac,"coverage=none; hazy stand of tall plants with dense seeded-looking spikes, no sacs resolvable; grass"
+inat_321855006,female_or_no_sacs,2,not_sac,foliage
+inat_321855006,female_or_no_sacs,3,not_sac,dead leaf in grass
+inat_321855006,female_or_no_sacs,4,not_sac,grass
+inat_321855006,female_or_no_sacs,5,not_sac,grass
+inat_321855006,female_or_no_sacs,6,not_sac,grass/soil
+inat_321864361,female_or_no_sacs,1,not_sac,"coverage=none; all boxes on weed leaves behind gate; cannabis only distant at y 280-600, dense spikes, no sacs resolvable; weed leaf (not cannabis)"
+inat_321864361,female_or_no_sacs,2,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,3,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,4,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,5,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,6,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,7,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,8,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,9,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,10,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,11,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,12,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,13,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,14,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,15,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,16,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,17,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,18,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,19,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,20,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,21,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,22,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,23,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,24,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,25,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,26,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,27,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,28,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,29,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,30,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,31,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,32,not_sac,weed leaf (not cannabis)
+inat_321864361,female_or_no_sacs,33,not_sac,weed leaf (not cannabis)
+inat_317871403,unclear,1,not_sac,"coverage=none; distant hemp stand at x 350-1600 y 220-380 with pale yellow plume tops that may be male plants in flower, individual sacs not resolvable; dead weed/grass"
+inat_317871463,unclear,,,"coverage=none; distant hemp stand at x 50-1600 y 150-400 with pale yellow plume tops that may be male plants in flower, individual sacs not resolvable"

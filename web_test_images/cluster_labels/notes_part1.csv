@@ -1,0 +1,11 @@
+file,n_clusters,confidence(high/medium/low),note
+inaturalist_142325975.jpg,6,high,"Top spike boxed as one mass; node clusters below boxed separately. Blurry possible sacs on stem below y~740 skipped."
+inaturalist_142325981.jpg,10,medium,"Boxes 5-6 are lone dark sacs beside the stem; boxes 7 and 9 are small immature bud clusters. Curled object at x~560-590 y~100-155 skipped as unresolved."
+inaturalist_15239174.jpg,14,medium,"Box 8 is the dense central panicle as one mass (large box). Boxes 13 and 14 are out-of-focus clusters on the right (14 is low confidence, loosely bounded)."
+inaturalist_158314355.jpg,23,low,"Open flowers on thin red-stemmed spikes. Main spike split into 5 segments (boxes 1-5). Boxes 17-22 (left spike) are out of focus; 14-16 and 23 are small and distant. Species/flower identity taken partly on trust from reviewer note; lowest-confidence photo."
+inaturalist_162410319.jpg,4,high,"Four node clusters on central stem; top growing tip (leaf buds) not boxed."
+inaturalist_186334689.jpg,1,low,"Top panicle boxed as one mass, partly overexposed. Lower-left plant (x 80-160, y 530-800) is blown out and sacs cannot be resolved, so it is not boxed."
+inaturalist_186334706.jpg,5,high,"Box 1 is the upper mass of closed sacs; 2-4 include open flowers; box 5 (bottom) is partly blurred. Dried spent flower at x~200-255 y~160-215 not boxed."
+inaturalist_211076913.jpg,7,high,"Box 6 is the white tepal tips of an open flower partly hidden behind the stem."
+inaturalist_21713834.jpg,12,medium,"Small sacs on a whole plant; main stem panicle split into 5 loosely bounded boxes (1-5); 6-9 left branches; 11-12 are pale bud masses in the lower canopy (low confidence)."
+inaturalist_225151297.jpg,18,medium,"Centre spike in 3 segments; right-hand spike and lower-left clusters boxed individually. Distant blurred bead-like panicles in upper right and top spikes (y<290) skipped as unresolved/possibly another species."

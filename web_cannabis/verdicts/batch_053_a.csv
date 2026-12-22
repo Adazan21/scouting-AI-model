@@ -1,0 +1,194 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_748595506,female_or_no_sacs,1,not_sac,"coverage=none; female bud with white hairs and dark leaves, no male sacs anywhere; yellow leaf bit in background"
+inat_748595506,female_or_no_sacs,2,not_sac,gap between leaves
+inat_748595506,female_or_no_sacs,3,not_sac,green background leaf between dark leaves
+inat_748560044,male_sacs_visible,1,real_sac,"coverage=partial; missed: x 0-1630 y 250-1200 (~150 sacs, pale yellow bunches at nodes all over the male plants)"
+inat_748560044,male_sacs_visible,2,not_sac,leaf
+inat_748560044,male_sacs_visible,3,real_sac,one sac of a bunch
+inat_748560044,male_sacs_visible,4,not_sac,leaf bit
+inat_748560044,male_sacs_visible,5,not_sac,"stem; sacs beside it, off target"
+inat_748560044,male_sacs_visible,6,not_sac,leaf
+inat_748560044,male_sacs_visible,7,real_sac,cluster; overlaps box 1
+inat_748560044,male_sacs_visible,8,not_sac,leaf
+inat_748560044,male_sacs_visible,9,real_sac,
+inat_748560044,male_sacs_visible,10,not_sac,stem
+inat_748560044,male_sacs_visible,11,real_sac,cluster
+inat_748560044,male_sacs_visible,12,unclear,tiny yellow spot
+inat_748560044,male_sacs_visible,13,not_sac,leaf
+inat_748560044,male_sacs_visible,14,real_sac,"overexposed, cluster of 2"
+inat_748560044,male_sacs_visible,15,unclear,small pale bit at node
+inat_748560044,male_sacs_visible,16,not_sac,stem; off target
+inat_748560044,male_sacs_visible,17,unclear,"pinkish dried cluster, cannot tell if spent male flowers"
+inat_748560044,male_sacs_visible,18,real_sac,
+inat_748560044,male_sacs_visible,19,not_sac,leaf
+inat_748560044,male_sacs_visible,20,not_sac,leaf
+inat_748560044,male_sacs_visible,21,not_sac,stem; off target
+inat_748560044,male_sacs_visible,22,unclear,small dark round bit
+inat_748560044,male_sacs_visible,23,unclear,tiny box on part of a sac
+inat_748560044,male_sacs_visible,24,real_sac,cluster of 2
+inat_748560044,male_sacs_visible,25,unclear,tiny
+inat_748560044,male_sacs_visible,26,unclear,pinkish dried cluster like 17
+inat_748560041,unclear,,,"coverage=none; mostly vegetative cannabis seen from above; blurred inflorescence with small green bead-like buds at x 270-340 y 20-140 could be male cannabis buds or another plant, cannot tell"
+inat_748453757,unclear,1,not_sac,coverage=none; wide weedy scene; several cannabis plants have small pale bud clusters at nodes (e.g. x 250-500 y 950-1200 and x 780-900 y 300-900) that may be male buds but are too small to tell; folded leaf of other plant
+inat_748453757,unclear,2,not_sac,dark gap between stems
+inat_748453757,unclear,3,not_sac,purslane on soil
+inat_748453757,unclear,4,not_sac,leaf
+inat_748453757,unclear,5,not_sac,leaf
+inat_748453757,unclear,6,not_sac,purslane on soil
+inat_748453757,unclear,7,unclear,"leafy bud on cannabis stem, too small"
+inat_748453757,unclear,8,not_sac,purslane on soil
+inat_748453757,unclear,9,not_sac,leaf
+inat_748453757,unclear,10,not_sac,yellow dead leaf
+inat_748453757,unclear,11,not_sac,other plant
+inat_748453757,unclear,12,not_sac,leaf
+inat_748453757,unclear,13,unclear,"distant cannabis top, too small"
+inat_748453757,unclear,14,not_sac,purslane on soil
+inat_748453757,unclear,15,unclear,"pale spot, too small"
+inat_748453757,unclear,16,not_sac,yellow dead leaf
+inat_748453757,unclear,17,not_sac,purslane on soil
+inat_748453757,unclear,18,unclear,"cannabis shoot, too small"
+inat_748453757,unclear,19,not_sac,leaf
+inat_748453757,unclear,20,not_sac,leaf
+inat_748453757,unclear,21,not_sac,purslane on soil
+inat_748453757,unclear,22,not_sac,leaf
+inat_748453757,unclear,23,not_sac,purslane on soil
+inat_748453757,unclear,24,not_sac,twig on soil
+inat_748453757,unclear,25,not_sac,purslane on soil
+inat_748453710,male_sacs_visible,1,real_sac,coverage=most; missed: x 520-600 y 540-620 (~5 sacs); x 615-660 y 700-770 (~2 sacs); x 460-510 y 20-70 (~1 sac); x 530-640 y 780-840 (~4 small blurred sacs)
+inat_748453710,male_sacs_visible,2,real_sac,
+inat_748453710,male_sacs_visible,3,real_sac,
+inat_748453710,male_sacs_visible,4,real_sac,
+inat_748453710,male_sacs_visible,5,real_sac,
+inat_748453710,male_sacs_visible,6,real_sac,
+inat_748453710,male_sacs_visible,7,real_sac,
+inat_748453710,male_sacs_visible,8,real_sac,seen side-on
+inat_748453710,male_sacs_visible,9,real_sac,
+inat_748453710,male_sacs_visible,10,real_sac,overlaps 8
+inat_748453710,male_sacs_visible,11,real_sac,
+inat_748453710,male_sacs_visible,12,real_sac,small sac partly hidden by stem
+inat_748453710,male_sacs_visible,13,real_sac,"cluster, out of focus"
+inat_748453710,male_sacs_visible,14,real_sac,cluster
+inat_748453710,male_sacs_visible,15,real_sac,out of focus
+inat_748453710,male_sacs_visible,16,real_sac,"cluster, out of focus"
+inat_748453710,male_sacs_visible,17,real_sac,cluster
+inat_748453710,male_sacs_visible,18,real_sac,"cluster, overlaps 15/16"
+inat_748453710,male_sacs_visible,19,real_sac,duplicate of 8/10
+inat_748453710,male_sacs_visible,20,unclear,box sits between sacs on their stalks
+inat_748324894,female_or_no_sacs,1,not_sac,"coverage=none; yellowing potted plants with leafy female-type tops, much motion blur, no male sacs seen; yellow leaf"
+inat_748303785,female_or_no_sacs,1,not_sac,"coverage=none; vegetative shoots held in hand, no flowers; leaf"
+inat_748303785,female_or_no_sacs,2,not_sac,young leaves and stem at node
+inat_748303788,female_or_no_sacs,1,not_sac,"coverage=none; large vegetative cannabis bush, checked tops enlarged, no flowers or sacs; boxes are leaves of cannabis and neighbouring plants; other plant leaf"
+inat_748303788,female_or_no_sacs,2,not_sac,other plant leaf
+inat_748303788,female_or_no_sacs,3,not_sac,other plant leaves against sky
+inat_748303788,female_or_no_sacs,4,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,5,not_sac,other plant leaf
+inat_748303788,female_or_no_sacs,6,not_sac,dead pale leaf
+inat_748303788,female_or_no_sacs,7,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,8,not_sac,other plant leaf
+inat_748303788,female_or_no_sacs,9,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,10,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,11,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,12,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,13,not_sac,other plant leaf
+inat_748303788,female_or_no_sacs,14,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,15,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,16,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,17,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,18,not_sac,dead pale leaf
+inat_748303788,female_or_no_sacs,19,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,20,not_sac,dead pale leaf
+inat_748303788,female_or_no_sacs,21,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,22,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,23,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,24,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,25,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,26,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,27,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,28,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,29,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,30,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,31,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,32,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,33,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,34,not_sac,other plant leaves against sky
+inat_748303788,female_or_no_sacs,35,not_sac,other plant leaves
+inat_748303788,female_or_no_sacs,36,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,37,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,38,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,39,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,40,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,41,not_sac,other plant leaf
+inat_748303788,female_or_no_sacs,42,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,43,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,44,not_sac,other plant leaves against sky
+inat_748303788,female_or_no_sacs,45,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,46,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,47,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,48,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,49,not_sac,dead pale leaf
+inat_748303788,female_or_no_sacs,50,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,51,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,52,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,53,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,54,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,55,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,56,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,57,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,58,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,59,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,60,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,61,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,62,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,63,not_sac,other plant leaves against sky
+inat_748303788,female_or_no_sacs,64,not_sac,brown dead leaf
+inat_748303788,female_or_no_sacs,65,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,66,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,67,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,68,not_sac,leaf or gap between leaves
+inat_748303788,female_or_no_sacs,69,not_sac,leaf or gap between leaves
+inat_748288784,not_cannabis_or_unusable,1,not_sac,coverage=none; foreground plant has pinnate Mimosa-like leaves (blurred top leaves may be palmate but no clear cannabis); no sacs; all boxes are on tree and shrub leaves in the background; background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,2,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,3,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,4,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,5,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,6,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,7,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,8,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,9,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,10,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,11,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,12,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,13,not_sac,grass or dry stems
+inat_748288784,not_cannabis_or_unusable,14,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,15,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,16,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,17,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,18,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,19,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,20,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,21,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,22,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,23,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,24,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,25,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,26,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,27,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,28,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,29,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,30,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,31,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,32,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,33,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,34,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,35,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,36,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,37,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,38,not_sac,grass or dry stems
+inat_748288784,not_cannabis_or_unusable,39,not_sac,grass or dry stems
+inat_748288784,not_cannabis_or_unusable,40,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,41,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,42,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,43,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,44,not_sac,background tree/shrub leaf
+inat_748288784,not_cannabis_or_unusable,45,not_sac,background tree/shrub leaf
+inat_748276401,female_or_no_sacs,1,not_sac,"coverage=none; vegetative leaves with pest speckling, no flowers; leaf and node with stipules"

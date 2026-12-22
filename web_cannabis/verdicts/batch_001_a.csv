@@ -1,0 +1,834 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+commons_26057368,male_sacs_visible,1,not_sac,"coverage=partial; male plant under LED grow lamps - most high-confidence boxes are yellow LED chips in the red lamp panels, not sacs; unreviewed boxes are a mix of LED chips and sacs (rest do NOT all look similar); missed: x 150-820 y 30-520 (~200 sacs); x 830-1330 y 200-720 (~150 sacs); x 500-800 y 660-1060 (~80 sacs); x 950-1620 y 700-960 (~100 sacs); x 40-500 y 1040-1200 (~40 sacs); box: LED lamp chip"
+commons_26057368,male_sacs_visible,2,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,3,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,4,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,5,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,6,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,7,real_sac,
+commons_26057368,male_sacs_visible,8,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,9,real_sac,cluster
+commons_26057368,male_sacs_visible,10,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,11,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,12,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,13,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,14,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,15,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,16,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,17,real_sac,
+commons_26057368,male_sacs_visible,18,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,19,real_sac,
+commons_26057368,male_sacs_visible,20,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,21,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,22,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,23,unclear,"greenish ovals in front of LED lamp, may be sacs"
+commons_26057368,male_sacs_visible,24,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,25,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,26,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,27,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,28,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,29,real_sac,
+commons_26057368,male_sacs_visible,30,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,31,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,32,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,33,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,34,real_sac,cluster
+commons_26057368,male_sacs_visible,35,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,36,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,37,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,38,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,39,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,40,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,41,real_sac,
+commons_26057368,male_sacs_visible,42,real_sac,
+commons_26057368,male_sacs_visible,43,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,44,real_sac,cluster
+commons_26057368,male_sacs_visible,45,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,46,real_sac,cluster
+commons_26057368,male_sacs_visible,47,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,48,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,49,real_sac,cluster
+commons_26057368,male_sacs_visible,50,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,51,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,52,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,53,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,54,real_sac,
+commons_26057368,male_sacs_visible,55,real_sac,cluster
+commons_26057368,male_sacs_visible,56,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,57,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,58,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,59,real_sac,cluster
+commons_26057368,male_sacs_visible,60,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,61,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,62,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,63,real_sac,
+commons_26057368,male_sacs_visible,64,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,65,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,66,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,67,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,68,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,69,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,70,not_sac,LED lamp chip
+commons_26057368,male_sacs_visible,71,unclear,not reviewed
+commons_26057368,male_sacs_visible,72,unclear,not reviewed
+commons_26057368,male_sacs_visible,73,unclear,not reviewed
+commons_26057368,male_sacs_visible,74,unclear,not reviewed
+commons_26057368,male_sacs_visible,75,unclear,not reviewed
+commons_26057368,male_sacs_visible,76,unclear,not reviewed
+commons_26057368,male_sacs_visible,77,unclear,not reviewed
+commons_26057368,male_sacs_visible,78,unclear,not reviewed
+commons_26057368,male_sacs_visible,79,unclear,not reviewed
+commons_26057368,male_sacs_visible,80,unclear,not reviewed
+commons_26057368,male_sacs_visible,81,unclear,not reviewed
+commons_26057368,male_sacs_visible,82,unclear,not reviewed
+commons_26057368,male_sacs_visible,83,unclear,not reviewed
+commons_26057368,male_sacs_visible,84,unclear,not reviewed
+commons_26057368,male_sacs_visible,85,unclear,not reviewed
+commons_26057368,male_sacs_visible,86,unclear,not reviewed
+commons_26057368,male_sacs_visible,87,unclear,not reviewed
+commons_26057368,male_sacs_visible,88,unclear,not reviewed
+commons_26057368,male_sacs_visible,89,unclear,not reviewed
+commons_26057368,male_sacs_visible,90,unclear,not reviewed
+commons_26057368,male_sacs_visible,91,unclear,not reviewed
+commons_26057368,male_sacs_visible,92,unclear,not reviewed
+commons_26057368,male_sacs_visible,93,unclear,not reviewed
+commons_26057368,male_sacs_visible,94,unclear,not reviewed
+commons_26057368,male_sacs_visible,95,unclear,not reviewed
+commons_26057368,male_sacs_visible,96,unclear,not reviewed
+commons_26057368,male_sacs_visible,97,unclear,not reviewed
+commons_26057368,male_sacs_visible,98,unclear,not reviewed
+commons_26057368,male_sacs_visible,99,unclear,not reviewed
+commons_26057368,male_sacs_visible,100,unclear,not reviewed
+commons_26057368,male_sacs_visible,101,unclear,not reviewed
+commons_26057368,male_sacs_visible,102,unclear,not reviewed
+commons_26057368,male_sacs_visible,103,unclear,not reviewed
+commons_26057368,male_sacs_visible,104,unclear,not reviewed
+commons_26057368,male_sacs_visible,105,unclear,not reviewed
+commons_26057368,male_sacs_visible,106,unclear,not reviewed
+commons_26057368,male_sacs_visible,107,unclear,not reviewed
+commons_26057368,male_sacs_visible,108,unclear,not reviewed
+commons_26057368,male_sacs_visible,109,unclear,not reviewed
+commons_26057368,male_sacs_visible,110,unclear,not reviewed
+commons_26057368,male_sacs_visible,111,unclear,not reviewed
+commons_26057368,male_sacs_visible,112,unclear,not reviewed
+commons_26057368,male_sacs_visible,113,unclear,not reviewed
+commons_26057368,male_sacs_visible,114,unclear,not reviewed
+commons_26057368,male_sacs_visible,115,unclear,not reviewed
+commons_26057368,male_sacs_visible,116,unclear,not reviewed
+commons_26057368,male_sacs_visible,117,unclear,not reviewed
+commons_26057368,male_sacs_visible,118,unclear,not reviewed
+commons_26057368,male_sacs_visible,119,unclear,not reviewed
+commons_26057368,male_sacs_visible,120,unclear,not reviewed
+commons_26057368,male_sacs_visible,121,unclear,not reviewed
+commons_26057368,male_sacs_visible,122,unclear,not reviewed
+commons_26057368,male_sacs_visible,123,unclear,not reviewed
+commons_26057368,male_sacs_visible,124,unclear,not reviewed
+commons_26057368,male_sacs_visible,125,unclear,not reviewed
+commons_26057368,male_sacs_visible,126,unclear,not reviewed
+commons_26057368,male_sacs_visible,127,unclear,not reviewed
+commons_26057368,male_sacs_visible,128,unclear,not reviewed
+commons_26057368,male_sacs_visible,129,unclear,not reviewed
+commons_26057368,male_sacs_visible,130,unclear,not reviewed
+commons_26057368,male_sacs_visible,131,unclear,not reviewed
+commons_26057368,male_sacs_visible,132,unclear,not reviewed
+commons_26057368,male_sacs_visible,133,unclear,not reviewed
+commons_26057368,male_sacs_visible,134,unclear,not reviewed
+commons_26057368,male_sacs_visible,135,unclear,not reviewed
+commons_26057368,male_sacs_visible,136,unclear,not reviewed
+commons_26057368,male_sacs_visible,137,unclear,not reviewed
+commons_26057368,male_sacs_visible,138,unclear,not reviewed
+commons_26057368,male_sacs_visible,139,unclear,not reviewed
+commons_26057368,male_sacs_visible,140,unclear,not reviewed
+commons_26057368,male_sacs_visible,141,unclear,not reviewed
+commons_26057368,male_sacs_visible,142,unclear,not reviewed
+commons_26057368,male_sacs_visible,143,unclear,not reviewed
+commons_26057368,male_sacs_visible,144,unclear,not reviewed
+commons_26057368,male_sacs_visible,145,unclear,not reviewed
+commons_26057368,male_sacs_visible,146,unclear,not reviewed
+commons_26057368,male_sacs_visible,147,unclear,not reviewed
+commons_26057368,male_sacs_visible,148,unclear,not reviewed
+commons_26057368,male_sacs_visible,149,unclear,not reviewed
+commons_26057368,male_sacs_visible,150,unclear,not reviewed
+commons_26057368,male_sacs_visible,151,unclear,not reviewed
+commons_26057368,male_sacs_visible,152,unclear,not reviewed
+commons_26057368,male_sacs_visible,153,unclear,not reviewed
+commons_26057368,male_sacs_visible,154,unclear,not reviewed
+commons_26057368,male_sacs_visible,155,unclear,not reviewed
+commons_26057368,male_sacs_visible,156,unclear,not reviewed
+commons_26057368,male_sacs_visible,157,unclear,not reviewed
+commons_26057368,male_sacs_visible,158,unclear,not reviewed
+commons_26057368,male_sacs_visible,159,unclear,not reviewed
+commons_26057368,male_sacs_visible,160,unclear,not reviewed
+commons_26057368,male_sacs_visible,161,unclear,not reviewed
+commons_26057368,male_sacs_visible,162,unclear,not reviewed
+commons_26057368,male_sacs_visible,163,unclear,not reviewed
+commons_26057368,male_sacs_visible,164,unclear,not reviewed
+commons_26057368,male_sacs_visible,165,unclear,not reviewed
+commons_26057368,male_sacs_visible,166,unclear,not reviewed
+commons_26057368,male_sacs_visible,167,unclear,not reviewed
+commons_26057368,male_sacs_visible,168,unclear,not reviewed
+commons_26057368,male_sacs_visible,169,unclear,not reviewed
+commons_26057368,male_sacs_visible,170,unclear,not reviewed
+commons_26057368,male_sacs_visible,171,unclear,not reviewed
+commons_26057368,male_sacs_visible,172,unclear,not reviewed
+commons_26057368,male_sacs_visible,173,unclear,not reviewed
+commons_26057368,male_sacs_visible,174,unclear,not reviewed
+commons_26057368,male_sacs_visible,175,unclear,not reviewed
+commons_26057368,male_sacs_visible,176,unclear,not reviewed
+commons_26057368,male_sacs_visible,177,unclear,not reviewed
+commons_26057368,male_sacs_visible,178,unclear,not reviewed
+commons_26057368,male_sacs_visible,179,unclear,not reviewed
+commons_26057368,male_sacs_visible,180,unclear,not reviewed
+commons_26057368,male_sacs_visible,181,unclear,not reviewed
+commons_26057368,male_sacs_visible,182,unclear,not reviewed
+commons_26057368,male_sacs_visible,183,unclear,not reviewed
+commons_26057368,male_sacs_visible,184,unclear,not reviewed
+commons_26057368,male_sacs_visible,185,unclear,not reviewed
+commons_26057368,male_sacs_visible,186,unclear,not reviewed
+commons_26057368,male_sacs_visible,187,unclear,not reviewed
+commons_26057368,male_sacs_visible,188,unclear,not reviewed
+commons_26057368,male_sacs_visible,189,unclear,not reviewed
+commons_26057368,male_sacs_visible,190,unclear,not reviewed
+commons_26057368,male_sacs_visible,191,unclear,not reviewed
+commons_26057368,male_sacs_visible,192,unclear,not reviewed
+commons_26057368,male_sacs_visible,193,unclear,not reviewed
+commons_26057368,male_sacs_visible,194,unclear,not reviewed
+commons_26057368,male_sacs_visible,195,unclear,not reviewed
+commons_26057368,male_sacs_visible,196,unclear,not reviewed
+commons_26057368,male_sacs_visible,197,unclear,not reviewed
+commons_26057368,male_sacs_visible,198,unclear,not reviewed
+commons_26057368,male_sacs_visible,199,unclear,not reviewed
+commons_26057368,male_sacs_visible,200,unclear,not reviewed
+commons_26057368,male_sacs_visible,201,unclear,not reviewed
+commons_26057368,male_sacs_visible,202,unclear,not reviewed
+commons_26057368,male_sacs_visible,203,unclear,not reviewed
+commons_26057368,male_sacs_visible,204,unclear,not reviewed
+commons_26057368,male_sacs_visible,205,unclear,not reviewed
+commons_26057368,male_sacs_visible,206,unclear,not reviewed
+commons_26057368,male_sacs_visible,207,unclear,not reviewed
+commons_26057368,male_sacs_visible,208,unclear,not reviewed
+commons_26057368,male_sacs_visible,209,unclear,not reviewed
+commons_26057368,male_sacs_visible,210,unclear,not reviewed
+commons_26057368,male_sacs_visible,211,unclear,not reviewed
+commons_26057368,male_sacs_visible,212,unclear,not reviewed
+commons_26057368,male_sacs_visible,213,unclear,not reviewed
+commons_26057368,male_sacs_visible,214,unclear,not reviewed
+commons_26057368,male_sacs_visible,215,unclear,not reviewed
+commons_26057368,male_sacs_visible,216,unclear,not reviewed
+commons_26057368,male_sacs_visible,217,unclear,not reviewed
+commons_26057368,male_sacs_visible,218,unclear,not reviewed
+commons_26057368,male_sacs_visible,219,unclear,not reviewed
+commons_26057368,male_sacs_visible,220,unclear,not reviewed
+commons_26057368,male_sacs_visible,221,unclear,not reviewed
+commons_26057368,male_sacs_visible,222,unclear,not reviewed
+commons_26057368,male_sacs_visible,223,unclear,not reviewed
+commons_26057368,male_sacs_visible,224,unclear,not reviewed
+commons_26057368,male_sacs_visible,225,unclear,not reviewed
+commons_26057368,male_sacs_visible,226,unclear,not reviewed
+commons_26057368,male_sacs_visible,227,unclear,not reviewed
+commons_26057368,male_sacs_visible,228,unclear,not reviewed
+commons_26057368,male_sacs_visible,229,unclear,not reviewed
+commons_26057368,male_sacs_visible,230,unclear,not reviewed
+commons_26057368,male_sacs_visible,231,unclear,not reviewed
+commons_26057368,male_sacs_visible,232,unclear,not reviewed
+commons_26057368,male_sacs_visible,233,unclear,not reviewed
+commons_26057368,male_sacs_visible,234,unclear,not reviewed
+commons_26057368,male_sacs_visible,235,unclear,not reviewed
+commons_26057368,male_sacs_visible,236,unclear,not reviewed
+commons_26057368,male_sacs_visible,237,unclear,not reviewed
+commons_26057368,male_sacs_visible,238,unclear,not reviewed
+commons_26057368,male_sacs_visible,239,unclear,not reviewed
+commons_26057368,male_sacs_visible,240,unclear,not reviewed
+commons_26057368,male_sacs_visible,241,unclear,not reviewed
+commons_26057368,male_sacs_visible,242,unclear,not reviewed
+commons_26057368,male_sacs_visible,243,unclear,not reviewed
+commons_26057368,male_sacs_visible,244,unclear,not reviewed
+commons_26057368,male_sacs_visible,245,unclear,not reviewed
+commons_26057368,male_sacs_visible,246,unclear,not reviewed
+commons_26057368,male_sacs_visible,247,unclear,not reviewed
+commons_26057368,male_sacs_visible,248,unclear,not reviewed
+commons_26057368,male_sacs_visible,249,unclear,not reviewed
+commons_26057368,male_sacs_visible,250,unclear,not reviewed
+commons_26057368,male_sacs_visible,251,unclear,not reviewed
+commons_26057368,male_sacs_visible,252,unclear,not reviewed
+commons_26057368,male_sacs_visible,253,unclear,not reviewed
+commons_26057368,male_sacs_visible,254,unclear,not reviewed
+commons_26057368,male_sacs_visible,255,unclear,not reviewed
+commons_26057368,male_sacs_visible,256,unclear,not reviewed
+commons_26057368,male_sacs_visible,257,unclear,not reviewed
+commons_26057368,male_sacs_visible,258,unclear,not reviewed
+commons_26057368,male_sacs_visible,259,unclear,not reviewed
+commons_26057368,male_sacs_visible,260,unclear,not reviewed
+commons_26057368,male_sacs_visible,261,unclear,not reviewed
+commons_26057368,male_sacs_visible,262,unclear,not reviewed
+commons_26057368,male_sacs_visible,263,unclear,not reviewed
+commons_26057368,male_sacs_visible,264,unclear,not reviewed
+commons_26057368,male_sacs_visible,265,unclear,not reviewed
+commons_26057368,male_sacs_visible,266,unclear,not reviewed
+commons_26057368,male_sacs_visible,267,unclear,not reviewed
+commons_26057368,male_sacs_visible,268,unclear,not reviewed
+commons_26057368,male_sacs_visible,269,unclear,not reviewed
+commons_26057368,male_sacs_visible,270,unclear,not reviewed
+commons_26057368,male_sacs_visible,271,unclear,not reviewed
+commons_26057368,male_sacs_visible,272,unclear,not reviewed
+commons_26057368,male_sacs_visible,273,unclear,not reviewed
+commons_26057368,male_sacs_visible,274,unclear,not reviewed
+commons_26057368,male_sacs_visible,275,unclear,not reviewed
+commons_26057368,male_sacs_visible,276,unclear,not reviewed
+commons_26057368,male_sacs_visible,277,unclear,not reviewed
+commons_26057368,male_sacs_visible,278,unclear,not reviewed
+commons_26057368,male_sacs_visible,279,unclear,not reviewed
+commons_26057368,male_sacs_visible,280,unclear,not reviewed
+commons_26057368,male_sacs_visible,281,unclear,not reviewed
+commons_26057368,male_sacs_visible,282,unclear,not reviewed
+commons_26057368,male_sacs_visible,283,unclear,not reviewed
+commons_26057368,male_sacs_visible,284,unclear,not reviewed
+commons_26057368,male_sacs_visible,285,unclear,not reviewed
+commons_26057368,male_sacs_visible,286,unclear,not reviewed
+commons_26057368,male_sacs_visible,287,unclear,not reviewed
+commons_26057368,male_sacs_visible,288,unclear,not reviewed
+commons_26057368,male_sacs_visible,289,unclear,not reviewed
+commons_26057368,male_sacs_visible,290,unclear,not reviewed
+commons_26057368,male_sacs_visible,291,unclear,not reviewed
+commons_26057368,male_sacs_visible,292,unclear,not reviewed
+commons_26057368,male_sacs_visible,293,unclear,not reviewed
+commons_26057368,male_sacs_visible,294,unclear,not reviewed
+commons_26057368,male_sacs_visible,295,unclear,not reviewed
+commons_26057368,male_sacs_visible,296,unclear,not reviewed
+commons_26057368,male_sacs_visible,297,unclear,not reviewed
+commons_26057368,male_sacs_visible,298,unclear,not reviewed
+commons_26057368,male_sacs_visible,299,unclear,not reviewed
+commons_26057368,male_sacs_visible,300,unclear,not reviewed
+commons_26057368,male_sacs_visible,301,unclear,not reviewed
+commons_26057368,male_sacs_visible,302,unclear,not reviewed
+commons_26057368,male_sacs_visible,303,unclear,not reviewed
+commons_26057368,male_sacs_visible,304,unclear,not reviewed
+commons_26057368,male_sacs_visible,305,unclear,not reviewed
+commons_26057368,male_sacs_visible,306,unclear,not reviewed
+commons_26057368,male_sacs_visible,307,unclear,not reviewed
+commons_26057368,male_sacs_visible,308,unclear,not reviewed
+commons_26057368,male_sacs_visible,309,unclear,not reviewed
+commons_26057368,male_sacs_visible,310,unclear,not reviewed
+commons_26057368,male_sacs_visible,311,unclear,not reviewed
+commons_26057368,male_sacs_visible,312,unclear,not reviewed
+commons_26057368,male_sacs_visible,313,unclear,not reviewed
+commons_26057368,male_sacs_visible,314,unclear,not reviewed
+commons_26057368,male_sacs_visible,315,unclear,not reviewed
+commons_26057368,male_sacs_visible,316,unclear,not reviewed
+commons_26057368,male_sacs_visible,317,unclear,not reviewed
+commons_26057368,male_sacs_visible,318,unclear,not reviewed
+commons_26057368,male_sacs_visible,319,unclear,not reviewed
+commons_26057368,male_sacs_visible,320,unclear,not reviewed
+commons_26057368,male_sacs_visible,321,unclear,not reviewed
+commons_26057368,male_sacs_visible,322,unclear,not reviewed
+commons_25569761,male_sacs_visible,1,not_sac,coverage=partial; whole photo motion-blurred and saturated red by grow lamps - poor training material; missed: x 380-680 y 570-800 (~50 sacs and open flowers); x 470-680 y 900-1260 (~50 sacs); x 280-360 y 1080-1140 (~8 sacs); x 1000-1200 y 1150-1260 (~10 sacs); x 530-600 y 1280-1330 (~6 sacs); box: LED chip / lamp glare
+commons_25569761,male_sacs_visible,2,not_sac,LED chip / lamp glare
+commons_25569761,male_sacs_visible,3,unclear,probably sac but small and motion-blurred
+commons_25569761,male_sacs_visible,4,not_sac,LED chip / lamp glare
+commons_25569761,male_sacs_visible,5,not_sac,LED chip / lamp glare
+commons_25569761,male_sacs_visible,6,not_sac,LED chip / lamp glare
+commons_25569761,male_sacs_visible,7,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,8,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,9,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,10,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,11,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,12,not_sac,LED chip / lamp glare
+commons_25569761,male_sacs_visible,13,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,14,unclear,probably sac but small and motion-blurred
+commons_25569761,male_sacs_visible,15,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,16,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,17,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,18,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,19,unclear,probably sac but small and motion-blurred
+commons_25569761,male_sacs_visible,20,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,21,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,22,not_sac,LED chip / lamp glare
+commons_25569761,male_sacs_visible,23,real_sac,cluster; motion-blurred
+commons_25569761,male_sacs_visible,24,not_sac,LED chip / lamp glare
+commons_25569761,male_sacs_visible,25,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,26,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,27,unclear,probably sac but small and motion-blurred
+commons_25569761,male_sacs_visible,28,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,29,real_sac,cluster; motion-blurred
+commons_25569761,male_sacs_visible,30,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,31,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,32,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,33,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,34,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,35,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,36,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,37,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,38,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,39,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,40,real_sac,cluster; motion-blurred
+commons_25569761,male_sacs_visible,41,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,42,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,43,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,44,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,45,not_sac,bright patch on leaf
+commons_25569761,male_sacs_visible,46,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,47,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,48,unclear,probably sac but small and motion-blurred
+commons_25569761,male_sacs_visible,49,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,50,unclear,probably sac but small and motion-blurred
+commons_25569761,male_sacs_visible,51,not_sac,LED light
+commons_25569761,male_sacs_visible,52,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,53,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,54,real_sac,cluster; motion-blurred
+commons_25569761,male_sacs_visible,55,real_sac,cluster; motion-blurred
+commons_25569761,male_sacs_visible,56,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,57,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,58,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,59,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,60,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,61,not_sac,LED light
+commons_25569761,male_sacs_visible,62,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,63,real_sac,cluster; motion-blurred
+commons_25569761,male_sacs_visible,64,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,65,real_sac,cluster; motion-blurred
+commons_25569761,male_sacs_visible,66,unclear,probably sac but small and motion-blurred
+commons_25569761,male_sacs_visible,67,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,68,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,69,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_25569761,male_sacs_visible,70,unclear,overexposed blurred blob near lamps; sac cluster or LED cannot be told
+commons_151276109,male_sacs_visible,1,not_sac,"coverage=none; whole male plant seen from a distance, sacs tiny (a few px) but recognisable as bud clusters along upper branches; missed: x 430-780 y 30-560 (~200 tiny sacs, whole inflorescence); box: fence / dead leaf / background"
+commons_151276109,male_sacs_visible,2,not_sac,fence / dead leaf / background
+commons_151276109,male_sacs_visible,3,not_sac,fence / dead leaf / background
+commons_151276109,male_sacs_visible,4,not_sac,fence / dead leaf / background
+commons_151276109,male_sacs_visible,5,not_sac,fence / dead leaf / background
+commons_151276109,male_sacs_visible,6,not_sac,fence / dead leaf / background
+commons_151276109,male_sacs_visible,7,not_sac,fence / dead leaf / background
+commons_151276109,male_sacs_visible,8,not_sac,fence / dead leaf / background
+commons_151276109,male_sacs_visible,9,not_sac,fence / dead leaf / background
+commons_151276109,male_sacs_visible,10,not_sac,fence / dead leaf / background
+commons_151276109,male_sacs_visible,11,not_sac,fence / dead leaf / background
+commons_151276110,male_sacs_visible,1,real_sac,"coverage=partial; plainly a male plant covered in sacs, rest look similar (except 99 which is a maple leaf); missed: x 540-1140 y 30-1320 (~400 sacs, whole inflorescence, many between boxes); x 930-1140 y 880-1300 (~60 sacs); x 640-780 y 1500-1630 (~15 sacs); box: cluster"
+commons_151276110,male_sacs_visible,2,real_sac,
+commons_151276110,male_sacs_visible,3,real_sac,cluster
+commons_151276110,male_sacs_visible,4,real_sac,cluster
+commons_151276110,male_sacs_visible,5,not_sac,sunlit maple leaf
+commons_151276110,male_sacs_visible,6,real_sac,cluster
+commons_151276110,male_sacs_visible,7,real_sac,cluster
+commons_151276110,male_sacs_visible,8,real_sac,cluster
+commons_151276110,male_sacs_visible,9,real_sac,cluster
+commons_151276110,male_sacs_visible,10,real_sac,cluster
+commons_151276110,male_sacs_visible,11,real_sac,cluster
+commons_151276110,male_sacs_visible,12,real_sac,
+commons_151276110,male_sacs_visible,13,real_sac,cluster
+commons_151276110,male_sacs_visible,14,real_sac,cluster
+commons_151276110,male_sacs_visible,15,unclear,sacs plus resting moth in box
+commons_151276110,male_sacs_visible,16,real_sac,cluster
+commons_151276110,male_sacs_visible,17,real_sac,cluster
+commons_151276110,male_sacs_visible,18,real_sac,
+commons_151276110,male_sacs_visible,19,real_sac,cluster
+commons_151276110,male_sacs_visible,20,real_sac,moth at top edge of box
+commons_151276110,male_sacs_visible,21,real_sac,cluster
+commons_151276110,male_sacs_visible,22,real_sac,
+commons_151276110,male_sacs_visible,23,real_sac,
+commons_151276110,male_sacs_visible,24,real_sac,cluster
+commons_151276110,male_sacs_visible,25,real_sac,
+commons_151276110,male_sacs_visible,26,real_sac,
+commons_151276110,male_sacs_visible,27,real_sac,cluster
+commons_151276110,male_sacs_visible,28,real_sac,cluster
+commons_151276110,male_sacs_visible,29,real_sac,cluster
+commons_151276110,male_sacs_visible,30,real_sac,
+commons_151276110,male_sacs_visible,31,real_sac,
+commons_151276110,male_sacs_visible,32,real_sac,cluster
+commons_151276110,male_sacs_visible,33,real_sac,
+commons_151276110,male_sacs_visible,34,real_sac,cluster
+commons_151276110,male_sacs_visible,35,real_sac,cluster
+commons_151276110,male_sacs_visible,36,real_sac,cluster
+commons_151276110,male_sacs_visible,37,unclear,"mostly stems, sacs at edge"
+commons_151276110,male_sacs_visible,38,real_sac,cluster
+commons_151276110,male_sacs_visible,39,real_sac,
+commons_151276110,male_sacs_visible,40,real_sac,cluster
+commons_151276110,male_sacs_visible,41,real_sac,
+commons_151276110,male_sacs_visible,42,real_sac,cluster
+commons_151276110,male_sacs_visible,43,real_sac,cluster
+commons_151276110,male_sacs_visible,44,real_sac,cluster
+commons_151276110,male_sacs_visible,45,real_sac,
+commons_151276110,male_sacs_visible,46,real_sac,cluster
+commons_151276110,male_sacs_visible,47,real_sac,
+commons_151276110,male_sacs_visible,48,real_sac,cluster
+commons_151276110,male_sacs_visible,49,real_sac,cluster
+commons_151276110,male_sacs_visible,50,real_sac,
+commons_151276110,male_sacs_visible,51,real_sac,cluster
+commons_151276110,male_sacs_visible,52,real_sac,
+commons_151276110,male_sacs_visible,53,real_sac,opening flower
+commons_151276110,male_sacs_visible,54,real_sac,cluster
+commons_151276110,male_sacs_visible,55,real_sac,cluster
+commons_151276110,male_sacs_visible,56,not_sac,sunlit maple leaf
+commons_151276110,male_sacs_visible,57,real_sac,
+commons_151276110,male_sacs_visible,58,real_sac,cluster
+commons_151276110,male_sacs_visible,59,real_sac,
+commons_151276110,male_sacs_visible,60,real_sac,cluster
+commons_151276110,male_sacs_visible,61,real_sac,cluster
+commons_151276110,male_sacs_visible,62,real_sac,
+commons_151276110,male_sacs_visible,63,real_sac,cluster
+commons_151276110,male_sacs_visible,64,real_sac,cluster
+commons_151276110,male_sacs_visible,65,real_sac,
+commons_151276110,male_sacs_visible,66,unclear,"pointed bracts / leaf tips, not clear"
+commons_151276110,male_sacs_visible,67,real_sac,
+commons_151276110,male_sacs_visible,68,real_sac,
+commons_151276110,male_sacs_visible,69,unclear,blurred small cluster
+commons_151276110,male_sacs_visible,70,real_sac,cluster
+commons_151276110,male_sacs_visible,71,unclear,not reviewed
+commons_151276110,male_sacs_visible,72,unclear,not reviewed
+commons_151276110,male_sacs_visible,73,unclear,not reviewed
+commons_151276110,male_sacs_visible,74,unclear,not reviewed
+commons_151276110,male_sacs_visible,75,unclear,not reviewed
+commons_151276110,male_sacs_visible,76,unclear,not reviewed
+commons_151276110,male_sacs_visible,77,unclear,not reviewed
+commons_151276110,male_sacs_visible,78,unclear,not reviewed
+commons_151276110,male_sacs_visible,79,unclear,not reviewed
+commons_151276110,male_sacs_visible,80,unclear,not reviewed
+commons_151276110,male_sacs_visible,81,unclear,not reviewed
+commons_151276110,male_sacs_visible,82,unclear,not reviewed
+commons_151276110,male_sacs_visible,83,unclear,not reviewed
+commons_151276110,male_sacs_visible,84,unclear,not reviewed
+commons_151276110,male_sacs_visible,85,unclear,not reviewed
+commons_151276110,male_sacs_visible,86,unclear,not reviewed
+commons_151276110,male_sacs_visible,87,unclear,not reviewed
+commons_151276110,male_sacs_visible,88,unclear,not reviewed
+commons_151276110,male_sacs_visible,89,unclear,not reviewed
+commons_151276110,male_sacs_visible,90,unclear,not reviewed
+commons_151276110,male_sacs_visible,91,unclear,not reviewed
+commons_151276110,male_sacs_visible,92,unclear,not reviewed
+commons_151276110,male_sacs_visible,93,unclear,not reviewed
+commons_151276110,male_sacs_visible,94,unclear,not reviewed
+commons_151276110,male_sacs_visible,95,unclear,not reviewed
+commons_151276110,male_sacs_visible,96,unclear,not reviewed
+commons_151276110,male_sacs_visible,97,unclear,not reviewed
+commons_151276110,male_sacs_visible,98,unclear,not reviewed
+commons_151276110,male_sacs_visible,99,unclear,not reviewed
+commons_151276110,male_sacs_visible,100,unclear,not reviewed
+commons_151276110,male_sacs_visible,101,unclear,not reviewed
+commons_151276110,male_sacs_visible,102,unclear,not reviewed
+commons_151276110,male_sacs_visible,103,unclear,not reviewed
+commons_151276110,male_sacs_visible,104,unclear,not reviewed
+commons_151276110,male_sacs_visible,105,unclear,not reviewed
+commons_151276110,male_sacs_visible,106,unclear,not reviewed
+commons_151276110,male_sacs_visible,107,unclear,not reviewed
+commons_151276110,male_sacs_visible,108,unclear,not reviewed
+commons_9421727,male_sacs_visible,1,real_sac,"coverage=partial; macro of male flowers, many open; missed: x 30-350 y 30-900 (~35 sacs, mostly out of focus); x 700-1330 y 120-780 (~40 sacs and open flowers between boxes); x 1180-1630 y 30-320 (~10 sacs); x 1190-1620 y 600-1210 (~12 sacs and open flowers)"
+commons_9421727,male_sacs_visible,2,real_sac,
+commons_9421727,male_sacs_visible,3,real_sac,
+commons_9421727,male_sacs_visible,4,real_sac,
+commons_9421727,male_sacs_visible,5,real_sac,
+commons_9421727,male_sacs_visible,6,real_sac,
+commons_9421727,male_sacs_visible,7,unclear,covers only part of an open male flower (anthers or sepals)
+commons_9421727,male_sacs_visible,8,real_sac,
+commons_9421727,male_sacs_visible,9,unclear,covers only part of an open male flower (anthers or sepals)
+commons_9421727,male_sacs_visible,10,real_sac,
+commons_9421727,male_sacs_visible,11,real_sac,
+commons_9421727,male_sacs_visible,12,real_sac,
+commons_9421727,male_sacs_visible,13,real_sac,
+commons_9421727,male_sacs_visible,14,real_sac,
+commons_9421727,male_sacs_visible,15,not_sac,small dark leaf / bract
+commons_9421727,male_sacs_visible,16,real_sac,
+commons_9421727,male_sacs_visible,17,real_sac,
+commons_9421727,male_sacs_visible,18,real_sac,
+commons_9421727,male_sacs_visible,19,unclear,covers only part of an open male flower (anthers or sepals)
+commons_9421727,male_sacs_visible,20,real_sac,
+commons_9421727,male_sacs_visible,21,real_sac,
+commons_9421727,male_sacs_visible,22,not_sac,stipule at node
+commons_9421727,male_sacs_visible,23,real_sac,
+commons_9421727,male_sacs_visible,24,not_sac,stipule / pale tissue at node
+commons_9421727,male_sacs_visible,25,unclear,covers only part of an open male flower (anthers or sepals)
+commons_9421727,male_sacs_visible,26,real_sac,
+commons_9421727,male_sacs_visible,27,unclear,covers only part of an open male flower (anthers or sepals)
+commons_9421727,male_sacs_visible,28,real_sac,
+commons_9421727,male_sacs_visible,29,unclear,opening sac beside anthers
+commons_9421727,male_sacs_visible,30,real_sac,
+commons_9421727,male_sacs_visible,31,real_sac,
+commons_9421727,male_sacs_visible,32,unclear,covers only part of an open male flower (anthers or sepals)
+commons_9421727,male_sacs_visible,33,not_sac,sepal tip at photo edge
+commons_9421727,male_sacs_visible,34,real_sac,
+commons_9421727,male_sacs_visible,35,not_sac,blurred background
+commons_9421727,male_sacs_visible,36,unclear,covers only part of an open male flower (anthers or sepals)
+commons_9421727,male_sacs_visible,37,unclear,"out of focus, probably sac"
+commons_9421727,male_sacs_visible,38,unclear,"out of focus, probably sac"
+commons_9421727,male_sacs_visible,39,real_sac,
+commons_9421727,male_sacs_visible,40,real_sac,
+commons_9421727,male_sacs_visible,41,real_sac,open male flower
+commons_9421727,male_sacs_visible,42,real_sac,open male flower
+commons_9421727,male_sacs_visible,43,real_sac,open male flower
+commons_9421727,male_sacs_visible,44,not_sac,gap between sacs
+commons_9421727,male_sacs_visible,45,not_sac,gap between sacs
+commons_9421727,male_sacs_visible,46,not_sac,gap between sacs
+commons_9421727,male_sacs_visible,47,real_sac,
+commons_9421727,male_sacs_visible,48,unclear,covers only part of an open male flower (anthers or sepals)
+commons_9421727,male_sacs_visible,49,real_sac,open male flower
+commons_9421727,male_sacs_visible,50,unclear,covers only part of an open male flower (anthers or sepals)
+commons_9421727,male_sacs_visible,51,unclear,"out of focus, probably sac"
+commons_9421727,male_sacs_visible,52,not_sac,pale blur on stem
+commons_9421727,male_sacs_visible,53,real_sac,cluster; open flower plus sacs
+commons_9421727,male_sacs_visible,54,real_sac,
+commons_9421727,male_sacs_visible,55,real_sac,
+commons_9421727,male_sacs_visible,56,unclear,withered open flower
+commons_9421727,male_sacs_visible,57,unclear,covers only part of an open male flower (anthers or sepals)
+commons_9421727,male_sacs_visible,58,unclear,covers only part of an open male flower (anthers or sepals)
+commons_9421727,male_sacs_visible,59,not_sac,stipule at node
+commons_9421727,male_sacs_visible,60,unclear,"out of focus, probably sac"
+commons_9421727,male_sacs_visible,61,unclear,covers only part of an open male flower (anthers or sepals)
+commons_9421727,male_sacs_visible,62,unclear,covers only part of an open male flower (anthers or sepals)
+commons_9421727,male_sacs_visible,63,real_sac,
+commons_9421727,male_sacs_visible,64,not_sac,single sepal
+commons_9421727,male_sacs_visible,65,unclear,covers only part of an open male flower (anthers or sepals)
+commons_9421727,male_sacs_visible,66,unclear,"out of focus, probably sac"
+commons_9421727,male_sacs_visible,67,not_sac,stem node
+commons_9421727,male_sacs_visible,68,unclear,covers only part of an open male flower (anthers or sepals)
+commons_7901026,male_sacs_visible,1,real_sac,"coverage=partial; plainly a male plant covered in sacs, rest look similar; missed: x 690-1260 y 340-900 (~250 sacs, dense inflorescence, many between boxes); x 40-580 y 600-920 (~100 sacs); x 180-300 y 40-140 (~10 blurred sacs); x 600-730 y 40-330 (~30 blurred sacs)"
+commons_7901026,male_sacs_visible,2,real_sac,
+commons_7901026,male_sacs_visible,3,unclear,"pointed tip of cluster, leaf-like"
+commons_7901026,male_sacs_visible,4,real_sac,
+commons_7901026,male_sacs_visible,5,real_sac,
+commons_7901026,male_sacs_visible,6,real_sac,
+commons_7901026,male_sacs_visible,7,real_sac,
+commons_7901026,male_sacs_visible,8,real_sac,
+commons_7901026,male_sacs_visible,9,real_sac,
+commons_7901026,male_sacs_visible,10,real_sac,
+commons_7901026,male_sacs_visible,11,real_sac,
+commons_7901026,male_sacs_visible,12,real_sac,
+commons_7901026,male_sacs_visible,13,real_sac,
+commons_7901026,male_sacs_visible,14,real_sac,
+commons_7901026,male_sacs_visible,15,real_sac,
+commons_7901026,male_sacs_visible,16,real_sac,
+commons_7901026,male_sacs_visible,17,real_sac,
+commons_7901026,male_sacs_visible,18,real_sac,
+commons_7901026,male_sacs_visible,19,real_sac,
+commons_7901026,male_sacs_visible,20,real_sac,
+commons_7901026,male_sacs_visible,21,real_sac,
+commons_7901026,male_sacs_visible,22,unclear,leafy tip of cluster
+commons_7901026,male_sacs_visible,23,unclear,"out of focus / partly hidden, probably sac"
+commons_7901026,male_sacs_visible,24,unclear,"out of focus / partly hidden, probably sac"
+commons_7901026,male_sacs_visible,25,real_sac,
+commons_7901026,male_sacs_visible,26,unclear,"out of focus / partly hidden, probably sac"
+commons_7901026,male_sacs_visible,27,real_sac,
+commons_7901026,male_sacs_visible,28,real_sac,
+commons_7901026,male_sacs_visible,29,real_sac,
+commons_7901026,male_sacs_visible,30,real_sac,
+commons_7901026,male_sacs_visible,31,real_sac,
+commons_7901026,male_sacs_visible,32,real_sac,
+commons_7901026,male_sacs_visible,33,unclear,"out of focus / partly hidden, probably sac"
+commons_7901026,male_sacs_visible,34,real_sac,
+commons_7901026,male_sacs_visible,35,real_sac,
+commons_7901026,male_sacs_visible,36,real_sac,
+commons_7901026,male_sacs_visible,37,real_sac,
+commons_7901026,male_sacs_visible,38,real_sac,
+commons_7901026,male_sacs_visible,39,real_sac,out of focus
+commons_7901026,male_sacs_visible,40,real_sac,
+commons_7901026,male_sacs_visible,41,real_sac,
+commons_7901026,male_sacs_visible,42,real_sac,
+commons_7901026,male_sacs_visible,43,real_sac,out of focus
+commons_7901026,male_sacs_visible,44,real_sac,
+commons_7901026,male_sacs_visible,45,real_sac,out of focus
+commons_7901026,male_sacs_visible,46,unclear,"out of focus / partly hidden, probably sac"
+commons_7901026,male_sacs_visible,47,real_sac,
+commons_7901026,male_sacs_visible,48,real_sac,
+commons_7901026,male_sacs_visible,49,unclear,"out of focus / partly hidden, probably sac"
+commons_7901026,male_sacs_visible,50,unclear,"out of focus / partly hidden, probably sac"
+commons_7901026,male_sacs_visible,51,real_sac,
+commons_7901026,male_sacs_visible,52,real_sac,
+commons_7901026,male_sacs_visible,53,unclear,"out of focus / partly hidden, probably sac"
+commons_7901026,male_sacs_visible,54,unclear,"out of focus / partly hidden, probably sac"
+commons_7901026,male_sacs_visible,55,real_sac,
+commons_7901026,male_sacs_visible,56,unclear,"out of focus / partly hidden, probably sac"
+commons_7901026,male_sacs_visible,57,real_sac,
+commons_7901026,male_sacs_visible,58,real_sac,
+commons_7901026,male_sacs_visible,59,real_sac,
+commons_7901026,male_sacs_visible,60,real_sac,
+commons_7901026,male_sacs_visible,61,unclear,"out of focus / partly hidden, probably sac"
+commons_7901026,male_sacs_visible,62,real_sac,
+commons_7901026,male_sacs_visible,63,unclear,"out of focus / partly hidden, probably sac"
+commons_7901026,male_sacs_visible,64,unclear,"out of focus / partly hidden, probably sac"
+commons_7901026,male_sacs_visible,65,unclear,"out of focus / partly hidden, probably sac"
+commons_7901026,male_sacs_visible,66,real_sac,
+commons_7901026,male_sacs_visible,67,real_sac,
+commons_7901026,male_sacs_visible,68,real_sac,
+commons_7901026,male_sacs_visible,69,unclear,"out of focus / partly hidden, probably sac"
+commons_7901026,male_sacs_visible,70,real_sac,
+commons_7901026,male_sacs_visible,71,unclear,not reviewed
+commons_7901026,male_sacs_visible,72,unclear,not reviewed
+commons_7901026,male_sacs_visible,73,unclear,not reviewed
+commons_7901026,male_sacs_visible,74,unclear,not reviewed
+commons_7901026,male_sacs_visible,75,unclear,not reviewed
+commons_7901026,male_sacs_visible,76,unclear,not reviewed
+commons_7901026,male_sacs_visible,77,unclear,not reviewed
+commons_7901026,male_sacs_visible,78,unclear,not reviewed
+commons_7901026,male_sacs_visible,79,unclear,not reviewed
+commons_7901026,male_sacs_visible,80,unclear,not reviewed
+commons_7901026,male_sacs_visible,81,unclear,not reviewed
+commons_7901026,male_sacs_visible,82,unclear,not reviewed
+commons_7901026,male_sacs_visible,83,unclear,not reviewed
+commons_7901026,male_sacs_visible,84,unclear,not reviewed
+commons_7901026,male_sacs_visible,85,unclear,not reviewed
+commons_7901026,male_sacs_visible,86,unclear,not reviewed
+commons_7901026,male_sacs_visible,87,unclear,not reviewed
+commons_7901026,male_sacs_visible,88,unclear,not reviewed
+commons_7901026,male_sacs_visible,89,unclear,not reviewed
+commons_7901026,male_sacs_visible,90,unclear,not reviewed
+commons_7901026,male_sacs_visible,91,unclear,not reviewed
+commons_7901026,male_sacs_visible,92,unclear,not reviewed
+commons_7901026,male_sacs_visible,93,unclear,not reviewed
+commons_7901026,male_sacs_visible,94,unclear,not reviewed
+commons_7901026,male_sacs_visible,95,unclear,not reviewed
+commons_7901026,male_sacs_visible,96,unclear,not reviewed
+commons_7901026,male_sacs_visible,97,unclear,not reviewed
+commons_7901026,male_sacs_visible,98,unclear,not reviewed
+commons_7901026,male_sacs_visible,99,unclear,not reviewed
+commons_7901026,male_sacs_visible,100,unclear,not reviewed
+commons_7901026,male_sacs_visible,101,unclear,not reviewed
+commons_7901026,male_sacs_visible,102,unclear,not reviewed
+commons_7901026,male_sacs_visible,103,unclear,not reviewed
+commons_7901026,male_sacs_visible,104,unclear,not reviewed
+commons_7901026,male_sacs_visible,105,unclear,not reviewed
+commons_7901026,male_sacs_visible,106,unclear,not reviewed
+commons_7901026,male_sacs_visible,107,unclear,not reviewed
+commons_7901026,male_sacs_visible,108,unclear,not reviewed
+commons_7901026,male_sacs_visible,109,unclear,not reviewed
+commons_7901026,male_sacs_visible,110,unclear,not reviewed
+commons_7901026,male_sacs_visible,111,unclear,not reviewed
+commons_7901026,male_sacs_visible,112,unclear,not reviewed
+commons_7901026,male_sacs_visible,113,unclear,not reviewed
+commons_7901026,male_sacs_visible,114,unclear,not reviewed
+commons_7901026,male_sacs_visible,115,unclear,not reviewed
+commons_7901026,male_sacs_visible,116,unclear,not reviewed
+commons_7901026,male_sacs_visible,117,unclear,not reviewed
+commons_7901026,male_sacs_visible,118,unclear,not reviewed
+commons_7901026,male_sacs_visible,119,unclear,not reviewed
+commons_7901026,male_sacs_visible,120,unclear,not reviewed
+commons_7901026,male_sacs_visible,121,unclear,not reviewed
+commons_7901026,male_sacs_visible,122,unclear,not reviewed
+commons_7901026,male_sacs_visible,123,unclear,not reviewed
+commons_7901026,male_sacs_visible,124,unclear,not reviewed
+commons_7901026,male_sacs_visible,125,unclear,not reviewed
+commons_7901026,male_sacs_visible,126,unclear,not reviewed
+commons_7901026,male_sacs_visible,127,unclear,not reviewed
+commons_7901026,male_sacs_visible,128,unclear,not reviewed
+commons_7901026,male_sacs_visible,129,unclear,not reviewed
+commons_7901026,male_sacs_visible,130,unclear,not reviewed
+commons_7901026,male_sacs_visible,131,unclear,not reviewed
+commons_7901026,male_sacs_visible,132,unclear,not reviewed
+commons_7901026,male_sacs_visible,133,unclear,not reviewed
+commons_7901026,male_sacs_visible,134,unclear,not reviewed
+commons_7901026,male_sacs_visible,135,unclear,not reviewed
+commons_7901026,male_sacs_visible,136,unclear,not reviewed
+commons_7901026,male_sacs_visible,137,unclear,not reviewed
+commons_7901026,male_sacs_visible,138,unclear,not reviewed
+commons_7901026,male_sacs_visible,139,unclear,not reviewed
+commons_7901026,male_sacs_visible,140,unclear,not reviewed
+commons_7901026,male_sacs_visible,141,unclear,not reviewed
+commons_7901026,male_sacs_visible,142,unclear,not reviewed
+commons_7901026,male_sacs_visible,143,unclear,not reviewed
+commons_7901026,male_sacs_visible,144,unclear,not reviewed
+commons_7901026,male_sacs_visible,145,unclear,not reviewed
+commons_7901026,male_sacs_visible,146,unclear,not reviewed
+commons_7901026,male_sacs_visible,147,unclear,not reviewed
+commons_7901026,male_sacs_visible,148,unclear,not reviewed
+commons_7901026,male_sacs_visible,149,unclear,not reviewed
+commons_7901026,male_sacs_visible,150,unclear,not reviewed
+commons_7901026,male_sacs_visible,151,unclear,not reviewed
+commons_7901026,male_sacs_visible,152,unclear,not reviewed
+commons_7901026,male_sacs_visible,153,unclear,not reviewed
+commons_7901026,male_sacs_visible,154,unclear,not reviewed
+commons_7901026,male_sacs_visible,155,unclear,not reviewed
+commons_7901026,male_sacs_visible,156,unclear,not reviewed
+commons_1084185,male_sacs_visible,1,real_sac,coverage=most; macro of open male hemp flowers; missed: x 540-620 y 1000-1110 (~2 blurred sacs); x 470-650 y 1390-1560 (~3 blurred sacs); box: open male flower
+commons_1084185,male_sacs_visible,2,real_sac,open male flower
+commons_1084185,male_sacs_visible,3,real_sac,closed sac
+commons_1084185,male_sacs_visible,4,real_sac,open male flower
+commons_1084185,male_sacs_visible,5,real_sac,closed sac
+commons_1084185,male_sacs_visible,6,real_sac,open male flower
+commons_1084185,male_sacs_visible,7,unclear,covers only part of a flower / gap between flowers
+commons_1084185,male_sacs_visible,8,not_sac,leaf bud
+commons_1084185,male_sacs_visible,9,real_sac,open male flower
+commons_1084185,male_sacs_visible,10,not_sac,blurred stem
+commons_1084185,male_sacs_visible,11,real_sac,closed sac
+commons_1084185,male_sacs_visible,12,unclear,covers only part of a flower / gap between flowers
+commons_1084185,male_sacs_visible,13,real_sac,cluster
+commons_1084185,male_sacs_visible,14,not_sac,leaf bud
+commons_1084185,male_sacs_visible,15,real_sac,open male flower
+commons_1084185,male_sacs_visible,16,real_sac,closed sac
+commons_1084185,male_sacs_visible,17,unclear,"out of focus, probably male flower"
+commons_1084185,male_sacs_visible,18,unclear,"out of focus, probably male flower"
+commons_1084185,male_sacs_visible,19,unclear,"out of focus, probably male flower"
+commons_1084185,male_sacs_visible,20,real_sac,cluster
+commons_1084185,male_sacs_visible,21,unclear,covers only part of a flower / gap between flowers
+commons_1084185,male_sacs_visible,22,not_sac,blurred leaf
+commons_1084185,male_sacs_visible,23,real_sac,open male flower
+commons_1084185,male_sacs_visible,24,not_sac,"strip under flower, mostly background"
+commons_1084185,male_sacs_visible,25,unclear,"out of focus, probably male flower"
+commons_1084185,male_sacs_visible,26,unclear,"out of focus, probably male flower"
+commons_1084185,male_sacs_visible,27,real_sac,cluster
+commons_1084185,male_sacs_visible,28,real_sac,open male flower
+commons_1084185,male_sacs_visible,29,not_sac,background / leaf edge
+commons_1084185,male_sacs_visible,30,unclear,covers only part of a flower / gap between flowers
+commons_1084185,male_sacs_visible,31,unclear,box much larger than the flowers inside (already boxed separately)
+commons_1084185,male_sacs_visible,32,not_sac,stem / gap
+commons_1084185,male_sacs_visible,33,real_sac,open male flower
+commons_1084185,male_sacs_visible,34,real_sac,cluster
+commons_1084185,male_sacs_visible,35,unclear,box much larger than the flowers inside (already boxed separately)
+commons_1084185,male_sacs_visible,36,real_sac,open male flower
+commons_1084185,male_sacs_visible,37,unclear,"out of focus, probably male flower"
+commons_1084185,male_sacs_visible,38,unclear,"out of focus, probably male flower"
+commons_1084185,male_sacs_visible,39,not_sac,"pollen-dusted leaf, mostly leaf"
+commons_1084185,male_sacs_visible,40,unclear,"out of focus, probably male flower"
+commons_1084185,male_sacs_visible,41,unclear,"out of focus, probably male flower"
+commons_1084185,male_sacs_visible,42,unclear,"out of focus, probably male flower"
+commons_1084185,male_sacs_visible,43,unclear,box much larger than the flowers inside (already boxed separately)
+commons_1084185,male_sacs_visible,44,real_sac,open male flower
+commons_1084183,male_sacs_visible,1,real_sac,coverage=most; macro of open male hemp flowers; missed: x 660-790 y 960-1080 (~3 blurred sacs); box: closed sac
+commons_1084183,male_sacs_visible,2,real_sac,closed sac
+commons_1084183,male_sacs_visible,3,real_sac,open male flower
+commons_1084183,male_sacs_visible,4,real_sac,closed sac
+commons_1084183,male_sacs_visible,5,real_sac,open male flower
+commons_1084183,male_sacs_visible,6,real_sac,open male flower
+commons_1084183,male_sacs_visible,7,real_sac,closed sac
+commons_1084183,male_sacs_visible,8,real_sac,open male flower
+commons_1084183,male_sacs_visible,9,real_sac,open male flower
+commons_1084183,male_sacs_visible,10,not_sac,pollen-dusted leaf
+commons_1084183,male_sacs_visible,11,real_sac,cluster
+commons_1084183,male_sacs_visible,12,unclear,covers only part of a flower
+commons_1084183,male_sacs_visible,13,unclear,covers only part of a flower
+commons_1084183,male_sacs_visible,14,real_sac,open male flower
+commons_1084183,male_sacs_visible,15,real_sac,closed sac
+commons_1084183,male_sacs_visible,16,real_sac,open male flower
+commons_1084183,male_sacs_visible,17,unclear,curled pale object on leaf: spent flower or curled leaflet
+commons_1084183,male_sacs_visible,18,real_sac,open male flower
+commons_1084183,male_sacs_visible,19,real_sac,open male flower
+commons_1084183,male_sacs_visible,20,real_sac,cluster
+commons_1084183,male_sacs_visible,21,real_sac,open male flower
+commons_1084183,male_sacs_visible,22,real_sac,closed sac
+commons_1084183,male_sacs_visible,23,real_sac,open male flower
+commons_1084183,male_sacs_visible,24,unclear,covers only part of a flower
+commons_1084183,male_sacs_visible,25,not_sac,leaf bud
+commons_1084183,male_sacs_visible,26,real_sac,cluster
+commons_1084183,male_sacs_visible,27,unclear,covers only part of a flower
+commons_1084183,male_sacs_visible,28,real_sac,open male flower
+commons_1084183,male_sacs_visible,29,not_sac,small leaf / bract
+commons_1084183,male_sacs_visible,30,unclear,"out of focus, probably sac"
+commons_1084183,male_sacs_visible,31,real_sac,closed sac
+commons_1084183,male_sacs_visible,32,unclear,covers only part of a flower
+commons_1084183,male_sacs_visible,33,unclear,curled pale object on leaf: spent flower or curled leaflet
+commons_1084183,male_sacs_visible,34,unclear,curled pale object on leaf: spent flower or curled leaflet
+commons_1084183,male_sacs_visible,35,not_sac,gap between sacs
+commons_1084183,male_sacs_visible,36,not_sac,leaf
+commons_1084183,male_sacs_visible,37,real_sac,cluster
+commons_1084183,male_sacs_visible,38,unclear,covers only part of a flower
+commons_1084183,male_sacs_visible,39,not_sac,blurred leaf bud
+commons_1084183,male_sacs_visible,40,not_sac,leaf
+commons_1084183,male_sacs_visible,41,unclear,tips at edge of flower
+commons_1084183,male_sacs_visible,42,real_sac,open male flower
+commons_1084183,male_sacs_visible,43,unclear,covers only part of a flower
+commons_1084183,male_sacs_visible,44,real_sac,open male flower
+commons_1084183,male_sacs_visible,45,unclear,"out of focus, probably sac"
+commons_1084183,male_sacs_visible,46,unclear,curled pale object on leaf: spent flower or curled leaflet
+commons_1084183,male_sacs_visible,47,unclear,covers only part of a flower
+commons_1084183,male_sacs_visible,48,real_sac,cluster
+commons_1084183,male_sacs_visible,49,unclear,"out of focus, probably sac"
+commons_120249160,not_cannabis_or_unusable,,,"coverage=none; old monochrome archive print of a hemp field with a person, plants far away, no sacs resolvable"
+inat_773444716,female_or_no_sacs,1,not_sac,"coverage=none; source tier says male but flowers are pointed bracts with thin hairs (female) - checked top and middle of the cola at full size, no hanging sacs seen; box: leaf base / stipule"
+inat_773444716,female_or_no_sacs,2,not_sac,leaf
+inat_773444716,female_or_no_sacs,3,not_sac,dark background
+inat_773444716,female_or_no_sacs,4,not_sac,bract tip

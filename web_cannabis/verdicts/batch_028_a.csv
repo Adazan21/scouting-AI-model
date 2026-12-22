@@ -1,0 +1,177 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_151798586,unclear,1,unclear,"coverage=none; whole plant seen from a distance, small flower clusters at the nodes too small/soft to tell male from female (look more like compact female clusters); no box is on a recognisable sac; box: tiny node cluster on cannabis, sex not determinable"
+inat_151798586,unclear,2,not_sac,pale dry object in background weeds
+inat_151798586,unclear,3,not_sac,seed head of another weed
+inat_151798586,unclear,4,unclear,dark tiny node cluster
+inat_151798586,unclear,5,unclear,same node cluster as box 1
+inat_151798586,unclear,6,not_sac,beaded flower spike of another plant
+inat_151798586,unclear,7,unclear,tiny node cluster
+inat_151798586,unclear,8,not_sac,dark leaf gap
+inat_151798586,unclear,9,unclear,tiny node cluster
+inat_151798586,unclear,10,unclear,tiny node cluster
+inat_151798586,unclear,11,unclear,tiny node cluster
+inat_151798586,unclear,12,not_sac,leaf bud of broad-leaved plant
+inat_151543296,female_or_no_sacs,1,not_sac,"coverage=none; cannabis shoot held in hand shows only young pointed leafy flower tips at the nodes, no round stalked sacs; all boxes are on grass spikelets in the background; box: grass spikelet in background"
+inat_151543296,female_or_no_sacs,2,not_sac,grass spikelet in background
+inat_151543296,female_or_no_sacs,3,not_sac,grass spikelets in background
+inat_151543296,female_or_no_sacs,4,not_sac,grass spikelet in background
+inat_151543345,male_sacs_visible,1,real_sac,coverage=partial; missed: x 30-720 y 30-620 (~70 sacs and open flowers along the branches left of the hand); x 820-900 y 440-520 (~5 sacs)
+inat_151543345,male_sacs_visible,2,real_sac,cluster
+inat_151543345,male_sacs_visible,3,real_sac,"cluster, slightly soft focus"
+inat_151543345,male_sacs_visible,4,unclear,small pale bud or stamen remains against finger
+inat_151543345,male_sacs_visible,5,real_sac,cluster
+inat_151543345,male_sacs_visible,6,real_sac,small sac
+inat_151543345,male_sacs_visible,7,unclear,"pale bits against finger, blurred"
+inat_151543345,male_sacs_visible,8,real_sac,cluster
+inat_151543345,male_sacs_visible,9,real_sac,cluster with open flower
+inat_151543345,male_sacs_visible,10,real_sac,"cluster, out of focus"
+inat_151543345,male_sacs_visible,11,real_sac,
+inat_151543345,male_sacs_visible,12,real_sac,
+inat_151543345,male_sacs_visible,13,real_sac,"cluster, open male flower"
+inat_151543345,male_sacs_visible,14,real_sac,"sac plus smaller bud, box a bit loose"
+inat_151543345,male_sacs_visible,15,real_sac,cluster
+inat_151543345,male_sacs_visible,16,not_sac,leaf and stalk bits
+inat_151543345,male_sacs_visible,17,real_sac,
+inat_151543345,male_sacs_visible,18,unclear,loose box: sac of box 12 plus stem
+inat_151543345,male_sacs_visible,19,real_sac,
+inat_151543345,male_sacs_visible,20,unclear,overlaps parts of clusters 5 and 8
+inat_151543345,male_sacs_visible,21,unclear,tiny bud at leaf base
+inat_151543345,male_sacs_visible,22,real_sac,one sac of cluster 15
+inat_151543345,male_sacs_visible,23,real_sac,open male flower
+inat_151543345,male_sacs_visible,24,real_sac,sac partly behind blurred grass blade
+inat_151543345,male_sacs_visible,25,real_sac,cluster of two
+inat_151543345,male_sacs_visible,26,not_sac,off target: stem beside sac 12
+inat_151543345,male_sacs_visible,27,unclear,leaf base with tiny bud
+inat_151543345,male_sacs_visible,28,not_sac,empty flower stalks
+inat_151543345,male_sacs_visible,29,unclear,"tiny, against finger"
+inat_151543345,male_sacs_visible,30,unclear,stalks with tiny bud
+inat_151543345,male_sacs_visible,31,unclear,small pale bit under stem
+inat_151543345,male_sacs_visible,32,real_sac,"cluster, chain of two sacs"
+inat_151543345,male_sacs_visible,33,unclear,"small pale bud against finger, blurred"
+inat_151543402,unclear,,,"coverage=none; out-of-focus cannabis top with pale pointed flower clusters at the nodes, probably female but too blurred to be sure; no round sacs seen"
+inat_145540060,female_or_no_sacs,1,not_sac,"coverage=none; backlit stand of tall hemp with dense leafy spike-shaped (female/seeding) tops, no sacs visible anywhere; box: yellow-green leaflet/bract in a female top"
+inat_145540060,female_or_no_sacs,2,not_sac,leafy bracts in a female top
+inat_145540586,female_or_no_sacs,,,"coverage=none; backlit tall hemp with dense leafy spike-shaped (female/seeding) tops, no sacs visible"
+inat_145540917,female_or_no_sacs,1,not_sac,"coverage=none; backlit tall hemp with dense leafy spike-shaped (female/seeding) tops, no sacs visible; box: sunlit leaflet"
+inat_143780456,male_sacs_visible,1,real_sac,"coverage=partial; plainly a male inflorescence covered in sacs and open flowers; missed: x 430-880 y 130-1560 (~150 sacs and open flowers, whole inflorescence, especially x 520-830 y 640-1060 and x 560-880 y 1250-1560)"
+inat_143780456,male_sacs_visible,2,real_sac,opening sac
+inat_143780456,male_sacs_visible,3,real_sac,
+inat_143780456,male_sacs_visible,4,unclear,blurred pale opened flower
+inat_143780456,male_sacs_visible,5,real_sac,cluster of two
+inat_143780456,male_sacs_visible,6,real_sac,
+inat_143780456,male_sacs_visible,7,real_sac,
+inat_143780456,male_sacs_visible,8,unclear,off target: opened sepals beside a big sac
+inat_143780456,male_sacs_visible,9,real_sac,cluster
+inat_143780456,male_sacs_visible,10,real_sac,
+inat_143780456,male_sacs_visible,11,unclear,small round bud among open flowers
+inat_143780456,male_sacs_visible,12,unclear,out-of-focus sac beside stem
+inat_143780456,male_sacs_visible,13,not_sac,leaf piece between open flowers
+inat_143780456,male_sacs_visible,14,real_sac,
+inat_143780456,male_sacs_visible,15,unclear,large box over the top bunch of young sacs
+inat_143780456,male_sacs_visible,16,real_sac,"cluster, open male flowers"
+inat_143780456,male_sacs_visible,17,real_sac,
+inat_143780456,male_sacs_visible,18,real_sac,
+inat_143780456,male_sacs_visible,19,real_sac,partly behind leaf
+inat_143780456,male_sacs_visible,20,real_sac,open male flower
+inat_143780456,male_sacs_visible,21,real_sac,open male flower partly behind leaf
+inat_143780456,male_sacs_visible,22,unclear,very large box over a whole part of the inflorescence (many sacs)
+inat_143780456,male_sacs_visible,23,real_sac,open male flower
+inat_143780456,male_sacs_visible,24,unclear,very large box over a whole part of the inflorescence (many sacs)
+inat_143780456,male_sacs_visible,25,real_sac,partly behind leaf
+inat_143780456,male_sacs_visible,26,unclear,very large box over a whole part of the inflorescence (many sacs)
+inat_143780456,male_sacs_visible,27,unclear,sliver of sac behind leaf
+inat_143780456,male_sacs_visible,28,real_sac,
+inat_143780456,male_sacs_visible,29,unclear,edge of sac / opened sepal
+inat_143780456,male_sacs_visible,30,real_sac,
+inat_143780456,male_sacs_visible,31,unclear,very large box over a whole part of the inflorescence (many sacs)
+inat_143780456,male_sacs_visible,32,real_sac,
+inat_143780456,male_sacs_visible,33,real_sac,"cluster, open male flowers"
+inat_143780456,male_sacs_visible,34,unclear,very large box over a whole part of the inflorescence (many sacs)
+inat_143780456,male_sacs_visible,35,unclear,very large box over a whole part of the inflorescence (many sacs)
+inat_143780456,male_sacs_visible,36,unclear,very large box over a whole part of the inflorescence (many sacs)
+inat_143780456,male_sacs_visible,37,unclear,"yellow elongated piece, anther or sepal"
+inat_143780456,male_sacs_visible,38,real_sac,slightly soft
+inat_143780456,male_sacs_visible,39,unclear,opened sepals behind leaf
+inat_143780456,male_sacs_visible,40,unclear,opened sepal
+inat_143780456,male_sacs_visible,41,not_sac,gap between leaf and flowers
+inat_143780456,male_sacs_visible,42,unclear,opened sepal
+inat_143780456,male_sacs_visible,43,unclear,small green bud
+inat_143780456,male_sacs_visible,44,real_sac,
+inat_143780456,male_sacs_visible,45,unclear,very large box over a whole part of the inflorescence (many sacs)
+inat_143780456,male_sacs_visible,46,unclear,very large box over a whole part of the inflorescence (many sacs)
+inat_143780475,female_or_no_sacs,1,not_sac,"coverage=none; cannabis leaf held on a hand, leaves only, no flowers or sacs; box: dry grass litter"
+inat_143780475,female_or_no_sacs,2,not_sac,dry grass litter
+inat_143780475,female_or_no_sacs,3,not_sac,grey weed foliage
+inat_143780475,female_or_no_sacs,4,not_sac,yellow dead leaf
+inat_143780475,female_or_no_sacs,5,not_sac,yellow leaf tip
+inat_143780475,female_or_no_sacs,6,not_sac,dry grass litter
+inat_115839903,female_or_no_sacs,1,not_sac,"coverage=none; cannabis plant has only spiky pointed (female-looking) flower tips, no round stalked sacs; boxes are on buds of surrounding weeds, leaves and dead leaves; box: cream flower bud of another plant"
+inat_115839903,female_or_no_sacs,2,not_sac,round leaf of ground weed
+inat_115839903,female_or_no_sacs,3,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,4,not_sac,dead leaf on branch
+inat_115839903,female_or_no_sacs,5,not_sac,green shoot among dead leaves
+inat_115839903,female_or_no_sacs,6,not_sac,small weed among dead leaves
+inat_115839903,female_or_no_sacs,7,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,8,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,9,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,10,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,11,not_sac,dark gap in weeds
+inat_115839903,female_or_no_sacs,12,not_sac,round leaf of ground weed
+inat_115839903,female_or_no_sacs,13,not_sac,round leaf of ground weed
+inat_115839903,female_or_no_sacs,14,not_sac,ground weeds under cannabis leaf
+inat_115839903,female_or_no_sacs,15,not_sac,leaf over dead leaf
+inat_115839903,female_or_no_sacs,16,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,17,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,18,not_sac,small yellow flower/bud of weed
+inat_115839903,female_or_no_sacs,19,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,20,not_sac,yellow weed flower on dead leaf
+inat_115839903,female_or_no_sacs,21,not_sac,dead leaf
+inat_115839903,female_or_no_sacs,22,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,23,not_sac,bud of weed on dead leaf
+inat_115839903,female_or_no_sacs,24,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,25,not_sac,weed leaf
+inat_115839903,female_or_no_sacs,26,not_sac,ground weed leaves
+inat_115839903,female_or_no_sacs,27,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,28,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,29,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,30,not_sac,grey seed head of weed
+inat_115839903,female_or_no_sacs,31,not_sac,round leaf of ground weed
+inat_115839903,female_or_no_sacs,32,not_sac,weed leaves behind cannabis leaf
+inat_115839903,female_or_no_sacs,33,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,34,not_sac,dead leaves on branch
+inat_115839903,female_or_no_sacs,35,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,36,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,37,not_sac,round leaf of ground weed
+inat_115839903,female_or_no_sacs,38,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,39,not_sac,dead leaf
+inat_115839903,female_or_no_sacs,40,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,41,not_sac,small weed bud on dead leaves
+inat_115839903,female_or_no_sacs,42,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,43,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,44,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,45,not_sac,dead leaves
+inat_115839903,female_or_no_sacs,46,not_sac,grass
+inat_115839903,female_or_no_sacs,47,not_sac,round leaf of ground weed
+inat_115839903,female_or_no_sacs,48,not_sac,weed among dead leaves
+inat_115839903,female_or_no_sacs,49,not_sac,shoot tip of another plant
+inat_115839903,female_or_no_sacs,50,not_sac,cannabis leaf over dead leaf
+inat_115839903,female_or_no_sacs,51,not_sac,twigs at photo corner
+inat_115839903,female_or_no_sacs,52,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,53,not_sac,weed leaf
+inat_115839903,female_or_no_sacs,54,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,55,not_sac,dead leaf
+inat_115839903,female_or_no_sacs,56,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,57,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,58,not_sac,weed among dead leaves
+inat_115839903,female_or_no_sacs,59,not_sac,grass / weed
+inat_115839903,female_or_no_sacs,60,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,61,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,62,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,63,not_sac,leaf of another plant
+inat_115839903,female_or_no_sacs,64,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,65,not_sac,"cannabis leaflets, no flower"
+inat_115839903,female_or_no_sacs,66,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,67,not_sac,ground weeds
+inat_115839903,female_or_no_sacs,68,not_sac,cannabis leaves with a tiny pointed female-looking node tip
+inat_115839903,female_or_no_sacs,69,not_sac,cream flower bud of another plant
+inat_115839903,female_or_no_sacs,70,not_sac,cream flower bud of another plant

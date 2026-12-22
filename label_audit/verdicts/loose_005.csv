@@ -1,0 +1,9 @@
+id,verdict,note
+L0049,keep_label,label is the right-hand sacs; prediction merges them with the separately labelled left cluster
+L0050,keep_label,label on the clear upper sac; prediction also takes in a possible second sac below (unlabelled); blurred
+L0051,unclear,too blurred; orange colour cast; boxes seem to be on different parts
+L0052,keep_label,label covers the whole cluster down to the image edge; prediction only the upper sacs
+L0053,unclear,thin pointed buds; not clearly pollen sacs; prediction also merges a labelled sac
+L0054,keep_label,label includes the top sacs that the prediction leaves out; label is loose on the left
+L0055,keep_label,single sac; label tight; prediction looser
+L0056,keep_label,same photo as L0055 in another split; label tight

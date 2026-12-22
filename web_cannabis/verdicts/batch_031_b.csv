@@ -1,0 +1,260 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_563074168,female_or_no_sacs,1,not_sac,"coverage=none; female flower with white pistils, yellow specks on leaves are not sacs; blurred background"
+inat_563074168,female_or_no_sacs,2,not_sac,blurred background
+inat_563074168,female_or_no_sacs,3,not_sac,blurred background
+inat_563074168,female_or_no_sacs,4,not_sac,blurred leaf
+inat_563074168,female_or_no_sacs,5,not_sac,female pistils
+inat_563074168,female_or_no_sacs,6,not_sac,female calyx
+inat_559801934,male_sacs_visible,1,unclear,"coverage=partial; male plant, sac clusters all along main stem and side branches; missed: x 560-760 y 250-1100 (~80 sacs, main stem clusters); x 30-560 y 30-720 (~60 sacs, blurred branches); x 700-1230 y 80-900 (~60 sacs, blurred side branches); x 700-860 y 1060-1150 (~15 sacs); box mostly leaf, sac at edge"
+inat_559801934,male_sacs_visible,2,not_sac,water drop on leaf tip
+inat_559801934,male_sacs_visible,3,unclear,"dim bud cluster, cannot resolve"
+inat_559801934,male_sacs_visible,4,real_sac,cluster
+inat_559801934,male_sacs_visible,5,real_sac,
+inat_559801934,male_sacs_visible,6,real_sac,
+inat_559801934,male_sacs_visible,7,not_sac,leaf / stem
+inat_559801934,male_sacs_visible,8,unclear,"dark, cannot resolve"
+inat_559801934,male_sacs_visible,9,real_sac,"cluster, loose box"
+inat_559801934,male_sacs_visible,10,real_sac,"cluster, open flowers"
+inat_559801934,male_sacs_visible,11,unclear,dark blurred cluster
+inat_559801934,male_sacs_visible,12,not_sac,leaf against sky
+inat_559801934,male_sacs_visible,13,real_sac,cluster
+inat_559801934,male_sacs_visible,14,not_sac,leaf
+inat_559801934,male_sacs_visible,15,real_sac,
+inat_559801934,male_sacs_visible,16,unclear,"dark, cannot resolve"
+inat_559801934,male_sacs_visible,17,real_sac,
+inat_559801934,male_sacs_visible,18,real_sac,cluster
+inat_559801934,male_sacs_visible,19,unclear,"mostly leaves, sacs at edge"
+inat_559801934,male_sacs_visible,20,real_sac,
+inat_559801934,male_sacs_visible,21,unclear,blurred buds
+inat_559801960,unclear,1,unclear,"coverage=none; whole plant from far away (looks like a flowering male, same plant series as inat_559801934) but individual sacs cannot be resolved; pale bud clusters on low branches e.g. x 740-950 y 1000-1100 and x 840-900 y 1390-1440; tiny pale bud cluster, likely male but unresolved"
+inat_559801960,unclear,2,unclear,"tiny bud cluster, unresolved"
+inat_559801960,unclear,3,not_sac,leaf
+inat_559801960,unclear,4,unclear,"tiny pale bud cluster, likely male but unresolved"
+inat_559801960,unclear,5,not_sac,leaf/stem against sky
+inat_559801960,unclear,6,not_sac,other plant leaf
+inat_559801960,unclear,7,unclear,"tiny pale bud cluster, likely male but unresolved"
+inat_559250212,female_or_no_sacs,1,not_sac,coverage=none; young female plant with white pistils at tops; boxes are on other plants
+inat_559250212,female_or_no_sacs,2,not_sac,
+inat_559250212,female_or_no_sacs,3,not_sac,
+inat_559250212,female_or_no_sacs,4,not_sac,
+inat_559250212,female_or_no_sacs,5,not_sac,spiky weed flower spike
+inat_559250212,female_or_no_sacs,6,not_sac,
+inat_559250212,female_or_no_sacs,7,not_sac,
+inat_559250212,female_or_no_sacs,8,not_sac,
+inat_559250212,female_or_no_sacs,9,not_sac,spiky weed flower spike
+inat_559250212,female_or_no_sacs,10,not_sac,
+inat_559250212,female_or_no_sacs,11,not_sac,spiky weed flower spike
+inat_559250212,female_or_no_sacs,12,not_sac,
+inat_559250212,female_or_no_sacs,13,not_sac,
+inat_559250212,female_or_no_sacs,14,not_sac,spiky weed flower spike
+inat_559250212,female_or_no_sacs,15,not_sac,
+inat_559250212,female_or_no_sacs,16,not_sac,cannabis leaf
+inat_559250212,female_or_no_sacs,17,not_sac,spiky weed flower spike
+inat_559250212,female_or_no_sacs,18,not_sac,cannabis leaf tips
+inat_559250212,female_or_no_sacs,19,not_sac,spiky weed flower spike
+inat_559250212,female_or_no_sacs,20,not_sac,
+inat_559250212,female_or_no_sacs,21,not_sac,cannabis leaf
+inat_559250212,female_or_no_sacs,22,not_sac,
+inat_559250212,female_or_no_sacs,23,not_sac,
+inat_559250212,female_or_no_sacs,24,not_sac,other plant bud
+inat_559250212,female_or_no_sacs,25,not_sac,
+inat_559250228,female_or_no_sacs,1,not_sac,"coverage=none; same young female plant (white pistils at top), boxes are on surrounding weeds, leaves and a spiky weed spike"
+inat_559250228,female_or_no_sacs,2,not_sac,
+inat_559250228,female_or_no_sacs,3,not_sac,cannabis stem node
+inat_559250228,female_or_no_sacs,4,not_sac,
+inat_559250228,female_or_no_sacs,5,not_sac,
+inat_559250228,female_or_no_sacs,6,not_sac,
+inat_559250228,female_or_no_sacs,7,not_sac,
+inat_559250228,female_or_no_sacs,8,not_sac,
+inat_559250228,female_or_no_sacs,9,not_sac,
+inat_559250228,female_or_no_sacs,10,not_sac,
+inat_559250228,female_or_no_sacs,11,not_sac,
+inat_559250228,female_or_no_sacs,12,not_sac,
+inat_559250228,female_or_no_sacs,13,not_sac,
+inat_559250228,female_or_no_sacs,14,not_sac,
+inat_559250228,female_or_no_sacs,15,not_sac,
+inat_559250228,female_or_no_sacs,16,not_sac,
+inat_559250228,female_or_no_sacs,17,not_sac,
+inat_559250228,female_or_no_sacs,18,not_sac,
+inat_559250228,female_or_no_sacs,19,not_sac,
+inat_559250228,female_or_no_sacs,20,not_sac,
+inat_559250228,female_or_no_sacs,21,not_sac,
+inat_559250228,female_or_no_sacs,22,not_sac,
+inat_559250228,female_or_no_sacs,23,not_sac,
+inat_559250228,female_or_no_sacs,24,not_sac,
+inat_559250228,female_or_no_sacs,25,not_sac,
+inat_559250228,female_or_no_sacs,26,not_sac,
+inat_559250228,female_or_no_sacs,27,not_sac,
+inat_559250228,female_or_no_sacs,28,not_sac,
+inat_559250228,female_or_no_sacs,29,not_sac,
+inat_559250228,female_or_no_sacs,30,not_sac,
+inat_559250228,female_or_no_sacs,31,not_sac,
+inat_559250228,female_or_no_sacs,32,not_sac,
+inat_559250228,female_or_no_sacs,33,not_sac,
+inat_559250228,female_or_no_sacs,34,not_sac,
+inat_559250228,female_or_no_sacs,35,not_sac,
+inat_559250228,female_or_no_sacs,36,not_sac,cannabis node / stipule
+inat_559250228,female_or_no_sacs,37,not_sac,
+inat_559250228,female_or_no_sacs,38,not_sac,
+inat_559250228,female_or_no_sacs,39,not_sac,
+inat_559250228,female_or_no_sacs,40,not_sac,
+inat_559250228,female_or_no_sacs,41,not_sac,
+inat_559250228,female_or_no_sacs,42,not_sac,
+inat_559250228,female_or_no_sacs,43,not_sac,
+inat_559250228,female_or_no_sacs,44,not_sac,
+inat_559250228,female_or_no_sacs,45,not_sac,weed bud between leaves
+inat_559250228,female_or_no_sacs,46,not_sac,leaf junction
+inat_559250228,female_or_no_sacs,47,not_sac,
+inat_559250228,female_or_no_sacs,48,not_sac,
+inat_559250228,female_or_no_sacs,49,not_sac,leaf
+inat_559250228,female_or_no_sacs,50,not_sac,
+inat_559250228,female_or_no_sacs,51,not_sac,
+inat_559250228,female_or_no_sacs,52,not_sac,
+inat_559250228,female_or_no_sacs,53,not_sac,
+inat_559250228,female_or_no_sacs,54,not_sac,
+inat_559250228,female_or_no_sacs,55,not_sac,
+inat_559250228,female_or_no_sacs,56,not_sac,
+inat_559250228,female_or_no_sacs,57,not_sac,
+inat_559250228,female_or_no_sacs,58,not_sac,
+inat_559250228,female_or_no_sacs,59,not_sac,
+inat_559250228,female_or_no_sacs,60,not_sac,
+inat_559250228,female_or_no_sacs,61,not_sac,
+inat_559250228,female_or_no_sacs,62,not_sac,
+inat_559250228,female_or_no_sacs,63,not_sac,
+inat_556838820,unclear,1,not_sac,"coverage=none; cannabis bush in grass seen from a distance, mostly vegetative; tiny buds at some nodes might be early male pre-flowers but cannot be resolved; most boxes are grass, leaves, water drops and other plants; unreviewed boxes 71-76 look like the reviewed not_sac ones; grass / water drop"
+inat_556838820,unclear,2,not_sac,
+inat_556838820,unclear,3,not_sac,
+inat_556838820,unclear,4,not_sac,
+inat_556838820,unclear,5,not_sac,
+inat_556838820,unclear,6,not_sac,blue flower of other plant
+inat_556838820,unclear,7,not_sac,
+inat_556838820,unclear,8,not_sac,
+inat_556838820,unclear,9,not_sac,other plant bud beside blue flower
+inat_556838820,unclear,10,not_sac,broad leaf of other plant
+inat_556838820,unclear,11,not_sac,
+inat_556838820,unclear,12,not_sac,
+inat_556838820,unclear,13,not_sac,
+inat_556838820,unclear,14,not_sac,
+inat_556838820,unclear,15,unclear,"tiny bud at node, could be early male pre-flower, too small"
+inat_556838820,unclear,16,not_sac,
+inat_556838820,unclear,17,not_sac,
+inat_556838820,unclear,18,not_sac,
+inat_556838820,unclear,19,unclear,"tiny bud at node, could be early male pre-flower, too small"
+inat_556838820,unclear,20,not_sac,
+inat_556838820,unclear,21,unclear,"tiny bud at node, could be early male pre-flower, too small"
+inat_556838820,unclear,22,not_sac,
+inat_556838820,unclear,23,not_sac,
+inat_556838820,unclear,24,not_sac,
+inat_556838820,unclear,25,not_sac,
+inat_556838820,unclear,26,not_sac,
+inat_556838820,unclear,27,unclear,"tiny bud at node, could be early male pre-flower, too small"
+inat_556838820,unclear,28,not_sac,
+inat_556838820,unclear,29,not_sac,
+inat_556838820,unclear,30,not_sac,
+inat_556838820,unclear,31,not_sac,
+inat_556838820,unclear,32,not_sac,
+inat_556838820,unclear,33,not_sac,
+inat_556838820,unclear,34,unclear,"tiny bud at node, could be early male pre-flower, too small"
+inat_556838820,unclear,35,not_sac,
+inat_556838820,unclear,36,not_sac,
+inat_556838820,unclear,37,not_sac,
+inat_556838820,unclear,38,not_sac,
+inat_556838820,unclear,39,not_sac,
+inat_556838820,unclear,40,not_sac,
+inat_556838820,unclear,41,not_sac,
+inat_556838820,unclear,42,not_sac,
+inat_556838820,unclear,43,not_sac,
+inat_556838820,unclear,44,not_sac,
+inat_556838820,unclear,45,unclear,"tiny bud at node, could be early male pre-flower, too small"
+inat_556838820,unclear,46,not_sac,
+inat_556838820,unclear,47,not_sac,
+inat_556838820,unclear,48,not_sac,
+inat_556838820,unclear,49,not_sac,
+inat_556838820,unclear,50,not_sac,
+inat_556838820,unclear,51,unclear,"tiny bud at node, could be early male pre-flower, too small"
+inat_556838820,unclear,52,not_sac,
+inat_556838820,unclear,53,unclear,"tiny bud at node, could be early male pre-flower, too small"
+inat_556838820,unclear,54,not_sac,
+inat_556838820,unclear,55,not_sac,
+inat_556838820,unclear,56,unclear,"tiny bud at node, could be early male pre-flower, too small"
+inat_556838820,unclear,57,not_sac,
+inat_556838820,unclear,58,unclear,"tiny bud at node, could be early male pre-flower, too small"
+inat_556838820,unclear,59,not_sac,
+inat_556838820,unclear,60,not_sac,
+inat_556838820,unclear,61,unclear,"tiny bud at node, could be early male pre-flower, too small"
+inat_556838820,unclear,62,not_sac,
+inat_556838820,unclear,63,unclear,"tiny bud at node, could be early male pre-flower, too small"
+inat_556838820,unclear,64,not_sac,
+inat_556838820,unclear,65,not_sac,
+inat_556838820,unclear,66,not_sac,
+inat_556838820,unclear,67,not_sac,
+inat_556838820,unclear,68,unclear,"tiny bud at node, could be early male pre-flower, too small"
+inat_556838820,unclear,69,not_sac,broad leaf of other plant
+inat_556838820,unclear,70,not_sac,
+inat_556838820,unclear,71,unclear,not reviewed
+inat_556838820,unclear,72,unclear,not reviewed
+inat_556838820,unclear,73,unclear,not reviewed
+inat_556838820,unclear,74,unclear,not reviewed
+inat_556838820,unclear,75,unclear,not reviewed
+inat_556838820,unclear,76,unclear,not reviewed
+inat_556838855,unclear,1,not_sac,"coverage=none; close view of same bush; smooth hairless oval buds at nodes (boxes 3/4/6, also x 540-620 y 880-1050 ~3 buds) are probably early male pre-flowers but image is over-smoothed, not certain; water drop"
+inat_556838855,unclear,2,not_sac,grass stem
+inat_556838855,unclear,3,unclear,"loose box round 2 smooth buds, probably early male pre-flowers"
+inat_556838855,unclear,4,unclear,"smooth teardrop bud at node, probably early male pre-flower"
+inat_556838855,unclear,5,not_sac,dried tip
+inat_556838855,unclear,6,unclear,"hooded bud at node, probably early male pre-flower"
+inat_556838855,unclear,7,not_sac,stem node
+inat_556838855,unclear,8,not_sac,grass sheath
+inat_556838855,unclear,9,unclear,"small bud at node, unresolved"
+inat_555610597,male_sacs_visible,1,not_sac,coverage=partial; male plant with young sac clusters at every node; missed: x 660-780 y 220-330 (~8 sacs); x 690-800 y 660-790 (~10 sacs); x 760-860 y 800-880 (~8 sacs); x 640-760 y 930-1010 (~6 sacs); x 440-740 y 1040-1140 (~15 sacs); x 260-380 y 1000-1100 (~6 sacs); leaf base / stem
+inat_555610597,male_sacs_visible,2,real_sac,cluster
+inat_555549475,unclear,1,not_sac,"coverage=none; all boxes are on yellow mustard-type flowers and weeds; cannabis tops look female (pistils, leafy bracts) but a small bunch of round hairless buds at x 330-370 y 1095-1130 could be male sacs (monoecious hemp?), cannot tell"
+inat_555549475,unclear,2,not_sac,
+inat_555549475,unclear,3,not_sac,
+inat_555549475,unclear,4,not_sac,
+inat_555549475,unclear,5,not_sac,
+inat_555549475,unclear,6,not_sac,
+inat_555549475,unclear,7,not_sac,
+inat_555549475,unclear,8,not_sac,
+inat_555549475,unclear,9,not_sac,
+inat_555549475,unclear,10,not_sac,
+inat_555549475,unclear,11,not_sac,
+inat_555549475,unclear,12,not_sac,
+inat_555549475,unclear,13,not_sac,
+inat_555549475,unclear,14,not_sac,
+inat_555549475,unclear,15,not_sac,
+inat_555549475,unclear,16,not_sac,
+inat_555549475,unclear,17,not_sac,
+inat_555549475,unclear,18,not_sac,
+inat_555549475,unclear,19,not_sac,seed pod of weed
+inat_555549475,unclear,20,not_sac,
+inat_555549475,unclear,21,not_sac,
+inat_555549475,unclear,22,not_sac,
+inat_555549475,unclear,23,not_sac,
+inat_555549475,unclear,24,not_sac,
+inat_555549475,unclear,25,not_sac,cannabis leaf / bract
+inat_555549475,unclear,26,not_sac,
+inat_555549475,unclear,27,not_sac,
+inat_555549475,unclear,28,not_sac,bright spot on leaf
+inat_555549475,unclear,29,not_sac,
+inat_555549475,unclear,30,not_sac,
+inat_555549475,unclear,31,not_sac,
+inat_555549475,unclear,32,not_sac,
+inat_555549475,unclear,33,not_sac,
+inat_555549475,unclear,34,not_sac,
+inat_555549475,unclear,35,not_sac,
+inat_555549475,unclear,36,not_sac,
+inat_555549475,unclear,37,not_sac,seed pod of weed
+inat_555549475,unclear,38,not_sac,
+inat_555549475,unclear,39,not_sac,
+inat_555549475,unclear,40,not_sac,
+inat_555549475,unclear,41,not_sac,weed buds
+inat_555549475,unclear,42,not_sac,
+inat_555549475,unclear,43,not_sac,
+inat_555549475,unclear,44,not_sac,
+inat_555549475,unclear,45,not_sac,
+inat_555549475,unclear,46,not_sac,
+inat_555549475,unclear,47,not_sac,
+inat_555549475,unclear,48,not_sac,weed leaf
+inat_555549475,unclear,49,not_sac,
+inat_555549522,female_or_no_sacs,,,"coverage=none; female seeded bud with dried dark pistils and a small snail; background plants blurred, no male sacs seen"

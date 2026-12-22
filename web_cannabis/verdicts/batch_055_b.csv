@@ -1,0 +1,91 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_744801313,unclear,1,not_sac,"coverage=none; probably a seeded female (round swollen stalkless bodies in leafy clusters at nodes) but too blurred to rule out male sacs; box is leaf"
+inat_744801313,unclear,2,unclear,small pale pointed body at node - stipule or calyx
+inat_744801313,unclear,3,not_sac,leaf underside with brown tip
+inat_744801313,unclear,4,not_sac,leaf underside with brown tip
+inat_744801313,unclear,5,unclear,same object as box 2
+inat_744801313,unclear,6,not_sac,leaf
+inat_744801313,unclear,7,not_sac,leaf
+inat_744801574,female_or_no_sacs,,,coverage=none; close-up of bare stem held in a hand - no flowers visible
+inat_744764301,female_or_no_sacs,,,coverage=none; female bud with white hairs and resin
+inat_744601702,female_or_no_sacs,1,not_sac,coverage=none; resinous female bud with orange hairs; box is soil/perlite background
+inat_744601702,female_or_no_sacs,2,not_sac,perlite in soil
+inat_744601702,female_or_no_sacs,3,not_sac,trichome heads on leaf edge
+inat_744601702,female_or_no_sacs,4,not_sac,trichome heads on leaf edge
+inat_744576567,female_or_no_sacs,1,not_sac,"coverage=none; seeded female hemp plants seen from a distance, dense leafy spikes, no male sacs; box is yellow leaf"
+inat_744576567,female_or_no_sacs,2,not_sac,bract/leaf tip
+inat_744576567,female_or_no_sacs,3,not_sac,stem
+inat_744576567,female_or_no_sacs,4,not_sac,female bract cluster
+inat_744576567,female_or_no_sacs,5,not_sac,stem / leaf
+inat_744576567,female_or_no_sacs,6,not_sac,female seed cluster
+inat_744576567,female_or_no_sacs,7,not_sac,leaf tip
+inat_744576567,female_or_no_sacs,8,not_sac,female seed cluster
+inat_744576567,female_or_no_sacs,9,not_sac,female seed cluster
+inat_744575519,female_or_no_sacs,1,not_sac,"coverage=none; seeded female hemp, spikes of pointed bracts, no male sacs; box is bract/leaf"
+inat_744575519,female_or_no_sacs,2,not_sac,female bracts
+inat_744575519,female_or_no_sacs,3,not_sac,female bract cluster
+inat_744575519,female_or_no_sacs,4,not_sac,female bract
+inat_744575519,female_or_no_sacs,5,not_sac,female bract cluster
+inat_744575519,female_or_no_sacs,6,not_sac,female bracts
+inat_744575519,female_or_no_sacs,7,not_sac,leaf base
+inat_744575519,female_or_no_sacs,8,not_sac,female bract
+inat_744575519,female_or_no_sacs,9,not_sac,leaf
+inat_744575519,female_or_no_sacs,10,not_sac,female bract
+inat_744575519,female_or_no_sacs,11,not_sac,female bract
+inat_744575519,female_or_no_sacs,12,not_sac,leaf bud
+inat_744575519,female_or_no_sacs,13,not_sac,female bract
+inat_744575519,female_or_no_sacs,14,not_sac,female bract
+inat_744575519,female_or_no_sacs,15,not_sac,female bract
+inat_744575519,female_or_no_sacs,16,not_sac,female bracts
+inat_744575519,female_or_no_sacs,17,not_sac,female bract
+inat_744575519,female_or_no_sacs,18,not_sac,yellow leaf fragment
+inat_744575519,female_or_no_sacs,19,not_sac,leaf / dried bract
+inat_744575519,female_or_no_sacs,20,not_sac,female bracts
+inat_744575519,female_or_no_sacs,21,not_sac,female bracts
+inat_744575519,female_or_no_sacs,22,not_sac,female bract
+inat_744575519,female_or_no_sacs,23,not_sac,leaf
+inat_744575519,female_or_no_sacs,24,not_sac,female seed cluster
+inat_744575519,female_or_no_sacs,25,not_sac,female bract
+inat_744575519,female_or_no_sacs,26,not_sac,female bracts
+inat_744575519,female_or_no_sacs,27,not_sac,female bract
+inat_744557669,male_sacs_visible,1,real_sac,"coverage=partial; male plant covered in sacs and open flowers, only a handful boxed; missed: x 30-1200 y 0-1500 (~400 sacs, whole plant)"
+inat_744557669,male_sacs_visible,2,not_sac,leaves of another plant at photo edge
+inat_744557669,male_sacs_visible,3,real_sac,
+inat_744557669,male_sacs_visible,4,real_sac,open male flower
+inat_744557669,male_sacs_visible,5,not_sac,willow leaves
+inat_744557669,male_sacs_visible,6,real_sac,open male flower
+inat_744557669,male_sacs_visible,7,real_sac,
+inat_744557669,male_sacs_visible,8,not_sac,willow leaves
+inat_744557669,male_sacs_visible,9,real_sac,
+inat_744557669,male_sacs_visible,10,not_sac,yellow leaf
+inat_744557669,male_sacs_visible,11,real_sac,
+inat_744557669,male_sacs_visible,12,not_sac,background foliage
+inat_744557669,male_sacs_visible,13,real_sac,
+inat_744318249,female_or_no_sacs,1,not_sac,"coverage=none; female cannabis (leafy colas) in a maize field seen from a distance, no male sacs; box is maize leaf tip"
+inat_744318249,female_or_no_sacs,2,not_sac,maize leaf
+inat_744318249,female_or_no_sacs,3,not_sac,maize leaf tip
+inat_744318249,female_or_no_sacs,4,not_sac,maize leaf
+inat_744318249,female_or_no_sacs,5,not_sac,weed leaf on ground
+inat_744318249,female_or_no_sacs,6,not_sac,maize leaf
+inat_744318249,female_or_no_sacs,7,not_sac,maize leaf
+inat_744318249,female_or_no_sacs,8,not_sac,maize leaf
+inat_744318249,female_or_no_sacs,9,not_sac,dry maize leaf
+inat_744318249,female_or_no_sacs,10,not_sac,maize leaf
+inat_744318249,female_or_no_sacs,11,not_sac,maize
+inat_744318249,female_or_no_sacs,12,not_sac,maize leaf
+inat_744318249,female_or_no_sacs,13,not_sac,cannabis leaf
+inat_744318249,female_or_no_sacs,14,not_sac,cannabis leaf
+inat_744286276,female_or_no_sacs,1,not_sac,coverage=none; resinous female buds; box is stem
+inat_744286276,female_or_no_sacs,2,not_sac,blurred leaves and stem
+inat_744286276,female_or_no_sacs,3,not_sac,speck on leaf
+inat_744240363,female_or_no_sacs,1,not_sac,"coverage=none; seeded female plant (brown seeds in papery bracts), no male sacs; box is background shrub"
+inat_744240363,female_or_no_sacs,2,not_sac,leaf beside seeded calyx
+inat_744240363,female_or_no_sacs,3,not_sac,leaf base / stipule
+inat_744240363,female_or_no_sacs,4,not_sac,background shrub
+inat_744240363,female_or_no_sacs,5,not_sac,female bract
+inat_744240363,female_or_no_sacs,6,not_sac,background leaves
+inat_744240363,female_or_no_sacs,7,not_sac,female bract / seed
+inat_744240363,female_or_no_sacs,8,not_sac,background shrub
+inat_744240363,female_or_no_sacs,9,not_sac,background
+inat_744240363,female_or_no_sacs,10,not_sac,leaf base / stipule
+inat_744240363,female_or_no_sacs,11,not_sac,stem node

@@ -1,0 +1,5 @@
+id,verdict,note
+S0277,real_sac,tiny; overlaps S0276 label
+S0278,unclear,8x6px speck at cluster edge; too small to tell
+S0279,unclear,5x7px speck at cluster edge; too small to tell
+S0280,unclear,degenerate 3x0px box inside an existing blurred sac label; likely stray click

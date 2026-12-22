@@ -1,0 +1,13 @@
+id,verdict,note
+M0049,real_sac,small blurred oval bud in male cluster
+M0050,not_sac,tip of a sac that is already labelled (partial box inside its label)
+M0051,real_sac,inside cluster label
+M0052,unclear,stalk end of an already labelled sac or a small bud behind it; macro blur
+M0053,unclear,cut off by bottom edge of photo; blurred
+M0054,unclear,hairy pointed young growth at node; no clear round body
+M0055,real_sac,ridged sac next to fingernail
+M0056,not_sac,torn stem and leaf stalk junction
+M0057,real_sac,inside cluster label; yellow lighting; sac starting to open
+M0058,not_sac,stalk between sacs; clips edge of a labelled sac
+M0059,real_sac,opening sac with anthers visible
+M0060,not_sac,stipule

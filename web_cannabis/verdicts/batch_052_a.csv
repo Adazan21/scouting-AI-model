@@ -1,0 +1,53 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_749736428,female_or_no_sacs,1,not_sac,"coverage=none; backlit plant against sky, dense leafy female-type buds, no hanging sacs seen; box is a dark speck on a leaf tip"
+inat_749736428,female_or_no_sacs,2,not_sac,leaf base in bud
+inat_749736428,female_or_no_sacs,3,not_sac,curled leaf tip
+inat_749736428,female_or_no_sacs,4,not_sac,leaf base in bud
+inat_749655098,male_sacs_visible,1,real_sac,"coverage=partial; cluster (2 small sacs at node); missed: x 485-570 y 60-245 (~15 sacs, bunch at stem top and along stem); x 565-590 y 525-565 (~5 sacs); x 660-685 y 380-405 (~3 sacs)"
+inat_749655098,male_sacs_visible,2,real_sac,cluster (2 tiny sacs at node)
+inat_749630581,female_or_no_sacs,,,"coverage=none; young plants, white pistils at lower shoot tip, no sacs seen; background plants out of focus"
+inat_749630600,female_or_no_sacs,,,"coverage=none; young plants with whitish pistils at tips, no sacs seen; upper plant out of focus"
+inat_749538359,unclear,1,unclear,"coverage=none; dusk photo, pale ribbed oval bud hanging at a stem node, could be a single male preflower but shoot tips look female; cannot decide"
+inat_749538359,unclear,2,unclear,small green bump at node on backlit stem
+inat_749538359,unclear,3,unclear,same object as box 1 with loose box
+inat_749457368,female_or_no_sacs,1,not_sac,"coverage=none; hand holding a leaf, leaves only; box is a leaflet seen between fingers"
+inat_749457368,female_or_no_sacs,2,not_sac,leaf tip at image corner
+inat_749457368,female_or_no_sacs,3,not_sac,leaf and shadow
+inat_749457368,female_or_no_sacs,4,not_sac,background foliage in shade
+inat_749457368,female_or_no_sacs,5,not_sac,leaf of another plant
+inat_749457366,female_or_no_sacs,1,not_sac,"coverage=none; hand holding a leaf, leaves only; box is a leaf tip of another plant"
+inat_749457366,female_or_no_sacs,2,not_sac,leaf
+inat_749457366,female_or_no_sacs,3,not_sac,leaf tip
+inat_749457366,female_or_no_sacs,4,not_sac,pale debris behind leaf
+inat_749425290,not_cannabis_or_unusable,1,not_sac,"coverage=none; tall grasses and shrubs, no cannabis plant identifiable; grass leaf"
+inat_749425290,not_cannabis_or_unusable,2,not_sac,leaf litter
+inat_749425290,not_cannabis_or_unusable,3,not_sac,grass leaf
+inat_749425290,not_cannabis_or_unusable,4,not_sac,sunlit leaf
+inat_749425290,not_cannabis_or_unusable,5,not_sac,yellow leaf
+inat_749425290,not_cannabis_or_unusable,6,not_sac,small leaf on ground
+inat_749425290,not_cannabis_or_unusable,7,not_sac,leaf
+inat_749425290,not_cannabis_or_unusable,8,not_sac,leaf litter
+inat_749425290,not_cannabis_or_unusable,9,not_sac,grass leaf
+inat_749425290,not_cannabis_or_unusable,10,not_sac,small leaf on ground
+inat_749425290,not_cannabis_or_unusable,11,not_sac,grass leaf
+inat_749425290,not_cannabis_or_unusable,12,not_sac,grass leaf
+inat_749425290,not_cannabis_or_unusable,13,not_sac,sunlit leaf
+inat_749425290,not_cannabis_or_unusable,14,not_sac,dry stem
+inat_749268000,female_or_no_sacs,1,not_sac,"coverage=none; seeded female buds with white and brown hairs; box is a small leaf"
+inat_749268000,female_or_no_sacs,2,not_sac,female calyx with curled hair
+inat_749268046,female_or_no_sacs,1,not_sac,"coverage=none; seeded female plant, no male sacs; box is a leaf stalk junction"
+inat_749268046,female_or_no_sacs,2,not_sac,stem
+inat_749268046,female_or_no_sacs,3,not_sac,dry leaf between fingers
+inat_749268046,female_or_no_sacs,4,not_sac,seeded female calyx
+inat_749268046,female_or_no_sacs,5,not_sac,dry seed head of another plant
+inat_749268046,female_or_no_sacs,6,not_sac,leaf tip
+inat_749268046,female_or_no_sacs,7,not_sac,seeded female calyx
+inat_749268046,female_or_no_sacs,8,not_sac,leaf stalk
+inat_749268046,female_or_no_sacs,9,not_sac,seed in female calyx
+inat_749268046,female_or_no_sacs,10,not_sac,seeds in female calyxes
+inat_749268046,female_or_no_sacs,11,not_sac,bud on stem of another plant
+inat_749268046,female_or_no_sacs,12,not_sac,leaf
+inat_749268046,female_or_no_sacs,13,not_sac,female calyxes
+inat_749268046,female_or_no_sacs,14,not_sac,blurred background
+inat_749268046,female_or_no_sacs,15,not_sac,dry seed head of another plant
+inat_749268046,female_or_no_sacs,16,not_sac,female calyxes

@@ -1,0 +1,157 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_527534426,male_sacs_visible,1,real_sac,"coverage=partial; missed: x 640-730 y 670-790 (~15 sacs, top of spike); x 575-665 y 800-900 (~8 sacs); x 505-570 y 1235-1310 (~4 sacs, blurred lower node)"
+inat_527534426,male_sacs_visible,2,real_sac,cluster
+inat_527534426,male_sacs_visible,3,real_sac,
+inat_527534426,male_sacs_visible,4,real_sac,
+inat_527534426,male_sacs_visible,5,real_sac,cluster
+inat_527534426,male_sacs_visible,6,real_sac,cluster
+inat_527534426,male_sacs_visible,7,real_sac,
+inat_527534426,male_sacs_visible,8,real_sac,inside box 5
+inat_527534426,male_sacs_visible,9,real_sac,cluster
+inat_527534426,male_sacs_visible,10,real_sac,cluster
+inat_527534426,male_sacs_visible,11,real_sac,cluster
+inat_527534426,male_sacs_visible,12,unclear,partial sliver of sac inside box 10
+inat_527534426,male_sacs_visible,13,not_sac,stem and background
+inat_527534426,male_sacs_visible,14,real_sac,upper sac of box 6
+inat_527534426,male_sacs_visible,15,unclear,"large dark green pointed shape, sac or bractlet"
+inat_527534426,male_sacs_visible,16,real_sac,cluster
+inat_527534426,male_sacs_visible,17,not_sac,small dark leaf
+inat_527534426,male_sacs_visible,18,real_sac,
+inat_527534426,male_sacs_visible,19,not_sac,small dark leaf
+inat_507387147,unclear,1,not_sac,"coverage=none; shepherds purse flower (other plant); cannabis seen from above, tiny striped bud-like shapes at growing tip (x 490-560 y 690-750) too small to tell; same plant as inat_507387143"
+inat_507387147,unclear,2,not_sac,shepherds purse flower
+inat_507387147,unclear,3,unclear,"growing tip, tiny possible male buds, too small"
+inat_507387147,unclear,4,not_sac,shepherds purse
+inat_507387147,unclear,5,not_sac,shepherds purse flowers
+inat_507387143,male_sacs_visible,1,real_sac,"coverage=partial; young closed male bud at node, ridged; missed: x 320-450 y 660-760 (~8 small buds at growing tip, soft focus); x 835-880 y 535-575 (1 bud)"
+inat_507387143,male_sacs_visible,2,unclear,"pale pointed buds/stipules at node, cannot tell"
+inat_507387143,male_sacs_visible,3,real_sac,young closed bud
+inat_507387143,male_sacs_visible,4,not_sac,leaf of other plant
+inat_507387143,male_sacs_visible,5,real_sac,young closed bud
+inat_507387143,male_sacs_visible,6,unclear,oversized box around node holding box 1 and 1-2 more buds
+inat_463289992,male_sacs_visible,1,not_sac,"coverage=partial; blurred background; missed: x 530-720 y 480-1040 (~40 sacs, whole spike); x 610-790 y 1120-1190 (~6 sacs)"
+inat_463289992,male_sacs_visible,2,real_sac,purple striped hanging sac
+inat_463290459,female_or_no_sacs,1,not_sac,coverage=none; leaf serration; leaves and stem only
+inat_463290459,female_or_no_sacs,2,not_sac,leaf tip at photo edge
+inat_462301876,unclear,1,not_sac,"coverage=none; watermark text; subject is a leaf on a hand, flower clusters in background are blurred, sex cannot be told"
+inat_462301876,unclear,2,not_sac,watermark text
+inat_462301876,unclear,3,not_sac,watermark text
+inat_462301876,unclear,4,unclear,"blurred yellowish flower cluster, male or seeded female not decidable"
+inat_462301876,unclear,5,not_sac,watermark text
+inat_462301891,unclear,1,unclear,"coverage=none; whole plant at distance, clusters could be male buds/open flowers or seeded female bracts; small yellowish bud/bract, male bud or seeded female calyx not decidable at this resolution"
+inat_462301891,unclear,2,unclear,"small yellowish bud/bract, male bud or seeded female calyx not decidable at this resolution"
+inat_462301891,unclear,3,unclear,"small yellowish bud/bract, male bud or seeded female calyx not decidable at this resolution"
+inat_462301891,unclear,4,unclear,"small yellowish bud/bract, male bud or seeded female calyx not decidable at this resolution"
+inat_462301891,unclear,5,unclear,"small yellowish bud/bract, male bud or seeded female calyx not decidable at this resolution"
+inat_462301891,unclear,6,unclear,"small yellowish bud/bract, male bud or seeded female calyx not decidable at this resolution"
+inat_462301891,unclear,7,unclear,"small yellowish bud/bract, male bud or seeded female calyx not decidable at this resolution"
+inat_462301891,unclear,8,not_sac,leaves
+inat_462301891,unclear,9,unclear,"small yellowish bud/bract, male bud or seeded female calyx not decidable at this resolution"
+inat_462301891,unclear,10,not_sac,blurred foliage
+inat_462301891,unclear,11,not_sac,leaf
+inat_462301891,unclear,12,unclear,"grey seed-like body, probably seed in bract"
+inat_462301891,unclear,13,unclear,"small yellowish bud/bract, male bud or seeded female calyx not decidable at this resolution"
+inat_454795119,female_or_no_sacs,1,not_sac,"coverage=none; all 89 boxes reviewed; female plant with resinous hairy colas and purple leaves, boxes are weeds, leaves and gaps; weed leaf"
+inat_454795119,female_or_no_sacs,2,not_sac,leaf
+inat_454795119,female_or_no_sacs,3,not_sac,leaf
+inat_454795119,female_or_no_sacs,4,not_sac,leaf gap
+inat_454795119,female_or_no_sacs,5,not_sac,weed bud/leaf
+inat_454795119,female_or_no_sacs,6,not_sac,weed leaf
+inat_454795119,female_or_no_sacs,7,not_sac,weed leaf
+inat_454795119,female_or_no_sacs,8,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,9,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,10,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,11,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,12,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,13,not_sac,dead yellow leaf
+inat_454795119,female_or_no_sacs,14,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,15,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,16,not_sac,pale leaf/bud of other plant
+inat_454795119,female_or_no_sacs,17,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,18,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,19,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,20,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,21,not_sac,bract of resinous female bud
+inat_454795119,female_or_no_sacs,22,not_sac,seedhead/bud of grass or weed
+inat_454795119,female_or_no_sacs,23,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,24,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,25,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,26,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,27,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,28,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,29,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,30,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,31,not_sac,seedhead/bud of grass or weed
+inat_454795119,female_or_no_sacs,32,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,33,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,34,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,35,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,36,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,37,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,38,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,39,not_sac,seedhead/bud of grass or weed
+inat_454795119,female_or_no_sacs,40,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,41,not_sac,white trumpet flower of other plant
+inat_454795119,female_or_no_sacs,42,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,43,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,44,not_sac,seedhead/bud of grass or weed
+inat_454795119,female_or_no_sacs,45,not_sac,seedhead/bud of grass or weed
+inat_454795119,female_or_no_sacs,46,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,47,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,48,not_sac,dead leaf
+inat_454795119,female_or_no_sacs,49,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,50,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,51,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,52,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,53,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,54,not_sac,seedhead/bud of grass or weed
+inat_454795119,female_or_no_sacs,55,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,56,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,57,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,58,not_sac,seedhead/bud of grass or weed
+inat_454795119,female_or_no_sacs,59,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,60,not_sac,dead leaf
+inat_454795119,female_or_no_sacs,61,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,62,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,63,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,64,not_sac,seedhead/bud of grass or weed
+inat_454795119,female_or_no_sacs,65,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,66,not_sac,seedhead/bud of grass or weed
+inat_454795119,female_or_no_sacs,67,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,68,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,69,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,70,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,71,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,72,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,73,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,74,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,75,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,76,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,77,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,78,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,79,not_sac,seedhead/bud of grass or weed
+inat_454795119,female_or_no_sacs,80,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,81,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,82,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,83,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,84,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,85,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,86,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,87,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,88,not_sac,leaf or background
+inat_454795119,female_or_no_sacs,89,not_sac,leaf or background
+inat_454795148,female_or_no_sacs,1,not_sac,"coverage=none; leaf tip; female plant, resinous cola with white/orange hairs"
+inat_454795148,female_or_no_sacs,2,not_sac,leaf bit
+inat_454795148,female_or_no_sacs,3,not_sac,leaf
+inat_454795148,female_or_no_sacs,4,not_sac,leaf tip
+inat_454795148,female_or_no_sacs,5,not_sac,gap between leaves
+inat_454795148,female_or_no_sacs,6,not_sac,leaf at edge
+inat_454795148,female_or_no_sacs,7,not_sac,dark background
+inat_454795148,female_or_no_sacs,8,not_sac,blurred leaflets
+inat_454795148,female_or_no_sacs,9,not_sac,blurred leaflets
+inat_454795148,female_or_no_sacs,10,not_sac,leaf
+inat_454795148,female_or_no_sacs,11,not_sac,leaf serrations
+inat_454795148,female_or_no_sacs,12,not_sac,leaf
+inat_454795148,female_or_no_sacs,13,not_sac,leaf tip
+inat_454795148,female_or_no_sacs,14,not_sac,leaf at edge
+inat_453906986,female_or_no_sacs,1,not_sac,"coverage=none; flower spike of a weed (not cannabis); cannabis from above, growing tip soft-focus and spiky, no sacs seen"

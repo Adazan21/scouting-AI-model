@@ -1,0 +1,13 @@
+id,verdict,note
+L0037,keep_label,label tight on the single ridged sac; prediction adds dried material below
+L0038,keep_label,label tight on the sacs at the bottom edge; prediction extends to a pale object cut off by the image edge
+L0039,keep_label,same photo as L0038 in another split; label tight on the sacs
+L0040,keep_label,label covers the node cluster on both sides of the stem; prediction only the right half
+L0041,keep_label,label tight on one ridged sac; prediction looser; orange colour cast
+L0042,keep_label,label on the small upper clump; prediction merges it with the separately labelled sac below
+L0043,keep_label,label covers the cluster on both sides of the stem; prediction only the left side
+L0044,keep_label,label covers the whole sac lying at the image edge; prediction only its tip
+L0045,unclear,different objects: label is a flat pale object above; prediction duplicates the green-labelled round sac
+L0046,keep_label,label is the two sacs; prediction merges them with the separately labelled open flower
+L0047,keep_label,label covers both sacs; prediction only the lower one
+L0048,unclear,label object blurred and not clearly a sac; prediction merges it with the neighbouring labelled sac

@@ -1,0 +1,13 @@
+id,verdict,note
+L0013,keep_label,label covers the whole left cluster incl. the lower sac; prediction only the upper sacs
+L0014,keep_label,label is the middle sac; prediction merges it with the labelled neighbours
+L0015,keep_label,label is the right sac; prediction merges it with the labelled neighbours
+L0016,use_prediction,label covers only the two lower hanging sacs; the upper sacs of the same cluster have no label; prediction covers the whole cluster
+L0017,keep_label,blurred pair of sacs; label tight; prediction just looser
+L0018,keep_label,label includes the upper sacs half hidden behind the leaf; prediction only the lower group
+L0019,unclear,macro; lower part of the object out of focus so its extent cannot be judged
+L0020,keep_label,label on one ridged sac; prediction looser and spills onto neighbours
+L0021,keep_label,label is the central sac; prediction merges it with two separately labelled sacs
+L0022,keep_label,hairy macro sac (right sac of the cluster); label covers it whole; prediction only the upper part
+L0023,unclear,too blurred; mature yellow/purple flower parts; cannot tell where the sac ends
+L0024,keep_label,label covers both sacs of the pair; prediction only the lower one

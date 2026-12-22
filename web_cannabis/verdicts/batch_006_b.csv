@@ -1,0 +1,205 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_359304857,male_sacs_visible,1,not_sac,"coverage=partial; missed: x 380-480 y 390-630 (~50 sacs); x 560-670 y 590-700 (~12 sacs); x 750-880 y 420-520 (~10 sacs); x 800-860 y 610-650 (~25 sacs); x 960-1030 y 520-690 (~55 sacs); x 1010-1050 y 860-910 (~10 sacs); x 890-940 y 1040-1090 (~8 sacs); x 630-800 y 930-1030 (~10 sacs, less certain); box 1: stem junction and leaf litter"
+inat_359304857,male_sacs_visible,2,real_sac,single sac in small bunch
+inat_359304857,male_sacs_visible,3,not_sac,leaf litter
+inat_359304857,male_sacs_visible,4,real_sac,cluster of two sacs
+inat_359304857,male_sacs_visible,5,not_sac,"off target: stem, sac only at box edge"
+inat_359304857,male_sacs_visible,6,unclear,blurred; sacs sit just above the box
+inat_359304857,male_sacs_visible,7,unclear,"tiny blurred bud cluster, probably male"
+inat_359304857,male_sacs_visible,8,not_sac,dry grass
+inat_359304857,male_sacs_visible,9,not_sac,leaf litter
+inat_359304857,male_sacs_visible,10,unclear,out-of-focus bud in foliage
+inat_359304857,male_sacs_visible,11,not_sac,dry grass
+inat_359304857,male_sacs_visible,12,unclear,same sac as #2 with a wider box that takes in leaf
+inat_331201742,female_or_no_sacs,,,"coverage=none; growing tip with leaves and stipules only, checked enlarged centre, no sacs"
+inat_330715271,male_sacs_visible,1,real_sac,"coverage=partial; male plants covered in sacs, boxes 71-83 not reviewed individually, rest look similar (most on sacs, #79 and #83 on background); missed: x 150-1230 y 440-1600 (~300 sacs, all inflorescences)"
+inat_330715271,male_sacs_visible,2,real_sac,
+inat_330715271,male_sacs_visible,3,real_sac,
+inat_330715271,male_sacs_visible,4,real_sac,
+inat_330715271,male_sacs_visible,5,real_sac,
+inat_330715271,male_sacs_visible,6,real_sac,
+inat_330715271,male_sacs_visible,7,real_sac,
+inat_330715271,male_sacs_visible,8,real_sac,
+inat_330715271,male_sacs_visible,9,real_sac,
+inat_330715271,male_sacs_visible,10,real_sac,
+inat_330715271,male_sacs_visible,11,real_sac,
+inat_330715271,male_sacs_visible,12,real_sac,
+inat_330715271,male_sacs_visible,13,real_sac,
+inat_330715271,male_sacs_visible,14,real_sac,
+inat_330715271,male_sacs_visible,15,real_sac,
+inat_330715271,male_sacs_visible,16,not_sac,background leaf
+inat_330715271,male_sacs_visible,17,real_sac,
+inat_330715271,male_sacs_visible,18,real_sac,
+inat_330715271,male_sacs_visible,19,real_sac,
+inat_330715271,male_sacs_visible,20,real_sac,cluster
+inat_330715271,male_sacs_visible,21,real_sac,
+inat_330715271,male_sacs_visible,22,not_sac,"background vine bud, not cannabis"
+inat_330715271,male_sacs_visible,23,unclear,box sits in gap between sacs
+inat_330715271,male_sacs_visible,24,real_sac,
+inat_330715271,male_sacs_visible,25,real_sac,
+inat_330715271,male_sacs_visible,26,real_sac,
+inat_330715271,male_sacs_visible,27,real_sac,
+inat_330715271,male_sacs_visible,28,not_sac,bright sky gap
+inat_330715271,male_sacs_visible,29,real_sac,cluster
+inat_330715271,male_sacs_visible,30,real_sac,
+inat_330715271,male_sacs_visible,31,real_sac,
+inat_330715271,male_sacs_visible,32,real_sac,
+inat_330715271,male_sacs_visible,33,unclear,blurred bunch
+inat_330715271,male_sacs_visible,34,real_sac,cluster
+inat_330715271,male_sacs_visible,35,real_sac,
+inat_330715271,male_sacs_visible,36,not_sac,bright sky gap
+inat_330715271,male_sacs_visible,37,not_sac,background leaf
+inat_330715271,male_sacs_visible,38,real_sac,cluster
+inat_330715271,male_sacs_visible,39,unclear,small partial sac at stem junction
+inat_330715271,male_sacs_visible,40,real_sac,cluster
+inat_330715271,male_sacs_visible,41,unclear,box mostly on gap and stalk between sacs
+inat_330715271,male_sacs_visible,42,real_sac,cluster
+inat_330715271,male_sacs_visible,43,not_sac,bright sky gap
+inat_330715271,male_sacs_visible,44,not_sac,background leaf
+inat_330715271,male_sacs_visible,45,real_sac,cluster
+inat_330715271,male_sacs_visible,46,unclear,small and blurred
+inat_330715271,male_sacs_visible,47,not_sac,background foliage
+inat_330715271,male_sacs_visible,48,unclear,sac partly hidden behind leaf
+inat_330715271,male_sacs_visible,49,real_sac,
+inat_330715271,male_sacs_visible,50,real_sac,
+inat_330715271,male_sacs_visible,51,real_sac,cluster
+inat_330715271,male_sacs_visible,52,real_sac,cluster
+inat_330715271,male_sacs_visible,53,not_sac,background trunk and leaf
+inat_330715271,male_sacs_visible,54,real_sac,
+inat_330715271,male_sacs_visible,55,real_sac,
+inat_330715271,male_sacs_visible,56,real_sac,
+inat_330715271,male_sacs_visible,57,unclear,box sits between sacs
+inat_330715271,male_sacs_visible,58,real_sac,
+inat_330715271,male_sacs_visible,59,unclear,sac partly covered by leaf
+inat_330715271,male_sacs_visible,60,unclear,"opening flower, box on its centre only"
+inat_330715271,male_sacs_visible,61,not_sac,off target: dark background beside flowers
+inat_330715271,male_sacs_visible,62,real_sac,
+inat_330715271,male_sacs_visible,63,real_sac,
+inat_330715271,male_sacs_visible,64,not_sac,bright sky gap
+inat_330715271,male_sacs_visible,65,real_sac,
+inat_330715271,male_sacs_visible,66,not_sac,background trunk
+inat_330715271,male_sacs_visible,67,unclear,box covers lower half of sac and stalk
+inat_330715271,male_sacs_visible,68,real_sac,cluster
+inat_330715271,male_sacs_visible,69,real_sac,
+inat_330715271,male_sacs_visible,70,real_sac,cluster
+inat_330715271,male_sacs_visible,71,unclear,not reviewed
+inat_330715271,male_sacs_visible,72,unclear,not reviewed
+inat_330715271,male_sacs_visible,73,unclear,not reviewed
+inat_330715271,male_sacs_visible,74,unclear,not reviewed
+inat_330715271,male_sacs_visible,75,unclear,not reviewed
+inat_330715271,male_sacs_visible,76,unclear,not reviewed
+inat_330715271,male_sacs_visible,77,unclear,not reviewed
+inat_330715271,male_sacs_visible,78,unclear,not reviewed
+inat_330715271,male_sacs_visible,79,unclear,not reviewed
+inat_330715271,male_sacs_visible,80,unclear,not reviewed
+inat_330715271,male_sacs_visible,81,unclear,not reviewed
+inat_330715271,male_sacs_visible,82,unclear,not reviewed
+inat_330715271,male_sacs_visible,83,unclear,not reviewed
+inat_324457580,female_or_no_sacs,1,not_sac,"coverage=none; leaves and stems only, no sacs seen; box 1: weed seedling on ground"
+inat_324457580,female_or_no_sacs,2,not_sac,weed seedling on ground
+inat_324457580,female_or_no_sacs,3,not_sac,pale ground seen between stems
+inat_324457624,female_or_no_sacs,1,not_sac,"coverage=none; fan leaf over bare ground, no sacs seen; box 1: pebble"
+inat_324457624,female_or_no_sacs,2,not_sac,dead leaf
+inat_324457624,female_or_no_sacs,3,not_sac,pebble
+inat_324457624,female_or_no_sacs,4,not_sac,weed seedling leaf
+inat_324457624,female_or_no_sacs,5,not_sac,weed seedling leaf
+inat_324457624,female_or_no_sacs,6,not_sac,pebble
+inat_324457624,female_or_no_sacs,7,not_sac,pebble
+inat_324457624,female_or_no_sacs,8,not_sac,pebbles
+inat_324457624,female_or_no_sacs,9,not_sac,pebble
+inat_324457624,female_or_no_sacs,10,not_sac,pale spot at leaf base
+inat_324457624,female_or_no_sacs,11,not_sac,dead leaf
+inat_324457624,female_or_no_sacs,12,not_sac,dead leaf
+inat_324457624,female_or_no_sacs,13,not_sac,pebble
+inat_324457624,female_or_no_sacs,14,not_sac,weed seedling
+inat_324457656,male_sacs_visible,1,real_sac,"coverage=most; macro close-up; missed: x 900-1230 y 1170-1450 (~8 flowers, strongly out of focus); box 1: opening male bud with hairy sepals"
+inat_324457656,male_sacs_visible,2,real_sac,open male flower with hanging stamens
+inat_324457656,male_sacs_visible,3,unclear,out-of-focus flower
+inat_324457656,male_sacs_visible,4,not_sac,off target: stem between two flowers
+inat_324457656,male_sacs_visible,5,unclear,"overlaps #1, second bud partly hidden behind it"
+inat_324457656,male_sacs_visible,6,real_sac,"closed striped sac, box somewhat loose"
+inat_324457656,male_sacs_visible,7,unclear,"part of the open male flower boxed by #2 (stamens, left half)"
+inat_324457656,male_sacs_visible,8,unclear,part of the open male flower boxed by #2 (one sepal)
+inat_324457656,male_sacs_visible,9,unclear,part of the open male flower boxed by #2 (left sepals)
+inat_324457656,male_sacs_visible,10,unclear,"small young bud at node, probably male"
+inat_324457656,male_sacs_visible,11,real_sac,opening male flower
+inat_324457656,male_sacs_visible,12,unclear,junction between two buds
+inat_324457656,male_sacs_visible,13,unclear,part of the open male flower boxed by #2 (centre)
+inat_324457656,male_sacs_visible,14,unclear,out of focus
+inat_324457656,male_sacs_visible,15,not_sac,hairy stem
+inat_324457656,male_sacs_visible,16,unclear,"part of the open male flower boxed by #2 (stamens, right half)"
+inat_324457656,male_sacs_visible,17,unclear,part of the open male flower boxed by #2 (left edge)
+inat_323132721,male_sacs_visible,1,real_sac,"coverage=partial; missed: x 30-450 y 30-420 (~25 sacs and open flowers, partly out of focus); x 470-620 y 370-620 (~20 sacs); x 600-760 y 540-700 (~10 sacs); x 620-900 y 760-1160 (~35 sacs and open flowers); box 1: striped sac"
+inat_323132721,male_sacs_visible,2,real_sac,striped sac
+inat_323132721,male_sacs_visible,3,real_sac,striped sac
+inat_323132721,male_sacs_visible,4,real_sac,striped sac
+inat_323132721,male_sacs_visible,5,real_sac,"open male flower, yellow stamens"
+inat_323132721,male_sacs_visible,6,unclear,sepals of an open flower only
+inat_323132721,male_sacs_visible,7,real_sac,"open male flower, box on its stamens"
+inat_323132721,male_sacs_visible,8,real_sac,striped sac
+inat_323132721,male_sacs_visible,9,unclear,small partial box between sacs
+inat_323132721,male_sacs_visible,10,real_sac,striped sac
+inat_323132721,male_sacs_visible,11,unclear,narrow box between sacs
+inat_323132721,male_sacs_visible,12,unclear,gap between sacs #8 and #14
+inat_323132721,male_sacs_visible,13,real_sac,open male flower with yellow stamens
+inat_323132721,male_sacs_visible,14,real_sac,striped sac
+inat_323132721,male_sacs_visible,15,unclear,blurred open flower
+inat_323132721,male_sacs_visible,16,unclear,"tiny, on stalk"
+inat_323132721,male_sacs_visible,17,real_sac,open male flower with stamens
+inat_323132721,male_sacs_visible,18,unclear,very small bud
+inat_323132721,male_sacs_visible,19,unclear,small blurred bud
+inat_323132721,male_sacs_visible,20,unclear,box between sacs
+inat_323046798,male_sacs_visible,1,real_sac,coverage=partial; missed: x 780-860 y 780-860 (~12 sacs); x 530-620 y 740-820 (~10 sacs); x 840-930 y 1020-1110 (~12 sacs); x 620-710 y 120-240 (~10 sacs); x 900-980 y 270-340 (~10 sacs); box 1: cluster
+inat_323046798,male_sacs_visible,2,real_sac,"cluster; large box over whole bunch of about 12 sacs, encloses #3 and #4"
+inat_323046798,male_sacs_visible,3,real_sac,cluster
+inat_323046798,male_sacs_visible,4,real_sac,single striped sac
+inat_323046798,male_sacs_visible,5,unclear,"blurred small bud cluster, probably male"
+inat_323046798,male_sacs_visible,6,unclear,small buds mixed with young leaves
+inat_323046798,male_sacs_visible,7,unclear,"one sac partly in box, rest leaf"
+inat_323046798,male_sacs_visible,8,unclear,pale blurred object at growing tip
+inat_323046798,male_sacs_visible,9,unclear,"same bunch as #1, looser box"
+inat_317499558,male_sacs_visible,1,unclear,"coverage=partial; macro close-up; missed: x 560-1130 y 290-820 (1 open male flower with 5 stamens); x 350-590 y 990-1150 (2 sacs at photo edge); x 0-420 y 480-760 (~4 sacs, out of focus); x 1110-1270 y 850-1145 (~2 buds, out of focus); box 1: sac shape but out of focus"
+inat_317499558,male_sacs_visible,2,real_sac,closed sac
+inat_317499558,male_sacs_visible,3,unclear,"part of the open male flower, no box covers the whole flower (anther)"
+inat_317499558,male_sacs_visible,4,real_sac,young male bud
+inat_317499558,male_sacs_visible,5,unclear,out-of-focus bud and stalk
+inat_317499558,male_sacs_visible,6,unclear,straddles two sacs at bottom edge
+inat_317499558,male_sacs_visible,7,unclear,"part of the open male flower, no box covers the whole flower (two anthers)"
+inat_317499558,male_sacs_visible,8,unclear,"part of the open male flower, no box covers the whole flower (anther tip)"
+inat_317499558,male_sacs_visible,9,unclear,covers left two thirds of sac cut by photo edge
+inat_317499558,male_sacs_visible,10,real_sac,closed bud behind a sepal
+inat_317499558,male_sacs_visible,11,unclear,"out of focus, overlaps #1"
+inat_317499558,male_sacs_visible,12,unclear,"part of the open male flower, no box covers the whole flower (anther)"
+inat_317499558,male_sacs_visible,13,not_sac,stalk
+inat_317499558,male_sacs_visible,14,not_sac,sepal bases
+inat_317499558,male_sacs_visible,15,unclear,top of bud cut off by photo edge
+inat_317499558,male_sacs_visible,16,unclear,sepal plus part of bud in #32
+inat_317499558,male_sacs_visible,17,not_sac,stem
+inat_317499558,male_sacs_visible,18,unclear,"same bud as #4, tighter box cutting its left side"
+inat_317499558,male_sacs_visible,19,unclear,"same bud as #32, cuts off its right side"
+inat_317499558,male_sacs_visible,20,unclear,"part of the open male flower, no box covers the whole flower (one sepal)"
+inat_317499558,male_sacs_visible,21,unclear,bud cut off by photo edge
+inat_317499558,male_sacs_visible,22,unclear,"out-of-focus bud, upper part only"
+inat_317499558,male_sacs_visible,23,unclear,sac shape but out of focus
+inat_317499558,male_sacs_visible,24,not_sac,stem
+inat_317499558,male_sacs_visible,25,not_sac,blurred stem and leaf
+inat_317499558,male_sacs_visible,26,unclear,"part of the open male flower, no box covers the whole flower (centre)"
+inat_317499558,male_sacs_visible,27,unclear,"part of the open male flower, no box covers the whole flower (anther)"
+inat_317499558,male_sacs_visible,28,not_sac,stem
+inat_317499558,male_sacs_visible,29,unclear,"out-of-focus bud, lower part"
+inat_317499558,male_sacs_visible,30,not_sac,stem
+inat_317499558,male_sacs_visible,31,unclear,"part of the open male flower, no box covers the whole flower (one sepal)"
+inat_317499558,male_sacs_visible,32,real_sac,closed male bud
+inat_317499558,male_sacs_visible,33,unclear,"part of the open male flower, no box covers the whole flower (anther)"
+inat_317499558,male_sacs_visible,34,not_sac,stem
+inat_317499558,male_sacs_visible,35,unclear,lower right part of sac cut by photo edge
+inat_317499558,male_sacs_visible,36,not_sac,blurred stem
+inat_317499558,male_sacs_visible,37,unclear,out-of-focus sac behind stem
+inat_317499558,male_sacs_visible,38,not_sac,blurred stem
+inat_317499558,male_sacs_visible,39,not_sac,blurred stalks
+inat_317499558,male_sacs_visible,40,not_sac,gap between two sacs
+inat_317499556,male_sacs_visible,1,real_sac,coverage=partial; young male plant with few sacs; missed: x 765-835 y 530-560 (~2 small sacs incl. box 4 area); x 785-825 y 800-830 (1 probable open male flower); box 1: cluster of two sacs on stalks
+inat_317499556,male_sacs_visible,2,unclear,blurred growth at shoot tip
+inat_317499556,male_sacs_visible,3,not_sac,leaf
+inat_317499556,male_sacs_visible,4,unclear,"small pointed bud at node, probably a young sac"
+inat_317499556,male_sacs_visible,5,not_sac,leaves

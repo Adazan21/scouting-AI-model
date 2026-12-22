@@ -1,0 +1,67 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_75335591,female_or_no_sacs,,,"coverage=none; young vegetative plant, no flowers"
+inat_73969450,unclear,1,not_sac,"coverage=none; wild hemp at distance, plant tops blurred with small yellowish bumps, cannot tell male from female; drooping spike at x 1200-1350 y 250-330 is another plant; leaf of another plant"
+inat_73969450,unclear,2,not_sac,grey weed foliage
+inat_73969450,unclear,3,not_sac,grey weed foliage
+inat_73969450,unclear,4,not_sac,grey weed foliage
+inat_73969450,unclear,5,not_sac,grey weed foliage
+inat_73969450,unclear,6,not_sac,grey weed foliage
+inat_73508465,male_sacs_visible,1,not_sac,"coverage=partial; missed: x 700-820 y 230-560 (~20 sacs, 4 small bunches at the nodes along the main stem, small and soft); debris on ground"
+inat_73508465,male_sacs_visible,2,real_sac,"single sac at edge of node bunch, small and soft"
+inat_47681583,male_sacs_visible,1,unclear,"coverage=none; missed: x 0-1200 y 0-1100 (~300 sacs, male hemp panicles all over the stand, densest x 420-560 y 740-900, x 650-1200 y 0-420, x 30-250 y 150-450); tiny yellowish shape in shadow, too small"
+inat_47681583,male_sacs_visible,2,not_sac,pale leaf
+inat_46533417,female_or_no_sacs,1,not_sac,coverage=none; female top with white pistils; seed capsule of another plant (flax-like)
+inat_46533417,female_or_no_sacs,2,not_sac,seed capsules of another plant
+inat_43302713,unclear,1,not_sac,"coverage=none; hemp field from afar, no sacs resolvable; purplish spikes (e.g. x 640-680 y 350-400, x 200-480 y 1130-1200) look like another plant (motherwort-like whorls) but same observation has purple-sac male hemp, so not safe as negative; leaf"
+inat_43302713,unclear,2,not_sac,leaf
+inat_43302713,unclear,3,not_sac,leaf
+inat_43302713,unclear,4,not_sac,leaf
+inat_43302713,unclear,5,not_sac,leaf
+inat_43302713,unclear,6,not_sac,leaf
+inat_43302713,unclear,7,not_sac,leaf
+inat_43302689,male_sacs_visible,1,real_sac,coverage=partial; missed: x 430-690 y 340-500 (~25 sacs); x 670-830 y 170-300 (~20 sacs); x 840-1140 y 90-290 (~50 sacs); x 840-1140 y 570-720 (~40 sacs); x 400-560 y 860-980 (~8 sacs)
+inat_43302689,male_sacs_visible,2,real_sac,
+inat_43302689,male_sacs_visible,3,real_sac,
+inat_43302689,male_sacs_visible,4,unclear,tiny box in gap between sacs
+inat_43302689,male_sacs_visible,5,real_sac,
+inat_43302689,male_sacs_visible,6,real_sac,
+inat_43302689,male_sacs_visible,7,real_sac,
+inat_43302689,male_sacs_visible,8,unclear,between sacs in shadow
+inat_43302689,male_sacs_visible,9,real_sac,
+inat_43302689,male_sacs_visible,10,real_sac,
+inat_43302689,male_sacs_visible,11,unclear,"small green bud at node, maybe young sac"
+inat_43302689,male_sacs_visible,12,unclear,box spans gap between two sacs
+inat_43302689,male_sacs_visible,13,unclear,tiny bud among sacs
+inat_43302689,male_sacs_visible,14,real_sac,partly hidden behind another sac
+inat_43302689,male_sacs_visible,15,unclear,small pale bit between sacs
+inat_43302689,male_sacs_visible,16,unclear,"green sacs in shade, box loose"
+inat_43302689,male_sacs_visible,17,real_sac,soft focus
+inat_43302689,male_sacs_visible,18,unclear,gap with small bud
+inat_43302689,male_sacs_visible,19,real_sac,
+inat_43302689,male_sacs_visible,20,unclear,small green buds under a sac
+inat_43302689,male_sacs_visible,21,not_sac,"off target, gap between sacs"
+inat_43302689,male_sacs_visible,22,real_sac,
+inat_43302689,male_sacs_visible,23,real_sac,overlaps box 22 area
+inat_43302689,male_sacs_visible,24,real_sac,dark sac in shadow
+inat_43302689,male_sacs_visible,25,real_sac,
+inat_43302689,male_sacs_visible,26,real_sac,out of focus
+inat_43302689,male_sacs_visible,27,real_sac,
+inat_43302689,male_sacs_visible,28,real_sac,
+inat_43302684,female_or_no_sacs,1,not_sac,"coverage=none; young vegetative plant, no flowers; grass / weed leaf"
+inat_43302684,female_or_no_sacs,2,not_sac,gap between weed leaves
+inat_43302684,female_or_no_sacs,3,not_sac,weed leaf
+inat_43302684,female_or_no_sacs,4,not_sac,weed leaf tip
+inat_43302684,female_or_no_sacs,5,not_sac,weed bud / leaf
+inat_43302684,female_or_no_sacs,6,not_sac,curled leaf tip
+inat_43302684,female_or_no_sacs,7,not_sac,"round weed bud, not cannabis"
+inat_43302684,female_or_no_sacs,8,not_sac,leaf
+inat_43302684,female_or_no_sacs,9,not_sac,weed leaf
+inat_43302684,female_or_no_sacs,10,not_sac,weed leaf
+inat_43302684,female_or_no_sacs,11,not_sac,weed leaf
+inat_34819791,unclear,,,"coverage=none; whole photo out of focus, buds at plant centre (x 620-780 y 440-560) cannot be told male from female"
+inat_31373124,unclear,1,not_sac,"coverage=none; many tiny yellowish ring/star shapes lying on leaves and at nodes (x 650-1000 y 250-760) look like shed spent male flowers, no intact hanging sacs resolvable; not safe as negative; blurred weed leaf"
+inat_31373124,unclear,2,not_sac,grass seed
+inat_31373124,unclear,3,not_sac,weed leaf
+inat_31373124,unclear,4,not_sac,blurred weed leaf
+inat_31373124,unclear,5,not_sac,flower cluster of another plant
+inat_31373124,unclear,6,not_sac,grass seed

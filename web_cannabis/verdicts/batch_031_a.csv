@@ -1,0 +1,241 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_697656753,male_sacs_visible,1,real_sac,"coverage=partial; missed: x 530-690 y 690-950 (~40 sacs, whole purple inflorescence); box: purple-striped sac"
+inat_697656753,male_sacs_visible,2,not_sac,grass
+inat_697656766,male_sacs_visible,1,not_sac,"coverage=none; missed: x 640-720 y 1040-1110 (~25 sacs, purple inflorescence, soft focus); x 610-670 y 610-660 (~5 sacs, blurred); box: grass / leaf litter"
+inat_697656766,male_sacs_visible,2,not_sac,grass / leaf litter
+inat_697656766,male_sacs_visible,3,not_sac,grass / leaf litter
+inat_697656766,male_sacs_visible,4,not_sac,grass / leaf litter
+inat_697656766,male_sacs_visible,5,not_sac,grass / leaf litter
+inat_697656766,male_sacs_visible,6,not_sac,grass / leaf litter
+inat_697656766,male_sacs_visible,7,not_sac,grass / leaf litter
+inat_697656766,male_sacs_visible,8,not_sac,grass / leaf litter
+inat_697656766,male_sacs_visible,9,not_sac,grass / leaf litter
+inat_697656766,male_sacs_visible,10,not_sac,grass / leaf litter
+inat_697656766,male_sacs_visible,11,not_sac,grass / leaf litter
+inat_692935546,male_sacs_visible,1,real_sac,"coverage=partial; missed: x 60-650 y 30-950 (~150 sacs, all along main stem and side branches)"
+inat_692935546,male_sacs_visible,2,real_sac,
+inat_692935546,male_sacs_visible,3,not_sac,leaf of other plant
+inat_692935546,male_sacs_visible,4,not_sac,leaf of other plant
+inat_692935546,male_sacs_visible,5,real_sac,
+inat_692935546,male_sacs_visible,6,not_sac,leaf of other plant
+inat_692935546,male_sacs_visible,7,not_sac,leaf of other plant
+inat_692935546,male_sacs_visible,8,not_sac,leaf of other plant
+inat_692935546,male_sacs_visible,9,not_sac,leaf
+inat_692935546,male_sacs_visible,10,unclear,"shaded, leaf or sac"
+inat_692935546,male_sacs_visible,11,not_sac,leaf of other plant
+inat_692935546,male_sacs_visible,12,real_sac,
+inat_692935546,male_sacs_visible,13,not_sac,leaf of other plant
+inat_692935546,male_sacs_visible,14,not_sac,leaf
+inat_692935546,male_sacs_visible,15,not_sac,leaf of other plant
+inat_692935546,male_sacs_visible,16,real_sac,
+inat_692935546,male_sacs_visible,17,unclear,too small
+inat_692935546,male_sacs_visible,18,not_sac,leaf of other plant
+inat_692935546,male_sacs_visible,19,real_sac,
+inat_692935546,male_sacs_visible,20,real_sac,cluster; overlaps 19
+inat_692935546,male_sacs_visible,21,not_sac,leaf at photo edge
+inat_692935546,male_sacs_visible,22,not_sac,background foliage
+inat_692935546,male_sacs_visible,23,not_sac,leaf base / stipule
+inat_692935546,male_sacs_visible,24,not_sac,leaf of other plant
+inat_692935546,male_sacs_visible,25,unclear,small pale bud at edge of sac cluster
+inat_693211396,male_sacs_visible,1,not_sac,"coverage=none; missed: x 180-320 y 270-430 (~10 sacs and open male flowers); x 30-330 y 700-890 (~25 sacs, blurred); x 480-560 y 640-760 (~5 sacs); box: sunlit leaf patch"
+inat_693211396,male_sacs_visible,2,not_sac,shadow / leaves
+inat_693211396,male_sacs_visible,3,not_sac,leaf tip
+inat_693211396,male_sacs_visible,4,not_sac,leaf tip
+inat_693211396,male_sacs_visible,5,not_sac,sunlit leaf patch
+inat_688303052,unclear,,,"coverage=none; reddish early flower buds at shoot tips x 1380-1460 y 180-290 and x 715-745 y 205-230, too immature to tell male from female"
+inat_681246089,female_or_no_sacs,1,not_sac,"coverage=none; stand of vegetative plants seen from a distance, no sacs visible; box: tree foliage"
+inat_681246089,female_or_no_sacs,2,not_sac,background
+inat_681246089,female_or_no_sacs,3,not_sac,tree foliage
+inat_681246089,female_or_no_sacs,4,not_sac,leaf centre
+inat_681246089,female_or_no_sacs,5,not_sac,leaf
+inat_681246089,female_or_no_sacs,6,not_sac,background foliage
+inat_681246089,female_or_no_sacs,7,not_sac,leaf centre
+inat_681246089,female_or_no_sacs,8,not_sac,leaf
+inat_681246089,female_or_no_sacs,9,not_sac,background
+inat_681246089,female_or_no_sacs,10,not_sac,background foliage
+inat_681246089,female_or_no_sacs,11,not_sac,leaf centre
+inat_681246089,female_or_no_sacs,12,not_sac,leaf
+inat_596391068,male_sacs_visible,1,real_sac,"coverage=partial; 73 boxes, top 70 judged, rest look similar (mixed); missed: x 560-760 y 130-660 (~80 sacs, upper main stem); x 480-900 y 740-1250 (~60 unboxed sacs among the boxed ones); x 1120-1200 y 1290-1400 (~10 sacs); box: shaded sac"
+inat_596391068,male_sacs_visible,2,real_sac,
+inat_596391068,male_sacs_visible,3,not_sac,dark background / leaf
+inat_596391068,male_sacs_visible,4,real_sac,
+inat_596391068,male_sacs_visible,5,real_sac,
+inat_596391068,male_sacs_visible,6,real_sac,
+inat_596391068,male_sacs_visible,7,unclear,shaded bud with bright spot
+inat_596391068,male_sacs_visible,8,real_sac,
+inat_596391068,male_sacs_visible,9,real_sac,
+inat_596391068,male_sacs_visible,10,unclear,"shaded, sac or leaf"
+inat_596391068,male_sacs_visible,11,real_sac,
+inat_596391068,male_sacs_visible,12,unclear,"shaded, sac or leaf"
+inat_596391068,male_sacs_visible,13,real_sac,
+inat_596391068,male_sacs_visible,14,real_sac,
+inat_596391068,male_sacs_visible,15,real_sac,
+inat_596391068,male_sacs_visible,16,real_sac,
+inat_596391068,male_sacs_visible,17,real_sac,
+inat_596391068,male_sacs_visible,18,real_sac,
+inat_596391068,male_sacs_visible,19,real_sac,
+inat_596391068,male_sacs_visible,20,real_sac,
+inat_596391068,male_sacs_visible,21,not_sac,grass against sky
+inat_596391068,male_sacs_visible,22,real_sac,
+inat_596391068,male_sacs_visible,23,not_sac,shaded leaf
+inat_596391068,male_sacs_visible,24,real_sac,
+inat_596391068,male_sacs_visible,25,unclear,tiny bright spot in shade
+inat_596391068,male_sacs_visible,26,real_sac,cluster
+inat_596391068,male_sacs_visible,27,real_sac,
+inat_596391068,male_sacs_visible,28,unclear,"small bud at node, stipule or young sac"
+inat_596391068,male_sacs_visible,29,real_sac,
+inat_596391068,male_sacs_visible,30,unclear,blurred pale oval
+inat_596391068,male_sacs_visible,31,not_sac,leaf
+inat_596391068,male_sacs_visible,32,unclear,"shaded bud cluster, box large"
+inat_596391068,male_sacs_visible,33,real_sac,
+inat_596391068,male_sacs_visible,34,real_sac,
+inat_596391068,male_sacs_visible,35,not_sac,grass against sky
+inat_596391068,male_sacs_visible,36,unclear,shaded small bud
+inat_596391068,male_sacs_visible,37,real_sac,
+inat_596391068,male_sacs_visible,38,real_sac,
+inat_596391068,male_sacs_visible,39,unclear,blurred background plant
+inat_596391068,male_sacs_visible,40,real_sac,
+inat_596391068,male_sacs_visible,41,real_sac,
+inat_596391068,male_sacs_visible,42,not_sac,grass against sky
+inat_596391068,male_sacs_visible,43,not_sac,stem
+inat_596391068,male_sacs_visible,44,real_sac,
+inat_596391068,male_sacs_visible,45,not_sac,other plant against sky
+inat_596391068,male_sacs_visible,46,not_sac,grass against sky
+inat_596391068,male_sacs_visible,47,not_sac,shadow
+inat_596391068,male_sacs_visible,48,real_sac,
+inat_596391068,male_sacs_visible,49,not_sac,leaf
+inat_596391068,male_sacs_visible,50,unclear,small bud at node
+inat_596391068,male_sacs_visible,51,not_sac,stem / leaf
+inat_596391068,male_sacs_visible,52,unclear,box partly on stem beside sacs
+inat_596391068,male_sacs_visible,53,real_sac,cluster of small young sacs
+inat_596391068,male_sacs_visible,54,not_sac,stem node
+inat_596391068,male_sacs_visible,55,unclear,"shaded bud, same as 7"
+inat_596391068,male_sacs_visible,56,not_sac,shaded leaflets
+inat_596391068,male_sacs_visible,57,unclear,small bud at node
+inat_596391068,male_sacs_visible,58,not_sac,leaf against sky
+inat_596391068,male_sacs_visible,59,real_sac,cluster; overlaps 53
+inat_596391068,male_sacs_visible,60,not_sac,growth tip leaves
+inat_596391068,male_sacs_visible,61,real_sac,
+inat_596391068,male_sacs_visible,62,unclear,shaded
+inat_596391068,male_sacs_visible,63,real_sac,
+inat_596391068,male_sacs_visible,64,real_sac,
+inat_596391068,male_sacs_visible,65,unclear,shaded sac-like shape
+inat_596391068,male_sacs_visible,66,unclear,"tiny, inside cluster 53"
+inat_596391068,male_sacs_visible,67,real_sac,
+inat_596391068,male_sacs_visible,68,not_sac,grass against sky
+inat_596391068,male_sacs_visible,69,not_sac,mostly dark background
+inat_596391068,male_sacs_visible,70,real_sac,
+inat_596391068,male_sacs_visible,71,unclear,not reviewed
+inat_596391068,male_sacs_visible,72,unclear,not reviewed
+inat_596391068,male_sacs_visible,73,unclear,not reviewed
+inat_596391445,unclear,1,not_sac,"coverage=none; stand seen from a distance, plants at x 1150-1500 y 400-900 show tiny bud clusters at nodes (probably male, same site as inat_596391068) but too small to confirm; box: weed leaf"
+inat_596391445,unclear,2,not_sac,weed leaf
+inat_596391445,unclear,3,not_sac,weed leaf
+inat_596391445,unclear,4,not_sac,weed leaf
+inat_596391445,unclear,5,not_sac,weed leaf
+inat_596391445,unclear,6,not_sac,weed leaf
+inat_596391445,unclear,7,not_sac,leaf / sunlit leaf tip
+inat_596391445,unclear,8,not_sac,leaf / sunlit leaf tip
+inat_596391445,unclear,9,not_sac,weed leaf
+inat_596391445,unclear,10,not_sac,weed leaf
+inat_596391445,unclear,11,not_sac,leaf / sunlit leaf tip
+inat_596391445,unclear,12,not_sac,leaf / sunlit leaf tip
+inat_596391445,unclear,13,not_sac,leaf / sunlit leaf tip
+inat_596391445,unclear,14,not_sac,leaf / sunlit leaf tip
+inat_596391445,unclear,15,not_sac,leaf / sunlit leaf tip
+inat_596391445,unclear,16,not_sac,leaf / sunlit leaf tip
+inat_596391445,unclear,17,not_sac,leaf / sunlit leaf tip
+inat_596391445,unclear,18,not_sac,leaf / sunlit leaf tip
+inat_596391445,unclear,19,not_sac,weed leaf
+inat_596391445,unclear,20,not_sac,leaf / sunlit leaf tip
+inat_596391445,unclear,21,not_sac,weed leaf
+inat_596391445,unclear,22,not_sac,leaf / sunlit leaf tip
+inat_582529338,male_sacs_visible,1,real_sac,"coverage=most; missed: x 720-790 y 1020-1080 (~4 sacs, blurred, bottom node); a few unboxed sacs inside the boxed clusters x 780-1000 y 320-700"
+inat_582529338,male_sacs_visible,2,real_sac,soft focus
+inat_582529338,male_sacs_visible,3,real_sac,
+inat_582529338,male_sacs_visible,4,real_sac,
+inat_582529338,male_sacs_visible,5,real_sac,
+inat_582529338,male_sacs_visible,6,real_sac,
+inat_582529338,male_sacs_visible,7,real_sac,
+inat_582529338,male_sacs_visible,8,real_sac,
+inat_582529338,male_sacs_visible,9,unclear,blurred
+inat_582529338,male_sacs_visible,10,real_sac,
+inat_582529338,male_sacs_visible,11,real_sac,
+inat_582529338,male_sacs_visible,12,real_sac,soft focus
+inat_582529338,male_sacs_visible,13,real_sac,
+inat_582529338,male_sacs_visible,14,real_sac,
+inat_582529338,male_sacs_visible,15,real_sac,
+inat_582529338,male_sacs_visible,16,real_sac,soft focus
+inat_582529338,male_sacs_visible,17,real_sac,
+inat_582529338,male_sacs_visible,18,real_sac,
+inat_582529338,male_sacs_visible,19,real_sac,
+inat_582529338,male_sacs_visible,20,real_sac,
+inat_582529338,male_sacs_visible,21,unclear,blurred sac cluster
+inat_582529338,male_sacs_visible,22,not_sac,leaf / growth tip
+inat_582529338,male_sacs_visible,23,real_sac,
+inat_582529338,male_sacs_visible,24,unclear,blurred small bud
+inat_582529338,male_sacs_visible,25,real_sac,
+inat_582529338,male_sacs_visible,26,real_sac,
+inat_582529338,male_sacs_visible,27,real_sac,
+inat_582529338,male_sacs_visible,28,unclear,blurred
+inat_582529338,male_sacs_visible,29,unclear,blurred tip buds
+inat_582529338,male_sacs_visible,30,real_sac,
+inat_582529338,male_sacs_visible,31,real_sac,
+inat_582529338,male_sacs_visible,32,real_sac,
+inat_582529338,male_sacs_visible,33,unclear,shaded small bud
+inat_582529338,male_sacs_visible,34,real_sac,same sac as 11
+inat_582529338,male_sacs_visible,35,unclear,small bud between sacs
+inat_582529338,male_sacs_visible,36,unclear,blurred
+inat_582529338,male_sacs_visible,37,unclear,box between sacs
+inat_582529338,male_sacs_visible,38,unclear,blurred
+inat_582529338,male_sacs_visible,39,unclear,blurred
+inat_582529338,male_sacs_visible,40,real_sac,
+inat_582529338,male_sacs_visible,41,unclear,blurred
+inat_582529338,male_sacs_visible,42,unclear,shaded small bud
+inat_582529338,male_sacs_visible,43,unclear,small pointed bud
+inat_582529338,male_sacs_visible,44,real_sac,
+inat_582529338,male_sacs_visible,45,unclear,"tiny, blurred"
+inat_582529338,male_sacs_visible,46,real_sac,
+inat_582529338,male_sacs_visible,47,real_sac,cluster
+inat_582529338,male_sacs_visible,48,real_sac,
+inat_582529338,male_sacs_visible,49,real_sac,
+inat_582529338,male_sacs_visible,50,unclear,blurred
+inat_582529338,male_sacs_visible,51,real_sac,cluster
+inat_582529338,male_sacs_visible,52,real_sac,cluster of small sacs
+inat_582529338,male_sacs_visible,53,unclear,box between sacs
+inat_582529338,male_sacs_visible,54,unclear,blurred
+inat_582529338,male_sacs_visible,55,unclear,box mostly on stem
+inat_582529338,male_sacs_visible,56,unclear,blurred tip
+inat_582529338,male_sacs_visible,57,real_sac,cluster
+inat_582529338,male_sacs_visible,58,unclear,blurred
+inat_582529338,male_sacs_visible,59,not_sac,blurred growth tip leaves
+inat_582529338,male_sacs_visible,60,unclear,blurred
+inat_582529338,male_sacs_visible,61,unclear,blurred
+inat_582529338,male_sacs_visible,62,unclear,"box large, pale sac-like shapes at tip"
+inat_582529365,male_sacs_visible,1,real_sac,coverage=most; missed: x 540-620 y 1010-1070 (~3 sacs); x 650-760 y 400-470 (~15 small young sacs at shoot tip); box: shaded sac
+inat_582529365,male_sacs_visible,2,real_sac,
+inat_582529365,male_sacs_visible,3,real_sac,
+inat_582529365,male_sacs_visible,4,real_sac,
+inat_582529365,male_sacs_visible,5,real_sac,
+inat_582529365,male_sacs_visible,6,real_sac,
+inat_582529365,male_sacs_visible,7,real_sac,
+inat_582529365,male_sacs_visible,8,unclear,"blurred, small"
+inat_582529365,male_sacs_visible,9,real_sac,
+inat_582529365,male_sacs_visible,10,real_sac,
+inat_582529365,male_sacs_visible,11,real_sac,
+inat_582529365,male_sacs_visible,12,unclear,blurred
+inat_582529365,male_sacs_visible,13,real_sac,cluster
+inat_582529365,male_sacs_visible,14,unclear,blurred tip bud
+inat_582529365,male_sacs_visible,15,real_sac,"cluster; overlaps 1, 4, 17"
+inat_582529365,male_sacs_visible,16,unclear,small shaded bud at node
+inat_582529365,male_sacs_visible,17,real_sac,
+inat_582529365,male_sacs_visible,18,real_sac,
+inat_582529365,male_sacs_visible,19,unclear,blurred
+inat_582529365,male_sacs_visible,20,real_sac,soft focus
+inat_582529365,male_sacs_visible,21,unclear,box much larger than sac
+inat_582529365,male_sacs_visible,22,not_sac,shaded leaf
+inat_582529365,male_sacs_visible,23,real_sac,
+inat_582529365,male_sacs_visible,24,not_sac,leaf tip
+inat_582529365,male_sacs_visible,25,real_sac,cluster of small sacs
+inat_582529365,male_sacs_visible,26,real_sac,
+inat_582529365,male_sacs_visible,27,unclear,small bud at node

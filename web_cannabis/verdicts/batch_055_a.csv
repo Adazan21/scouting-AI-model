@@ -1,0 +1,64 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_745450303,unclear,1,unclear,"coverage=none; hemp in early flower, phone-smoothed: tip clusters are pale and spiky, cannot tell male buds from female pistils; box 1 is a curled pale green cluster, sex not resolvable"
+inat_745450303,unclear,2,unclear,small flower cluster among leaves; sex not resolvable
+inat_745450303,unclear,3,not_sac,pale background gap between leaves
+inat_745450303,unclear,4,not_sac,leaf at photo edge
+inat_745450303,unclear,5,not_sac,leaf and shadow
+inat_745450303,unclear,6,not_sac,leaf bits
+inat_745450303,unclear,7,not_sac,gap between leaflets
+inat_745450303,unclear,8,not_sac,leaf and shadow
+inat_745450303,unclear,9,not_sac,pale background gap
+inat_745450303,unclear,10,not_sac,leaf tip against background
+inat_745450303,unclear,11,not_sac,stem and leaf stalk
+inat_745450303,unclear,12,not_sac,leaf
+inat_745312841,female_or_no_sacs,1,not_sac,"coverage=none; mature purple female plant with dense leafy buds, backlit; box is a sunlit dry leaf"
+inat_745312841,female_or_no_sacs,2,not_sac,bright gap between leaves
+inat_745312841,female_or_no_sacs,3,not_sac,bright speck in female bud
+inat_745312841,female_or_no_sacs,4,not_sac,background field seen through leaves
+inat_745312841,female_or_no_sacs,5,not_sac,yellow leaf at photo edge
+inat_745312841,female_or_no_sacs,6,not_sac,background field seen through leaves
+inat_745312877,female_or_no_sacs,1,not_sac,coverage=none; close-up of seeded female bud with bracts and brown stigmas; box is a stem node
+inat_745312877,female_or_no_sacs,2,not_sac,stem and leaf tip
+inat_745312877,female_or_no_sacs,3,not_sac,out-of-focus pale blobs in background
+inat_745312877,female_or_no_sacs,4,not_sac,out-of-focus blob in background
+inat_745312877,female_or_no_sacs,5,not_sac,out-of-focus green blob behind leaf
+inat_745312877,female_or_no_sacs,6,not_sac,female bract in bud
+inat_745312877,female_or_no_sacs,7,not_sac,blurred yellow spot at photo edge
+inat_745312877,female_or_no_sacs,8,not_sac,stem node
+inat_745312877,female_or_no_sacs,9,not_sac,blurred stem
+inat_745312877,female_or_no_sacs,10,not_sac,seeded female calyx / dry bract
+inat_745312877,female_or_no_sacs,11,not_sac,stem
+inat_745312877,female_or_no_sacs,12,not_sac,blurred background bud
+inat_745312877,female_or_no_sacs,13,not_sac,stem
+inat_745311383,male_sacs_visible,,,coverage=none; small low-resolution photo (635x847): bunches of pale yellow-cream round buds and dangling yellow open flowers at the nodes look male but individual sacs are barely resolved; missed: x 330-600 y 30-130 (~15 sacs); x 380-600 y 220-330 (~25 sacs); x 50-330 y 480-830 (~40 sacs)
+inat_745311321,unclear,1,not_sac,"coverage=none; stand of hemp seen from a distance (same observation as inat_745311383), pale flower clusters at tips are probably male but far too small to judge; box is a pale gap/leaf bit"
+inat_745097651,female_or_no_sacs,1,not_sac,coverage=none; female plants with dense colas and white pistils; box is a leaf of another plant
+inat_745097651,female_or_no_sacs,2,not_sac,leaf of another plant
+inat_745097651,female_or_no_sacs,3,not_sac,dry curled brown leaf
+inat_745097651,female_or_no_sacs,4,not_sac,dry curled brown leaf
+inat_745097651,female_or_no_sacs,5,not_sac,grass blade in background
+inat_745097651,female_or_no_sacs,6,not_sac,leaf tips
+inat_745097651,female_or_no_sacs,7,not_sac,leaf tip
+inat_745097651,female_or_no_sacs,8,not_sac,dry vine in background
+inat_745097651,female_or_no_sacs,9,not_sac,dry curled brown leaf
+inat_745097651,female_or_no_sacs,10,not_sac,bit of female bud / leaf
+inat_744857179,female_or_no_sacs,1,not_sac,"coverage=none; hemp field seen from far away, no flowers resolvable; box is a broad leaf of a weed in the foreground"
+inat_744857179,female_or_no_sacs,2,not_sac,shrub leaf
+inat_744857179,female_or_no_sacs,3,not_sac,shrub leaf
+inat_744857179,female_or_no_sacs,4,not_sac,shrub leaf
+inat_744857179,female_or_no_sacs,5,not_sac,shrub leaf
+inat_744857179,female_or_no_sacs,6,not_sac,brown shrub leaf
+inat_744857280,female_or_no_sacs,1,not_sac,"coverage=none; hemp field seen from far away, no flowers resolvable; box is a pale leaflet"
+inat_744857280,female_or_no_sacs,2,not_sac,pale dry leaf
+inat_744857280,female_or_no_sacs,3,not_sac,leaf bit
+inat_744838501,female_or_no_sacs,1,not_sac,"coverage=none; young vegetative cannabis plant seen from above, no flowers; box is a small weed"
+inat_744838501,female_or_no_sacs,2,not_sac,pale leaves of another plant
+inat_744838501,female_or_no_sacs,3,not_sac,pale leaves of another plant
+inat_744838501,female_or_no_sacs,4,not_sac,pale leaf of another plant
+inat_744838501,female_or_no_sacs,5,not_sac,leaf of another plant
+inat_744838501,female_or_no_sacs,6,not_sac,round leaf of another plant
+inat_744838501,female_or_no_sacs,7,not_sac,growth tip / leaf bud
+inat_744838501,female_or_no_sacs,8,not_sac,pale leaves of another plant
+inat_744838425,female_or_no_sacs,1,not_sac,"coverage=none; young vegetative cannabis plant seen from above, no flowers; box is the growth tip"
+inat_744838425,female_or_no_sacs,2,not_sac,insect-damaged leaflet
+inat_744838425,female_or_no_sacs,3,not_sac,leaf base / node

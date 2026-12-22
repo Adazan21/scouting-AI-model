@@ -1,0 +1,132 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_555549082,female_or_no_sacs,,,"coverage=none; female plant: leafy buds with pointed bracts and hairs, no hanging sacs (lower buds out of focus)"
+inat_555549116,female_or_no_sacs,1,not_sac,"coverage=none; same female plant as inat_555549082, compact leafy buds, no sacs; box: dead plant litter on the ground"
+inat_553308268,female_or_no_sacs,1,not_sac,"coverage=none; distant plant with compact leafy female-type tops, no hanging sacs seen (flowers small at this distance); box: seed head of another plant (goosefoot/amaranth)"
+inat_553068718,female_or_no_sacs,,,coverage=none; female top with long pale stigmas
+inat_553068758,female_or_no_sacs,,,coverage=none; female top with long pale stigmas
+inat_552572249,female_or_no_sacs,1,not_sac,"coverage=none; female shoot tip seen from above, calyxes with brown stigmas; box: blurred yellow leaf behind a leaf tip with water drop"
+inat_552572258,female_or_no_sacs,1,not_sac,"coverage=none; small female plant, pointed stalkless calyxes with hairs; box: pointed female calyx/bract"
+inat_552572258,female_or_no_sacs,2,not_sac,pointed female calyx/bract
+inat_552132583,female_or_no_sacs,1,not_sac,"coverage=none; young vegetative plant, only leaf buds at nodes; box: small leaf/debris on ground"
+inat_552132583,female_or_no_sacs,2,not_sac,leaf serration
+inat_552132583,female_or_no_sacs,3,not_sac,ground debris
+inat_528020283,male_sacs_visible,1,real_sac,"coverage=most; macro of male flowers; many duplicate/fragment boxes cut at a tile edge; missed: x 760-900 y 420-600 (~8 out of focus young sacs, only unclear boxes)"
+inat_528020283,male_sacs_visible,2,real_sac,
+inat_528020283,male_sacs_visible,3,real_sac,
+inat_528020283,male_sacs_visible,4,real_sac,
+inat_528020283,male_sacs_visible,5,real_sac,
+inat_528020283,male_sacs_visible,6,real_sac,out of focus
+inat_528020283,male_sacs_visible,7,real_sac,out of focus
+inat_528020283,male_sacs_visible,8,real_sac,"box loose, also takes bottom of sac above"
+inat_528020283,male_sacs_visible,9,real_sac,"open male flower, anthers"
+inat_528020283,male_sacs_visible,10,real_sac,
+inat_528020283,male_sacs_visible,11,real_sac,
+inat_528020283,male_sacs_visible,12,real_sac,partly behind stalk
+inat_528020283,male_sacs_visible,13,real_sac,
+inat_528020283,male_sacs_visible,14,real_sac,
+inat_528020283,male_sacs_visible,15,real_sac,
+inat_528020283,male_sacs_visible,16,real_sac,also clips edge of sac in 10
+inat_528020283,male_sacs_visible,17,unclear,heavily out of focus
+inat_528020283,male_sacs_visible,18,real_sac,partly behind stalk
+inat_528020283,male_sacs_visible,19,not_sac,stipule/bract tip
+inat_528020283,male_sacs_visible,20,real_sac,out of focus
+inat_528020283,male_sacs_visible,21,unclear,fragment between sacs
+inat_528020283,male_sacs_visible,22,real_sac,
+inat_528020283,male_sacs_visible,23,real_sac,out of focus
+inat_528020283,male_sacs_visible,24,unclear,heavily out of focus bud
+inat_528020283,male_sacs_visible,25,unclear,heavily out of focus bud
+inat_528020283,male_sacs_visible,26,unclear,"stalk and top of a small sac, mostly background"
+inat_528020283,male_sacs_visible,27,unclear,top part of sac in 42 plus ant
+inat_528020283,male_sacs_visible,28,real_sac,out of focus
+inat_528020283,male_sacs_visible,29,unclear,fragment: right edge of sac in 2 plus background
+inat_528020283,male_sacs_visible,30,unclear,heavily out of focus
+inat_528020283,male_sacs_visible,31,real_sac,"cluster, one whole sac plus half of neighbour"
+inat_528020283,male_sacs_visible,32,unclear,tiny immature bud at node
+inat_528020283,male_sacs_visible,33,unclear,"partly hidden sac between others, fragment"
+inat_528020283,male_sacs_visible,34,unclear,bract or tiny bud at node
+inat_528020283,male_sacs_visible,35,unclear,heavily out of focus buds
+inat_528020283,male_sacs_visible,36,unclear,fragment: top strip of sac in 2 (tile edge)
+inat_528020283,male_sacs_visible,37,unclear,sliver of open flower in 9 (tile edge)
+inat_528020283,male_sacs_visible,38,unclear,partly hidden sac/bud behind 1
+inat_528020283,male_sacs_visible,39,unclear,left sepal of open flower in 9 only
+inat_528020283,male_sacs_visible,40,unclear,tiny bud/bract on stalk
+inat_528020283,male_sacs_visible,41,unclear,top part of open flower in 9 only
+inat_528020283,male_sacs_visible,42,real_sac,sac with ant on it
+inat_528020283,male_sacs_visible,43,unclear,heavily out of focus buds
+inat_528020283,male_sacs_visible,44,real_sac,"cluster of 2, includes sac in 22"
+inat_528020283,male_sacs_visible,45,unclear,sliver of open flower in 9 (tile edge)
+inat_528020283,male_sacs_visible,46,not_sac,blurred leaf and stem at image bottom
+inat_528020283,male_sacs_visible,47,unclear,fragment: left part of sac in 16
+inat_528020283,male_sacs_visible,48,unclear,sliver of open flower in 9 (tile edge)
+inat_528020283,male_sacs_visible,49,unclear,tiny bud/bract on stalk
+inat_528020283,male_sacs_visible,50,real_sac,"cluster, two overlapping sacs"
+inat_528020283,male_sacs_visible,51,not_sac,"off target, background next to ant"
+inat_528020283,male_sacs_visible,52,real_sac,"out of focus, same sac as 58"
+inat_528020283,male_sacs_visible,53,unclear,fragment: left two thirds of sac in 2
+inat_528020283,male_sacs_visible,54,real_sac,partly hidden sac behind 11
+inat_528020283,male_sacs_visible,55,not_sac,stalks
+inat_528020283,male_sacs_visible,56,not_sac,"off target, mostly background below sacs"
+inat_528020283,male_sacs_visible,57,not_sac,stipule at petiole base
+inat_528020283,male_sacs_visible,58,real_sac,"out of focus, same sac as 52"
+inat_528020283,male_sacs_visible,59,not_sac,stem/background
+inat_528020283,male_sacs_visible,60,unclear,tiny bud/bract on stalk
+inat_528020283,male_sacs_visible,61,unclear,sliver of open flower in 9 (tile edge)
+inat_528020283,male_sacs_visible,62,not_sac,"off target, mostly background"
+inat_528020283,male_sacs_visible,63,real_sac,out of focus
+inat_528020283,male_sacs_visible,64,unclear,sliver of open flower in 9 (tile edge)
+inat_528020283,male_sacs_visible,65,unclear,large box over heavily out of focus bud cluster
+inat_528020283,male_sacs_visible,66,unclear,left sepal of open flower in 9 plus ant
+inat_528020283,male_sacs_visible,67,not_sac,mostly stem
+inat_528020283,male_sacs_visible,68,unclear,tiny immature bud at node
+inat_528020283,male_sacs_visible,69,unclear,fragment: corner of sac in 2 (tile edge)
+inat_528020283,male_sacs_visible,70,unclear,"out of focus, overlaps 20"
+inat_528020283,male_sacs_visible,71,unclear,not reviewed
+inat_528020283,male_sacs_visible,72,unclear,not reviewed
+inat_528020333,male_sacs_visible,1,not_sac,"coverage=partial; stand of male plants seen from far, sacs tiny; most boxes sit on the background hedge; missed: x 30-900 y 250-1580 (~300+ sacs, male inflorescences on all plants); box: blurred leaf in gap between cannabis leaves"
+inat_528020333,male_sacs_visible,2,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,3,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,4,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,5,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,6,not_sac,dark gap with background leaves
+inat_528020333,male_sacs_visible,7,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,8,real_sac,"cluster, tiny"
+inat_528020333,male_sacs_visible,9,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,10,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,11,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,12,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,13,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,14,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,15,real_sac,"cluster, tiny"
+inat_528020333,male_sacs_visible,16,real_sac,"cluster at node, tiny"
+inat_528020333,male_sacs_visible,17,unclear,"small blurred clump at node, probably sacs"
+inat_528020333,male_sacs_visible,18,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,19,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,20,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,21,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,22,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,23,real_sac,"cluster at node, tiny"
+inat_528020333,male_sacs_visible,24,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,25,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,26,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,27,not_sac,branch junction
+inat_528020333,male_sacs_visible,28,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,29,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,30,real_sac,"cluster, tiny"
+inat_528020333,male_sacs_visible,31,not_sac,background leaf behind stem
+inat_528020333,male_sacs_visible,32,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,33,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,34,unclear,"thin flowering branch, sacs not resolvable"
+inat_528020333,male_sacs_visible,35,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,36,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,37,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,38,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,39,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,40,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,41,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,42,real_sac,"cluster, tiny, lower part of a longer raceme"
+inat_528020333,male_sacs_visible,43,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,44,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,45,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,46,real_sac,"cluster at node, tiny"
+inat_528020333,male_sacs_visible,47,not_sac,leaf of background hedge/creeper
+inat_528020333,male_sacs_visible,48,not_sac,leaf of background hedge/creeper

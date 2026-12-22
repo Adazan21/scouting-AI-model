@@ -1,0 +1,13 @@
+id,verdict,note
+M0109,not_sac,leaf stalk and stem at photo edge
+M0110,not_sac,leaf background and leaf tips below a node with pistils
+M0111,not_sac,same photo and box as M0110 - leaf background below a node with pistils
+M0112,not_sac,blurred leaf surface
+M0113,real_sac,covers a small group of sacs at a node - one already labelled individually
+M0114,unclear,blurred - sits between and overlaps already labelled sacs
+M0115,real_sac,clear single sac
+M0116,real_sac,tiny blurred sac in middle of cluster
+M0117,real_sac,covers several sacs - overlaps existing labels
+M0118,real_sac,inside cluster label - yellow lighting
+M0119,unclear,covers stalks and parts of several sacs that are already labelled
+M0120,real_sac,tiny sac in middle of cluster - partly overlaps neighbouring labels

@@ -1,0 +1,13 @@
+id,verdict,note
+M0121,not_sac,ridged branch segment
+M0122,real_sac,small blurred sacs at top of bunch - may cover two - overlaps neighbouring labels
+M0123,real_sac,covers a whole cluster of several sacs - most already labelled individually
+M0124,unclear,tiny and too blurred
+M0125,real_sac,inside cluster label - small sacs behind a stem - may cover two
+M0126,unclear,blurred elongated buds hanging at a node - possibly sacs
+M0127,not_sac,node with stipules and leaf base
+M0128,unclear,too blurred - small pointed bump on fuzzy tissue
+M0129,not_sac,gap and bract tips between labelled sacs
+M0130,unclear,tiny lumpy bud cluster at node - probably immature male buds but too small to confirm
+M0131,not_sac,narrow leaf or bract tip
+M0132,not_sac,out of focus background leaves

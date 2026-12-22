@@ -1,0 +1,332 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_223403694,male_sacs_visible,1,not_sac,"coverage=partial; missed: x 480-650 y 650-830 (~15 sacs, clusters at the top of the plant around boxes 3 and 5); leaf tip and red speck at photo edge"
+inat_223403694,male_sacs_visible,2,not_sac,leaf of another plant
+inat_223403694,male_sacs_visible,3,real_sac,
+inat_223403694,male_sacs_visible,4,not_sac,leaf at photo edge
+inat_223403694,male_sacs_visible,5,real_sac,cluster
+inat_223403694,male_sacs_visible,6,not_sac,leaf on ground
+inat_223403694,male_sacs_visible,7,unclear,"small blurred bunch on side branch, probably young sacs"
+inat_223403694,male_sacs_visible,8,not_sac,round leaf of another plant
+inat_223403674,male_sacs_visible,1,not_sac,coverage=partial; missed: x 630-670 y 555-595 (~3 sacs); x 590-660 y 690-750 (~6 sacs); x 640-710 y 400-520 (~8 small sacs at top); x 950-1070 y 1160-1280 (~12 sacs on side branch); dark gap between leaves
+inat_223403674,male_sacs_visible,2,not_sac,flower of another plant
+inat_223403674,male_sacs_visible,3,not_sac,flower of another plant
+inat_223403674,male_sacs_visible,4,not_sac,leaf
+inat_223403674,male_sacs_visible,5,real_sac,cluster
+inat_223403674,male_sacs_visible,6,not_sac,leaf hole / tip
+inat_223403674,male_sacs_visible,7,not_sac,other plant leaf
+inat_223403674,male_sacs_visible,8,not_sac,leaf serration
+inat_223403674,male_sacs_visible,9,not_sac,background
+inat_223403674,male_sacs_visible,10,not_sac,flower of another plant
+inat_223403674,male_sacs_visible,11,real_sac,cluster
+inat_223403674,male_sacs_visible,12,not_sac,grass
+inat_223403674,male_sacs_visible,13,not_sac,other plant leaf
+inat_223403713,unclear,1,not_sac,"coverage=none; no male sacs made out, but the growing tip (x 370-480 y 110-230) is blurred and may carry tiny buds, so not safe as a negative; out-of-focus leaves of another plant"
+inat_223403713,unclear,2,not_sac,out-of-focus leaf of another plant
+inat_223403713,unclear,3,not_sac,other plant leaf
+inat_223403713,unclear,4,unclear,"tiny round bud at a node, could be a preflower or stipule base"
+inat_223403713,unclear,5,not_sac,out-of-focus leaf of another plant
+inat_223403713,unclear,6,not_sac,other plant leaves
+inat_223403713,unclear,7,not_sac,other plant leaf
+inat_223403713,unclear,8,not_sac,other plant at photo edge
+inat_223403713,unclear,9,not_sac,other plant leaf
+inat_223403713,unclear,10,not_sac,other plant leaves
+inat_223403352,male_sacs_visible,1,real_sac,coverage=partial; missed: x 480-630 y 910-1130 (~4 open flowers); x 440-560 y 1130-1240 (~2 open flowers); x 120-250 y 690-770 (~2 open flowers); x 640-690 y 1090-1140 (~2 small sacs)
+inat_223403352,male_sacs_visible,2,real_sac,
+inat_223403352,male_sacs_visible,3,real_sac,"open flower, bunch of anthers"
+inat_223403352,male_sacs_visible,4,unclear,blurred open flower
+inat_223403352,male_sacs_visible,5,real_sac,"open flower, anthers"
+inat_223403352,male_sacs_visible,6,real_sac,cluster
+inat_223403352,male_sacs_visible,7,unclear,"large box around open flower 3 and its sepals, duplicate"
+inat_223403352,male_sacs_visible,8,unclear,single anther / part of an open flower
+inat_223403352,male_sacs_visible,9,real_sac,"open flower, hanging anthers"
+inat_223403352,male_sacs_visible,10,unclear,part of open flower 3
+inat_223403352,male_sacs_visible,11,unclear,"sepals between flowers, off target"
+inat_223403352,male_sacs_visible,12,real_sac,"cluster, duplicate of 6"
+inat_223403352,male_sacs_visible,13,not_sac,"mostly finger and shadow, off target"
+inat_223403352,male_sacs_visible,14,unclear,very large box over the whole bunch
+inat_223403352,male_sacs_visible,15,real_sac,
+inat_223403339,male_sacs_visible,1,real_sac,"coverage=partial; missed: x 320-430 y 1270-1380 (~2 sacs); x 400-630 y 1180-1430 (~1 open flower, spread sepals); x 1030-1230 y 1220-1480 (~1 open flower); x 430-510 y 1090-1200 (~3 small buds)"
+inat_223403339,male_sacs_visible,2,real_sac,opening flower
+inat_223403366,male_sacs_visible,1,unclear,"coverage=partial; male sprays only on the distant plants at the top, foreground tops show white hairs (female plants mixed in); missed: x 380-450 y 130-290 (~30 small sacs, distant sprays); x 820-880 y 280-340 (~8 sacs, blurred); blurred bud with pale tip, far away"
+inat_223403366,male_sacs_visible,2,not_sac,node / stalk junction
+inat_223403366,male_sacs_visible,3,not_sac,leaf stalk
+inat_223403366,male_sacs_visible,4,real_sac,"small, two sacs on a distant spray"
+inat_223403366,male_sacs_visible,5,not_sac,yellow leaf
+inat_223403366,male_sacs_visible,6,unclear,blurred small buds
+inat_223232500,male_sacs_visible,1,real_sac,"coverage=partial; male plant covered in sacs and open flowers, boxes 71-134 not reviewed, rest look similar (many overlap boxes 1-70); missed: x 920-1160 y 60-430 (~30 sacs, out of focus); x 30-180 y 30-200 (~8 sacs); x 240-470 y 620-800 (~15 sacs, out of focus); x 400-660 y 1380-1570 (~15 open flowers, out of focus); x 940-1060 y 920-1040 (~5 sacs, out of focus)"
+inat_223232500,male_sacs_visible,2,real_sac,
+inat_223232500,male_sacs_visible,3,real_sac,
+inat_223232500,male_sacs_visible,4,real_sac,
+inat_223232500,male_sacs_visible,5,real_sac,open flower
+inat_223232500,male_sacs_visible,6,real_sac,
+inat_223232500,male_sacs_visible,7,real_sac,"open flower, anthers"
+inat_223232500,male_sacs_visible,8,real_sac,
+inat_223232500,male_sacs_visible,9,real_sac,
+inat_223232500,male_sacs_visible,10,real_sac,
+inat_223232500,male_sacs_visible,11,real_sac,
+inat_223232500,male_sacs_visible,12,real_sac,
+inat_223232500,male_sacs_visible,13,real_sac,
+inat_223232500,male_sacs_visible,14,real_sac,
+inat_223232500,male_sacs_visible,15,real_sac,
+inat_223232500,male_sacs_visible,16,real_sac,
+inat_223232500,male_sacs_visible,17,real_sac,open flower
+inat_223232500,male_sacs_visible,18,unclear,heavily out of focus
+inat_223232500,male_sacs_visible,19,real_sac,cluster
+inat_223232500,male_sacs_visible,20,real_sac,
+inat_223232500,male_sacs_visible,21,real_sac,
+inat_223232500,male_sacs_visible,22,real_sac,"cluster, out of focus"
+inat_223232500,male_sacs_visible,23,unclear,large box over out-of-focus bunch
+inat_223232500,male_sacs_visible,24,real_sac,
+inat_223232500,male_sacs_visible,25,real_sac,
+inat_223232500,male_sacs_visible,26,real_sac,
+inat_223232500,male_sacs_visible,27,real_sac,
+inat_223232500,male_sacs_visible,28,real_sac,
+inat_223232500,male_sacs_visible,29,real_sac,
+inat_223232500,male_sacs_visible,30,real_sac,
+inat_223232500,male_sacs_visible,31,unclear,out of focus
+inat_223232500,male_sacs_visible,32,unclear,out of focus
+inat_223232500,male_sacs_visible,33,real_sac,cluster
+inat_223232500,male_sacs_visible,34,real_sac,
+inat_223232500,male_sacs_visible,35,real_sac,open flower
+inat_223232500,male_sacs_visible,36,real_sac,
+inat_223232500,male_sacs_visible,37,real_sac,
+inat_223232500,male_sacs_visible,38,real_sac,
+inat_223232500,male_sacs_visible,39,unclear,out-of-focus open flower
+inat_223232500,male_sacs_visible,40,real_sac,
+inat_223232500,male_sacs_visible,41,unclear,out-of-focus background
+inat_223232500,male_sacs_visible,42,unclear,out of focus
+inat_223232500,male_sacs_visible,43,real_sac,
+inat_223232500,male_sacs_visible,44,unclear,out of focus
+inat_223232500,male_sacs_visible,45,real_sac,
+inat_223232500,male_sacs_visible,46,real_sac,cluster
+inat_223232500,male_sacs_visible,47,real_sac,
+inat_223232500,male_sacs_visible,48,unclear,large box over a loose bunch of about 6 sacs
+inat_223232500,male_sacs_visible,49,real_sac,
+inat_223232500,male_sacs_visible,50,real_sac,cluster
+inat_223232500,male_sacs_visible,51,real_sac,
+inat_223232500,male_sacs_visible,52,unclear,part of an open flower
+inat_223232500,male_sacs_visible,53,real_sac,
+inat_223232500,male_sacs_visible,54,unclear,"large box, out-of-focus sacs"
+inat_223232500,male_sacs_visible,55,real_sac,open flower
+inat_223232500,male_sacs_visible,56,unclear,out of focus
+inat_223232500,male_sacs_visible,57,real_sac,
+inat_223232500,male_sacs_visible,58,unclear,out-of-focus bunch
+inat_223232500,male_sacs_visible,59,unclear,narrow slice of open flower 5
+inat_223232500,male_sacs_visible,60,unclear,"large box, out of focus"
+inat_223232500,male_sacs_visible,61,unclear,out of focus
+inat_223232500,male_sacs_visible,62,unclear,out-of-focus open flower
+inat_223232500,male_sacs_visible,63,real_sac,
+inat_223232500,male_sacs_visible,64,unclear,out of focus
+inat_223232500,male_sacs_visible,65,real_sac,open flower
+inat_223232500,male_sacs_visible,66,unclear,out of focus
+inat_223232500,male_sacs_visible,67,unclear,out of focus
+inat_223232500,male_sacs_visible,68,real_sac,
+inat_223232500,male_sacs_visible,69,real_sac,
+inat_223232500,male_sacs_visible,70,real_sac,
+inat_223232500,male_sacs_visible,71,unclear,not reviewed
+inat_223232500,male_sacs_visible,72,unclear,not reviewed
+inat_223232500,male_sacs_visible,73,unclear,not reviewed
+inat_223232500,male_sacs_visible,74,unclear,not reviewed
+inat_223232500,male_sacs_visible,75,unclear,not reviewed
+inat_223232500,male_sacs_visible,76,unclear,not reviewed
+inat_223232500,male_sacs_visible,77,unclear,not reviewed
+inat_223232500,male_sacs_visible,78,unclear,not reviewed
+inat_223232500,male_sacs_visible,79,unclear,not reviewed
+inat_223232500,male_sacs_visible,80,unclear,not reviewed
+inat_223232500,male_sacs_visible,81,unclear,not reviewed
+inat_223232500,male_sacs_visible,82,unclear,not reviewed
+inat_223232500,male_sacs_visible,83,unclear,not reviewed
+inat_223232500,male_sacs_visible,84,unclear,not reviewed
+inat_223232500,male_sacs_visible,85,unclear,not reviewed
+inat_223232500,male_sacs_visible,86,unclear,not reviewed
+inat_223232500,male_sacs_visible,87,unclear,not reviewed
+inat_223232500,male_sacs_visible,88,unclear,not reviewed
+inat_223232500,male_sacs_visible,89,unclear,not reviewed
+inat_223232500,male_sacs_visible,90,unclear,not reviewed
+inat_223232500,male_sacs_visible,91,unclear,not reviewed
+inat_223232500,male_sacs_visible,92,unclear,not reviewed
+inat_223232500,male_sacs_visible,93,unclear,not reviewed
+inat_223232500,male_sacs_visible,94,unclear,not reviewed
+inat_223232500,male_sacs_visible,95,unclear,not reviewed
+inat_223232500,male_sacs_visible,96,unclear,not reviewed
+inat_223232500,male_sacs_visible,97,unclear,not reviewed
+inat_223232500,male_sacs_visible,98,unclear,not reviewed
+inat_223232500,male_sacs_visible,99,unclear,not reviewed
+inat_223232500,male_sacs_visible,100,unclear,not reviewed
+inat_223232500,male_sacs_visible,101,unclear,not reviewed
+inat_223232500,male_sacs_visible,102,unclear,not reviewed
+inat_223232500,male_sacs_visible,103,unclear,not reviewed
+inat_223232500,male_sacs_visible,104,unclear,not reviewed
+inat_223232500,male_sacs_visible,105,unclear,not reviewed
+inat_223232500,male_sacs_visible,106,unclear,not reviewed
+inat_223232500,male_sacs_visible,107,unclear,not reviewed
+inat_223232500,male_sacs_visible,108,unclear,not reviewed
+inat_223232500,male_sacs_visible,109,unclear,not reviewed
+inat_223232500,male_sacs_visible,110,unclear,not reviewed
+inat_223232500,male_sacs_visible,111,unclear,not reviewed
+inat_223232500,male_sacs_visible,112,unclear,not reviewed
+inat_223232500,male_sacs_visible,113,unclear,not reviewed
+inat_223232500,male_sacs_visible,114,unclear,not reviewed
+inat_223232500,male_sacs_visible,115,unclear,not reviewed
+inat_223232500,male_sacs_visible,116,unclear,not reviewed
+inat_223232500,male_sacs_visible,117,unclear,not reviewed
+inat_223232500,male_sacs_visible,118,unclear,not reviewed
+inat_223232500,male_sacs_visible,119,unclear,not reviewed
+inat_223232500,male_sacs_visible,120,unclear,not reviewed
+inat_223232500,male_sacs_visible,121,unclear,not reviewed
+inat_223232500,male_sacs_visible,122,unclear,not reviewed
+inat_223232500,male_sacs_visible,123,unclear,not reviewed
+inat_223232500,male_sacs_visible,124,unclear,not reviewed
+inat_223232500,male_sacs_visible,125,unclear,not reviewed
+inat_223232500,male_sacs_visible,126,unclear,not reviewed
+inat_223232500,male_sacs_visible,127,unclear,not reviewed
+inat_223232500,male_sacs_visible,128,unclear,not reviewed
+inat_223232500,male_sacs_visible,129,unclear,not reviewed
+inat_223232500,male_sacs_visible,130,unclear,not reviewed
+inat_223232500,male_sacs_visible,131,unclear,not reviewed
+inat_223232500,male_sacs_visible,132,unclear,not reviewed
+inat_223232500,male_sacs_visible,133,unclear,not reviewed
+inat_223232500,male_sacs_visible,134,unclear,not reviewed
+inat_223232482,male_sacs_visible,1,real_sac,"coverage=partial; male plant covered in sacs, boxes 71-127 not reviewed, rest look similar; missed: x 30-1120 y 40-1430 (~200 sacs, sprays all over the plant, e.g. x 40-170 y 100-260, x 530-600 y 250-330, x 690-760 y 1230-1320, x 920-1010 y 1100-1260, x 1030-1110 y 650-720)"
+inat_223232482,male_sacs_visible,2,real_sac,
+inat_223232482,male_sacs_visible,3,real_sac,
+inat_223232482,male_sacs_visible,4,real_sac,
+inat_223232482,male_sacs_visible,5,real_sac,cluster
+inat_223232482,male_sacs_visible,6,real_sac,
+inat_223232482,male_sacs_visible,7,real_sac,cluster
+inat_223232482,male_sacs_visible,8,real_sac,
+inat_223232482,male_sacs_visible,9,real_sac,
+inat_223232482,male_sacs_visible,10,real_sac,
+inat_223232482,male_sacs_visible,11,real_sac,cluster
+inat_223232482,male_sacs_visible,12,real_sac,cluster
+inat_223232482,male_sacs_visible,13,real_sac,
+inat_223232482,male_sacs_visible,14,real_sac,cluster
+inat_223232482,male_sacs_visible,15,real_sac,
+inat_223232482,male_sacs_visible,16,real_sac,cluster
+inat_223232482,male_sacs_visible,17,real_sac,
+inat_223232482,male_sacs_visible,18,real_sac,
+inat_223232482,male_sacs_visible,19,real_sac,cluster
+inat_223232482,male_sacs_visible,20,real_sac,
+inat_223232482,male_sacs_visible,21,real_sac,
+inat_223232482,male_sacs_visible,22,real_sac,
+inat_223232482,male_sacs_visible,23,real_sac,
+inat_223232482,male_sacs_visible,24,real_sac,cluster
+inat_223232482,male_sacs_visible,25,real_sac,
+inat_223232482,male_sacs_visible,26,real_sac,cluster
+inat_223232482,male_sacs_visible,27,real_sac,
+inat_223232482,male_sacs_visible,28,real_sac,cluster
+inat_223232482,male_sacs_visible,29,real_sac,
+inat_223232482,male_sacs_visible,30,real_sac,cluster
+inat_223232482,male_sacs_visible,31,real_sac,cluster
+inat_223232482,male_sacs_visible,32,real_sac,cluster
+inat_223232482,male_sacs_visible,33,real_sac,
+inat_223232482,male_sacs_visible,34,real_sac,cluster of open flowers
+inat_223232482,male_sacs_visible,35,real_sac,
+inat_223232482,male_sacs_visible,36,real_sac,
+inat_223232482,male_sacs_visible,37,real_sac,
+inat_223232482,male_sacs_visible,38,real_sac,cluster
+inat_223232482,male_sacs_visible,39,real_sac,
+inat_223232482,male_sacs_visible,40,real_sac,cluster
+inat_223232482,male_sacs_visible,41,real_sac,
+inat_223232482,male_sacs_visible,42,real_sac,
+inat_223232482,male_sacs_visible,43,unclear,dim blurred bunch
+inat_223232482,male_sacs_visible,44,real_sac,
+inat_223232482,male_sacs_visible,45,real_sac,cluster
+inat_223232482,male_sacs_visible,46,real_sac,cluster
+inat_223232482,male_sacs_visible,47,unclear,out of focus
+inat_223232482,male_sacs_visible,48,unclear,large box over a loose bunch of many sacs
+inat_223232482,male_sacs_visible,49,real_sac,
+inat_223232482,male_sacs_visible,50,real_sac,open flower
+inat_223232482,male_sacs_visible,51,real_sac,cluster
+inat_223232482,male_sacs_visible,52,real_sac,cluster
+inat_223232482,male_sacs_visible,53,real_sac,
+inat_223232482,male_sacs_visible,54,real_sac,cluster
+inat_223232482,male_sacs_visible,55,real_sac,
+inat_223232482,male_sacs_visible,56,real_sac,
+inat_223232482,male_sacs_visible,57,unclear,"partly hidden, blurred"
+inat_223232482,male_sacs_visible,58,real_sac,
+inat_223232482,male_sacs_visible,59,real_sac,
+inat_223232482,male_sacs_visible,60,real_sac,
+inat_223232482,male_sacs_visible,61,real_sac,
+inat_223232482,male_sacs_visible,62,real_sac,
+inat_223232482,male_sacs_visible,63,real_sac,
+inat_223232482,male_sacs_visible,64,real_sac,
+inat_223232482,male_sacs_visible,65,real_sac,cluster
+inat_223232482,male_sacs_visible,66,real_sac,cluster
+inat_223232482,male_sacs_visible,67,real_sac,
+inat_223232482,male_sacs_visible,68,real_sac,cluster
+inat_223232482,male_sacs_visible,69,unclear,gap between blurred sacs
+inat_223232482,male_sacs_visible,70,unclear,"tiny, at the edge of a bunch"
+inat_223232482,male_sacs_visible,71,unclear,not reviewed
+inat_223232482,male_sacs_visible,72,unclear,not reviewed
+inat_223232482,male_sacs_visible,73,unclear,not reviewed
+inat_223232482,male_sacs_visible,74,unclear,not reviewed
+inat_223232482,male_sacs_visible,75,unclear,not reviewed
+inat_223232482,male_sacs_visible,76,unclear,not reviewed
+inat_223232482,male_sacs_visible,77,unclear,not reviewed
+inat_223232482,male_sacs_visible,78,unclear,not reviewed
+inat_223232482,male_sacs_visible,79,unclear,not reviewed
+inat_223232482,male_sacs_visible,80,unclear,not reviewed
+inat_223232482,male_sacs_visible,81,unclear,not reviewed
+inat_223232482,male_sacs_visible,82,unclear,not reviewed
+inat_223232482,male_sacs_visible,83,unclear,not reviewed
+inat_223232482,male_sacs_visible,84,unclear,not reviewed
+inat_223232482,male_sacs_visible,85,unclear,not reviewed
+inat_223232482,male_sacs_visible,86,unclear,not reviewed
+inat_223232482,male_sacs_visible,87,unclear,not reviewed
+inat_223232482,male_sacs_visible,88,unclear,not reviewed
+inat_223232482,male_sacs_visible,89,unclear,not reviewed
+inat_223232482,male_sacs_visible,90,unclear,not reviewed
+inat_223232482,male_sacs_visible,91,unclear,not reviewed
+inat_223232482,male_sacs_visible,92,unclear,not reviewed
+inat_223232482,male_sacs_visible,93,unclear,not reviewed
+inat_223232482,male_sacs_visible,94,unclear,not reviewed
+inat_223232482,male_sacs_visible,95,unclear,not reviewed
+inat_223232482,male_sacs_visible,96,unclear,not reviewed
+inat_223232482,male_sacs_visible,97,unclear,not reviewed
+inat_223232482,male_sacs_visible,98,unclear,not reviewed
+inat_223232482,male_sacs_visible,99,unclear,not reviewed
+inat_223232482,male_sacs_visible,100,unclear,not reviewed
+inat_223232482,male_sacs_visible,101,unclear,not reviewed
+inat_223232482,male_sacs_visible,102,unclear,not reviewed
+inat_223232482,male_sacs_visible,103,unclear,not reviewed
+inat_223232482,male_sacs_visible,104,unclear,not reviewed
+inat_223232482,male_sacs_visible,105,unclear,not reviewed
+inat_223232482,male_sacs_visible,106,unclear,not reviewed
+inat_223232482,male_sacs_visible,107,unclear,not reviewed
+inat_223232482,male_sacs_visible,108,unclear,not reviewed
+inat_223232482,male_sacs_visible,109,unclear,not reviewed
+inat_223232482,male_sacs_visible,110,unclear,not reviewed
+inat_223232482,male_sacs_visible,111,unclear,not reviewed
+inat_223232482,male_sacs_visible,112,unclear,not reviewed
+inat_223232482,male_sacs_visible,113,unclear,not reviewed
+inat_223232482,male_sacs_visible,114,unclear,not reviewed
+inat_223232482,male_sacs_visible,115,unclear,not reviewed
+inat_223232482,male_sacs_visible,116,unclear,not reviewed
+inat_223232482,male_sacs_visible,117,unclear,not reviewed
+inat_223232482,male_sacs_visible,118,unclear,not reviewed
+inat_223232482,male_sacs_visible,119,unclear,not reviewed
+inat_223232482,male_sacs_visible,120,unclear,not reviewed
+inat_223232482,male_sacs_visible,121,unclear,not reviewed
+inat_223232482,male_sacs_visible,122,unclear,not reviewed
+inat_223232482,male_sacs_visible,123,unclear,not reviewed
+inat_223232482,male_sacs_visible,124,unclear,not reviewed
+inat_223232482,male_sacs_visible,125,unclear,not reviewed
+inat_223232482,male_sacs_visible,126,unclear,not reviewed
+inat_223232482,male_sacs_visible,127,unclear,not reviewed
+inat_223232549,male_sacs_visible,1,real_sac,coverage=partial; photo is motion-blurred; missed: x 415-495 y 640-750 (~15 sacs next to box 6); x 310-345 y 595-625 (~4 sacs); x 870-905 y 900-935 (~4 sacs); x 900-930 y 770-800 (~4 sacs); cluster
+inat_223232549,male_sacs_visible,2,real_sac,cluster
+inat_223232549,male_sacs_visible,3,real_sac,"cluster, lower part of bunch 1"
+inat_223232549,male_sacs_visible,4,real_sac,blurred
+inat_223232549,male_sacs_visible,5,real_sac,blurred
+inat_223232549,male_sacs_visible,6,real_sac,"cluster, blurred"
+inat_223232549,male_sacs_visible,7,real_sac,cluster
+inat_223232549,male_sacs_visible,8,unclear,large box spanning bunches 2 and 10
+inat_223232549,male_sacs_visible,9,real_sac,"cluster, blurred"
+inat_223232549,male_sacs_visible,10,real_sac,cluster
+inat_223232549,male_sacs_visible,11,not_sac,other plant
+inat_223232549,male_sacs_visible,12,not_sac,other plant
+inat_223232549,male_sacs_visible,13,not_sac,other plant
+inat_223232549,male_sacs_visible,14,not_sac,other plant
+inat_223232549,male_sacs_visible,15,real_sac,"cluster, duplicate of 1"
+inat_223232523,male_sacs_visible,,,"coverage=none; no boxes; male plant but heavily motion-blurred, poor for training; missed: x 30-1220 y 30-1300 (~200 sacs, whole plant, mostly smeared; sharpest at x 890-1220 y 550-760 and x 780-1080 y 850-1160)"

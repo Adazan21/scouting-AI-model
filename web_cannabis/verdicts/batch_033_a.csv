@@ -1,0 +1,413 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_431201732,male_sacs_visible,1,not_sac,"coverage=none; missed: x 450-900 y 130-900 (~60 sacs, small young male bud clusters at the tops and nodes of the central plants, e.g. x 620-780 y 740-860 and x 470-560 y 150-250); box 1: blurred background stem"
+inat_431201732,male_sacs_visible,2,not_sac,blurred background
+inat_431201732,male_sacs_visible,3,unclear,"yellowish blob behind leaf, cannot tell"
+inat_431201732,male_sacs_visible,4,not_sac,ground weeds
+inat_431201732,male_sacs_visible,5,not_sac,blurred background at edge
+inat_431201732,male_sacs_visible,6,not_sac,blurred yellow leaf
+inat_431201732,male_sacs_visible,7,not_sac,blurred background at edge
+inat_407340154,female_or_no_sacs,,,coverage=none; single leaf held in hand
+inat_407340186,female_or_no_sacs,1,not_sac,"coverage=none; distant low-detail shot, tops look like seeded female bracts, no male sacs seen; box 1: seed in bract"
+inat_407340186,female_or_no_sacs,2,not_sac,dry leaf
+inat_407340186,female_or_no_sacs,3,not_sac,bract tip
+inat_407340186,female_or_no_sacs,4,not_sac,seeds / dark calyxes at node
+inat_407340186,female_or_no_sacs,5,not_sac,seeded calyx
+inat_407340186,female_or_no_sacs,6,not_sac,seeded calyxes
+inat_407340186,female_or_no_sacs,7,not_sac,bracts
+inat_407340186,female_or_no_sacs,8,not_sac,bracts at node
+inat_407340186,female_or_no_sacs,9,not_sac,bract
+inat_396028057,male_sacs_visible,1,not_sac,"coverage=partial; missed: x 430-730 y 80-1450 (~100 sacs and open flowers, whole inflorescence); box 1: stone"
+inat_396028057,male_sacs_visible,2,real_sac,
+inat_396028057,male_sacs_visible,3,real_sac,open male flower
+inat_396028057,male_sacs_visible,4,real_sac,
+inat_396028057,male_sacs_visible,5,not_sac,background leaf
+inat_396028057,male_sacs_visible,6,not_sac,background leaf
+inat_396028057,male_sacs_visible,7,unclear,green-yellow part inside open flowers
+inat_396028057,male_sacs_visible,8,not_sac,background yellow leaf
+inat_396028057,male_sacs_visible,9,real_sac,
+inat_396028057,male_sacs_visible,10,real_sac,
+inat_396028057,male_sacs_visible,11,real_sac,
+inat_396028057,male_sacs_visible,12,not_sac,background plant
+inat_396028057,male_sacs_visible,13,not_sac,background leaf
+inat_396028057,male_sacs_visible,14,not_sac,background leaf
+inat_396028057,male_sacs_visible,15,real_sac,
+inat_396028057,male_sacs_visible,16,not_sac,background leaf
+inat_396028057,male_sacs_visible,17,real_sac,"cluster, opening flower"
+inat_396028057,male_sacs_visible,18,not_sac,"off target, background"
+inat_396028057,male_sacs_visible,19,real_sac,open male flower with stamens
+inat_396028057,male_sacs_visible,20,not_sac,background plant
+inat_396028057,male_sacs_visible,21,not_sac,background
+inat_396028057,male_sacs_visible,22,not_sac,background
+inat_396028057,male_sacs_visible,23,not_sac,yellow blob behind leaf
+inat_396028057,male_sacs_visible,24,not_sac,background at edge
+inat_396028057,male_sacs_visible,25,not_sac,background
+inat_396028057,male_sacs_visible,26,not_sac,background yellow leaf
+inat_396028057,male_sacs_visible,27,real_sac,"cluster, small"
+inat_396028057,male_sacs_visible,28,unclear,tiny box between flowers
+inat_396028057,male_sacs_visible,29,not_sac,background
+inat_396028057,male_sacs_visible,30,not_sac,stone
+inat_396028057,male_sacs_visible,31,not_sac,background
+inat_394906835,female_or_no_sacs,1,not_sac,"coverage=none; young vegetative plants among grass, no flowers; box 1: grass / weeds / ground"
+inat_394906835,female_or_no_sacs,2,not_sac,grass / weeds / ground
+inat_394906835,female_or_no_sacs,3,not_sac,grass / weeds / ground
+inat_394906835,female_or_no_sacs,4,not_sac,grass / weeds / ground
+inat_394906835,female_or_no_sacs,5,not_sac,grass / weeds / ground
+inat_394906835,female_or_no_sacs,6,not_sac,grass / weeds / ground
+inat_394906835,female_or_no_sacs,7,not_sac,grass / weeds / ground
+inat_394906835,female_or_no_sacs,8,not_sac,grass / weeds / ground
+inat_394761140,male_sacs_visible,1,real_sac,"coverage=partial; 320 boxes, 1-70 judged, rest look similar (pages 5 and 9 spot-checked: nearly all on real sacs); plainly a male plant covered in sacs; missed: x 600-1630 y 0-1230 (~300 sacs beyond the reviewed boxes, whole plant, many also without any box)"
+inat_394761140,male_sacs_visible,2,real_sac,
+inat_394761140,male_sacs_visible,3,real_sac,
+inat_394761140,male_sacs_visible,4,real_sac,cluster
+inat_394761140,male_sacs_visible,5,real_sac,
+inat_394761140,male_sacs_visible,6,real_sac,
+inat_394761140,male_sacs_visible,7,real_sac,
+inat_394761140,male_sacs_visible,8,real_sac,
+inat_394761140,male_sacs_visible,9,real_sac,
+inat_394761140,male_sacs_visible,10,real_sac,
+inat_394761140,male_sacs_visible,11,real_sac,
+inat_394761140,male_sacs_visible,12,real_sac,
+inat_394761140,male_sacs_visible,13,real_sac,
+inat_394761140,male_sacs_visible,14,real_sac,blurred
+inat_394761140,male_sacs_visible,15,real_sac,
+inat_394761140,male_sacs_visible,16,real_sac,
+inat_394761140,male_sacs_visible,17,real_sac,
+inat_394761140,male_sacs_visible,18,real_sac,
+inat_394761140,male_sacs_visible,19,real_sac,
+inat_394761140,male_sacs_visible,20,real_sac,
+inat_394761140,male_sacs_visible,21,real_sac,
+inat_394761140,male_sacs_visible,22,real_sac,
+inat_394761140,male_sacs_visible,23,real_sac,blurred
+inat_394761140,male_sacs_visible,24,real_sac,
+inat_394761140,male_sacs_visible,25,real_sac,
+inat_394761140,male_sacs_visible,26,real_sac,
+inat_394761140,male_sacs_visible,27,real_sac,
+inat_394761140,male_sacs_visible,28,real_sac,
+inat_394761140,male_sacs_visible,29,real_sac,
+inat_394761140,male_sacs_visible,30,real_sac,
+inat_394761140,male_sacs_visible,31,real_sac,
+inat_394761140,male_sacs_visible,32,real_sac,
+inat_394761140,male_sacs_visible,33,real_sac,
+inat_394761140,male_sacs_visible,34,real_sac,
+inat_394761140,male_sacs_visible,35,real_sac,
+inat_394761140,male_sacs_visible,36,real_sac,cluster
+inat_394761140,male_sacs_visible,37,real_sac,
+inat_394761140,male_sacs_visible,38,real_sac,
+inat_394761140,male_sacs_visible,39,real_sac,
+inat_394761140,male_sacs_visible,40,real_sac,
+inat_394761140,male_sacs_visible,41,real_sac,
+inat_394761140,male_sacs_visible,42,real_sac,
+inat_394761140,male_sacs_visible,43,real_sac,
+inat_394761140,male_sacs_visible,44,real_sac,
+inat_394761140,male_sacs_visible,45,real_sac,
+inat_394761140,male_sacs_visible,46,real_sac,
+inat_394761140,male_sacs_visible,47,real_sac,
+inat_394761140,male_sacs_visible,48,real_sac,blurred
+inat_394761140,male_sacs_visible,49,real_sac,
+inat_394761140,male_sacs_visible,50,real_sac,
+inat_394761140,male_sacs_visible,51,real_sac,
+inat_394761140,male_sacs_visible,52,real_sac,blurred
+inat_394761140,male_sacs_visible,53,real_sac,
+inat_394761140,male_sacs_visible,54,real_sac,
+inat_394761140,male_sacs_visible,55,real_sac,
+inat_394761140,male_sacs_visible,56,real_sac,
+inat_394761140,male_sacs_visible,57,not_sac,background leaf of another plant
+inat_394761140,male_sacs_visible,58,unclear,"large box on blurred foliage, sacs only at edge"
+inat_394761140,male_sacs_visible,59,real_sac,cluster
+inat_394761140,male_sacs_visible,60,real_sac,
+inat_394761140,male_sacs_visible,61,real_sac,blurred
+inat_394761140,male_sacs_visible,62,real_sac,cluster
+inat_394761140,male_sacs_visible,63,real_sac,
+inat_394761140,male_sacs_visible,64,real_sac,
+inat_394761140,male_sacs_visible,65,real_sac,
+inat_394761140,male_sacs_visible,66,real_sac,
+inat_394761140,male_sacs_visible,67,real_sac,
+inat_394761140,male_sacs_visible,68,real_sac,
+inat_394761140,male_sacs_visible,69,real_sac,
+inat_394761140,male_sacs_visible,70,unclear,"shaded, cannot see sac clearly"
+inat_394761140,male_sacs_visible,71,unclear,not reviewed
+inat_394761140,male_sacs_visible,72,unclear,not reviewed
+inat_394761140,male_sacs_visible,73,unclear,not reviewed
+inat_394761140,male_sacs_visible,74,unclear,not reviewed
+inat_394761140,male_sacs_visible,75,unclear,not reviewed
+inat_394761140,male_sacs_visible,76,unclear,not reviewed
+inat_394761140,male_sacs_visible,77,unclear,not reviewed
+inat_394761140,male_sacs_visible,78,unclear,not reviewed
+inat_394761140,male_sacs_visible,79,unclear,not reviewed
+inat_394761140,male_sacs_visible,80,unclear,not reviewed
+inat_394761140,male_sacs_visible,81,unclear,not reviewed
+inat_394761140,male_sacs_visible,82,unclear,not reviewed
+inat_394761140,male_sacs_visible,83,unclear,not reviewed
+inat_394761140,male_sacs_visible,84,unclear,not reviewed
+inat_394761140,male_sacs_visible,85,unclear,not reviewed
+inat_394761140,male_sacs_visible,86,unclear,not reviewed
+inat_394761140,male_sacs_visible,87,unclear,not reviewed
+inat_394761140,male_sacs_visible,88,unclear,not reviewed
+inat_394761140,male_sacs_visible,89,unclear,not reviewed
+inat_394761140,male_sacs_visible,90,unclear,not reviewed
+inat_394761140,male_sacs_visible,91,unclear,not reviewed
+inat_394761140,male_sacs_visible,92,unclear,not reviewed
+inat_394761140,male_sacs_visible,93,unclear,not reviewed
+inat_394761140,male_sacs_visible,94,unclear,not reviewed
+inat_394761140,male_sacs_visible,95,unclear,not reviewed
+inat_394761140,male_sacs_visible,96,unclear,not reviewed
+inat_394761140,male_sacs_visible,97,unclear,not reviewed
+inat_394761140,male_sacs_visible,98,unclear,not reviewed
+inat_394761140,male_sacs_visible,99,unclear,not reviewed
+inat_394761140,male_sacs_visible,100,unclear,not reviewed
+inat_394761140,male_sacs_visible,101,unclear,not reviewed
+inat_394761140,male_sacs_visible,102,unclear,not reviewed
+inat_394761140,male_sacs_visible,103,unclear,not reviewed
+inat_394761140,male_sacs_visible,104,unclear,not reviewed
+inat_394761140,male_sacs_visible,105,unclear,not reviewed
+inat_394761140,male_sacs_visible,106,unclear,not reviewed
+inat_394761140,male_sacs_visible,107,unclear,not reviewed
+inat_394761140,male_sacs_visible,108,unclear,not reviewed
+inat_394761140,male_sacs_visible,109,unclear,not reviewed
+inat_394761140,male_sacs_visible,110,unclear,not reviewed
+inat_394761140,male_sacs_visible,111,unclear,not reviewed
+inat_394761140,male_sacs_visible,112,unclear,not reviewed
+inat_394761140,male_sacs_visible,113,unclear,not reviewed
+inat_394761140,male_sacs_visible,114,unclear,not reviewed
+inat_394761140,male_sacs_visible,115,unclear,not reviewed
+inat_394761140,male_sacs_visible,116,unclear,not reviewed
+inat_394761140,male_sacs_visible,117,unclear,not reviewed
+inat_394761140,male_sacs_visible,118,unclear,not reviewed
+inat_394761140,male_sacs_visible,119,unclear,not reviewed
+inat_394761140,male_sacs_visible,120,unclear,not reviewed
+inat_394761140,male_sacs_visible,121,unclear,not reviewed
+inat_394761140,male_sacs_visible,122,unclear,not reviewed
+inat_394761140,male_sacs_visible,123,unclear,not reviewed
+inat_394761140,male_sacs_visible,124,unclear,not reviewed
+inat_394761140,male_sacs_visible,125,unclear,not reviewed
+inat_394761140,male_sacs_visible,126,unclear,not reviewed
+inat_394761140,male_sacs_visible,127,unclear,not reviewed
+inat_394761140,male_sacs_visible,128,unclear,not reviewed
+inat_394761140,male_sacs_visible,129,unclear,not reviewed
+inat_394761140,male_sacs_visible,130,unclear,not reviewed
+inat_394761140,male_sacs_visible,131,unclear,not reviewed
+inat_394761140,male_sacs_visible,132,unclear,not reviewed
+inat_394761140,male_sacs_visible,133,unclear,not reviewed
+inat_394761140,male_sacs_visible,134,unclear,not reviewed
+inat_394761140,male_sacs_visible,135,unclear,not reviewed
+inat_394761140,male_sacs_visible,136,unclear,not reviewed
+inat_394761140,male_sacs_visible,137,unclear,not reviewed
+inat_394761140,male_sacs_visible,138,unclear,not reviewed
+inat_394761140,male_sacs_visible,139,unclear,not reviewed
+inat_394761140,male_sacs_visible,140,unclear,not reviewed
+inat_394761140,male_sacs_visible,141,unclear,not reviewed
+inat_394761140,male_sacs_visible,142,unclear,not reviewed
+inat_394761140,male_sacs_visible,143,unclear,not reviewed
+inat_394761140,male_sacs_visible,144,unclear,not reviewed
+inat_394761140,male_sacs_visible,145,unclear,not reviewed
+inat_394761140,male_sacs_visible,146,unclear,not reviewed
+inat_394761140,male_sacs_visible,147,unclear,not reviewed
+inat_394761140,male_sacs_visible,148,unclear,not reviewed
+inat_394761140,male_sacs_visible,149,unclear,not reviewed
+inat_394761140,male_sacs_visible,150,unclear,not reviewed
+inat_394761140,male_sacs_visible,151,unclear,not reviewed
+inat_394761140,male_sacs_visible,152,unclear,not reviewed
+inat_394761140,male_sacs_visible,153,unclear,not reviewed
+inat_394761140,male_sacs_visible,154,unclear,not reviewed
+inat_394761140,male_sacs_visible,155,unclear,not reviewed
+inat_394761140,male_sacs_visible,156,unclear,not reviewed
+inat_394761140,male_sacs_visible,157,unclear,not reviewed
+inat_394761140,male_sacs_visible,158,unclear,not reviewed
+inat_394761140,male_sacs_visible,159,unclear,not reviewed
+inat_394761140,male_sacs_visible,160,unclear,not reviewed
+inat_394761140,male_sacs_visible,161,unclear,not reviewed
+inat_394761140,male_sacs_visible,162,unclear,not reviewed
+inat_394761140,male_sacs_visible,163,unclear,not reviewed
+inat_394761140,male_sacs_visible,164,unclear,not reviewed
+inat_394761140,male_sacs_visible,165,unclear,not reviewed
+inat_394761140,male_sacs_visible,166,unclear,not reviewed
+inat_394761140,male_sacs_visible,167,unclear,not reviewed
+inat_394761140,male_sacs_visible,168,unclear,not reviewed
+inat_394761140,male_sacs_visible,169,unclear,not reviewed
+inat_394761140,male_sacs_visible,170,unclear,not reviewed
+inat_394761140,male_sacs_visible,171,unclear,not reviewed
+inat_394761140,male_sacs_visible,172,unclear,not reviewed
+inat_394761140,male_sacs_visible,173,unclear,not reviewed
+inat_394761140,male_sacs_visible,174,unclear,not reviewed
+inat_394761140,male_sacs_visible,175,unclear,not reviewed
+inat_394761140,male_sacs_visible,176,unclear,not reviewed
+inat_394761140,male_sacs_visible,177,unclear,not reviewed
+inat_394761140,male_sacs_visible,178,unclear,not reviewed
+inat_394761140,male_sacs_visible,179,unclear,not reviewed
+inat_394761140,male_sacs_visible,180,unclear,not reviewed
+inat_394761140,male_sacs_visible,181,unclear,not reviewed
+inat_394761140,male_sacs_visible,182,unclear,not reviewed
+inat_394761140,male_sacs_visible,183,unclear,not reviewed
+inat_394761140,male_sacs_visible,184,unclear,not reviewed
+inat_394761140,male_sacs_visible,185,unclear,not reviewed
+inat_394761140,male_sacs_visible,186,unclear,not reviewed
+inat_394761140,male_sacs_visible,187,unclear,not reviewed
+inat_394761140,male_sacs_visible,188,unclear,not reviewed
+inat_394761140,male_sacs_visible,189,unclear,not reviewed
+inat_394761140,male_sacs_visible,190,unclear,not reviewed
+inat_394761140,male_sacs_visible,191,unclear,not reviewed
+inat_394761140,male_sacs_visible,192,unclear,not reviewed
+inat_394761140,male_sacs_visible,193,unclear,not reviewed
+inat_394761140,male_sacs_visible,194,unclear,not reviewed
+inat_394761140,male_sacs_visible,195,unclear,not reviewed
+inat_394761140,male_sacs_visible,196,unclear,not reviewed
+inat_394761140,male_sacs_visible,197,unclear,not reviewed
+inat_394761140,male_sacs_visible,198,unclear,not reviewed
+inat_394761140,male_sacs_visible,199,unclear,not reviewed
+inat_394761140,male_sacs_visible,200,unclear,not reviewed
+inat_394761140,male_sacs_visible,201,unclear,not reviewed
+inat_394761140,male_sacs_visible,202,unclear,not reviewed
+inat_394761140,male_sacs_visible,203,unclear,not reviewed
+inat_394761140,male_sacs_visible,204,unclear,not reviewed
+inat_394761140,male_sacs_visible,205,unclear,not reviewed
+inat_394761140,male_sacs_visible,206,unclear,not reviewed
+inat_394761140,male_sacs_visible,207,unclear,not reviewed
+inat_394761140,male_sacs_visible,208,unclear,not reviewed
+inat_394761140,male_sacs_visible,209,unclear,not reviewed
+inat_394761140,male_sacs_visible,210,unclear,not reviewed
+inat_394761140,male_sacs_visible,211,unclear,not reviewed
+inat_394761140,male_sacs_visible,212,unclear,not reviewed
+inat_394761140,male_sacs_visible,213,unclear,not reviewed
+inat_394761140,male_sacs_visible,214,unclear,not reviewed
+inat_394761140,male_sacs_visible,215,unclear,not reviewed
+inat_394761140,male_sacs_visible,216,unclear,not reviewed
+inat_394761140,male_sacs_visible,217,unclear,not reviewed
+inat_394761140,male_sacs_visible,218,unclear,not reviewed
+inat_394761140,male_sacs_visible,219,unclear,not reviewed
+inat_394761140,male_sacs_visible,220,unclear,not reviewed
+inat_394761140,male_sacs_visible,221,unclear,not reviewed
+inat_394761140,male_sacs_visible,222,unclear,not reviewed
+inat_394761140,male_sacs_visible,223,unclear,not reviewed
+inat_394761140,male_sacs_visible,224,unclear,not reviewed
+inat_394761140,male_sacs_visible,225,unclear,not reviewed
+inat_394761140,male_sacs_visible,226,unclear,not reviewed
+inat_394761140,male_sacs_visible,227,unclear,not reviewed
+inat_394761140,male_sacs_visible,228,unclear,not reviewed
+inat_394761140,male_sacs_visible,229,unclear,not reviewed
+inat_394761140,male_sacs_visible,230,unclear,not reviewed
+inat_394761140,male_sacs_visible,231,unclear,not reviewed
+inat_394761140,male_sacs_visible,232,unclear,not reviewed
+inat_394761140,male_sacs_visible,233,unclear,not reviewed
+inat_394761140,male_sacs_visible,234,unclear,not reviewed
+inat_394761140,male_sacs_visible,235,unclear,not reviewed
+inat_394761140,male_sacs_visible,236,unclear,not reviewed
+inat_394761140,male_sacs_visible,237,unclear,not reviewed
+inat_394761140,male_sacs_visible,238,unclear,not reviewed
+inat_394761140,male_sacs_visible,239,unclear,not reviewed
+inat_394761140,male_sacs_visible,240,unclear,not reviewed
+inat_394761140,male_sacs_visible,241,unclear,not reviewed
+inat_394761140,male_sacs_visible,242,unclear,not reviewed
+inat_394761140,male_sacs_visible,243,unclear,not reviewed
+inat_394761140,male_sacs_visible,244,unclear,not reviewed
+inat_394761140,male_sacs_visible,245,unclear,not reviewed
+inat_394761140,male_sacs_visible,246,unclear,not reviewed
+inat_394761140,male_sacs_visible,247,unclear,not reviewed
+inat_394761140,male_sacs_visible,248,unclear,not reviewed
+inat_394761140,male_sacs_visible,249,unclear,not reviewed
+inat_394761140,male_sacs_visible,250,unclear,not reviewed
+inat_394761140,male_sacs_visible,251,unclear,not reviewed
+inat_394761140,male_sacs_visible,252,unclear,not reviewed
+inat_394761140,male_sacs_visible,253,unclear,not reviewed
+inat_394761140,male_sacs_visible,254,unclear,not reviewed
+inat_394761140,male_sacs_visible,255,unclear,not reviewed
+inat_394761140,male_sacs_visible,256,unclear,not reviewed
+inat_394761140,male_sacs_visible,257,unclear,not reviewed
+inat_394761140,male_sacs_visible,258,unclear,not reviewed
+inat_394761140,male_sacs_visible,259,unclear,not reviewed
+inat_394761140,male_sacs_visible,260,unclear,not reviewed
+inat_394761140,male_sacs_visible,261,unclear,not reviewed
+inat_394761140,male_sacs_visible,262,unclear,not reviewed
+inat_394761140,male_sacs_visible,263,unclear,not reviewed
+inat_394761140,male_sacs_visible,264,unclear,not reviewed
+inat_394761140,male_sacs_visible,265,unclear,not reviewed
+inat_394761140,male_sacs_visible,266,unclear,not reviewed
+inat_394761140,male_sacs_visible,267,unclear,not reviewed
+inat_394761140,male_sacs_visible,268,unclear,not reviewed
+inat_394761140,male_sacs_visible,269,unclear,not reviewed
+inat_394761140,male_sacs_visible,270,unclear,not reviewed
+inat_394761140,male_sacs_visible,271,unclear,not reviewed
+inat_394761140,male_sacs_visible,272,unclear,not reviewed
+inat_394761140,male_sacs_visible,273,unclear,not reviewed
+inat_394761140,male_sacs_visible,274,unclear,not reviewed
+inat_394761140,male_sacs_visible,275,unclear,not reviewed
+inat_394761140,male_sacs_visible,276,unclear,not reviewed
+inat_394761140,male_sacs_visible,277,unclear,not reviewed
+inat_394761140,male_sacs_visible,278,unclear,not reviewed
+inat_394761140,male_sacs_visible,279,unclear,not reviewed
+inat_394761140,male_sacs_visible,280,unclear,not reviewed
+inat_394761140,male_sacs_visible,281,unclear,not reviewed
+inat_394761140,male_sacs_visible,282,unclear,not reviewed
+inat_394761140,male_sacs_visible,283,unclear,not reviewed
+inat_394761140,male_sacs_visible,284,unclear,not reviewed
+inat_394761140,male_sacs_visible,285,unclear,not reviewed
+inat_394761140,male_sacs_visible,286,unclear,not reviewed
+inat_394761140,male_sacs_visible,287,unclear,not reviewed
+inat_394761140,male_sacs_visible,288,unclear,not reviewed
+inat_394761140,male_sacs_visible,289,unclear,not reviewed
+inat_394761140,male_sacs_visible,290,unclear,not reviewed
+inat_394761140,male_sacs_visible,291,unclear,not reviewed
+inat_394761140,male_sacs_visible,292,unclear,not reviewed
+inat_394761140,male_sacs_visible,293,unclear,not reviewed
+inat_394761140,male_sacs_visible,294,unclear,not reviewed
+inat_394761140,male_sacs_visible,295,unclear,not reviewed
+inat_394761140,male_sacs_visible,296,unclear,not reviewed
+inat_394761140,male_sacs_visible,297,unclear,not reviewed
+inat_394761140,male_sacs_visible,298,unclear,not reviewed
+inat_394761140,male_sacs_visible,299,unclear,not reviewed
+inat_394761140,male_sacs_visible,300,unclear,not reviewed
+inat_394761140,male_sacs_visible,301,unclear,not reviewed
+inat_394761140,male_sacs_visible,302,unclear,not reviewed
+inat_394761140,male_sacs_visible,303,unclear,not reviewed
+inat_394761140,male_sacs_visible,304,unclear,not reviewed
+inat_394761140,male_sacs_visible,305,unclear,not reviewed
+inat_394761140,male_sacs_visible,306,unclear,not reviewed
+inat_394761140,male_sacs_visible,307,unclear,not reviewed
+inat_394761140,male_sacs_visible,308,unclear,not reviewed
+inat_394761140,male_sacs_visible,309,unclear,not reviewed
+inat_394761140,male_sacs_visible,310,unclear,not reviewed
+inat_394761140,male_sacs_visible,311,unclear,not reviewed
+inat_394761140,male_sacs_visible,312,unclear,not reviewed
+inat_394761140,male_sacs_visible,313,unclear,not reviewed
+inat_394761140,male_sacs_visible,314,unclear,not reviewed
+inat_394761140,male_sacs_visible,315,unclear,not reviewed
+inat_394761140,male_sacs_visible,316,unclear,not reviewed
+inat_394761140,male_sacs_visible,317,unclear,not reviewed
+inat_394761140,male_sacs_visible,318,unclear,not reviewed
+inat_394761140,male_sacs_visible,319,unclear,not reviewed
+inat_394761140,male_sacs_visible,320,unclear,not reviewed
+inat_394761154,male_sacs_visible,1,unclear,"coverage=partial; young small male buds; missed: x 1400-1630 y 150-1000 (~25 small sacs in little clusters along the branch at the right edge, e.g. x 1410-1470 y 850-960); box 1: blurred pale bud cluster on stem, probably young male buds"
+inat_394761154,male_sacs_visible,2,real_sac,small young bud
+inat_394761154,male_sacs_visible,3,unclear,"blurred, part of cluster in box 7"
+inat_394761154,male_sacs_visible,4,real_sac,cluster
+inat_394761154,male_sacs_visible,5,unclear,"blurred, part of cluster in box 7"
+inat_394761154,male_sacs_visible,6,unclear,"blurred, part of cluster in box 7"
+inat_394761154,male_sacs_visible,7,real_sac,"cluster, out of focus"
+inat_394761154,male_sacs_visible,8,real_sac,small young bud
+inat_394761154,male_sacs_visible,9,not_sac,leaf of other plant
+inat_394761154,male_sacs_visible,10,not_sac,leaf
+inat_394761154,male_sacs_visible,11,not_sac,leaf
+inat_394761154,male_sacs_visible,12,real_sac,"cluster, overlaps boxes 2 and 4"
+inat_394761154,male_sacs_visible,13,not_sac,other plant
+inat_394761154,male_sacs_visible,14,unclear,blurred branchlet in front of leaf
+inat_394761154,male_sacs_visible,15,unclear,blurred branchlet in front of leaf
+inat_394761154,male_sacs_visible,16,unclear,blurred blob at photo edge
+inat_389466418,male_sacs_visible,1,real_sac,"coverage=partial; young male buds at shoot tip; missed: x 850-960 y 620-720 (~6 sacs); x 920-1030 y 700-860 (~10 buds mixed with pointed stipules, less certain)"
+inat_389466418,male_sacs_visible,2,real_sac,cluster
+inat_389466418,male_sacs_visible,3,real_sac,
+inat_389366224,unclear,1,not_sac,"coverage=none; main stem has blurred yellow-green clumps at nodes (about x 730-800 y 230-450), cannot tell male from female; box 1: background leaves / litter"
+inat_389366224,unclear,2,not_sac,background leaves / litter
+inat_389366224,unclear,3,not_sac,background leaves / litter
+inat_389366224,unclear,4,not_sac,background leaves / litter
+inat_389366224,unclear,5,not_sac,background leaves / litter
+inat_389366224,unclear,6,not_sac,background leaves / litter
+inat_389366224,unclear,7,not_sac,background leaves / litter
+inat_389366224,unclear,8,not_sac,background leaves / litter
+inat_389366224,unclear,9,not_sac,background leaves / litter
+inat_389366224,unclear,10,not_sac,background leaves / litter
+inat_389366224,unclear,11,not_sac,background leaves / litter
+inat_368182665,female_or_no_sacs,1,not_sac,coverage=none; seedling; box 1: growth tip
+inat_368182665,female_or_no_sacs,2,not_sac,leaf
+inat_368182665,female_or_no_sacs,3,not_sac,growth tip
+inat_368182665,female_or_no_sacs,4,not_sac,yellow leaf
+inat_368182665,female_or_no_sacs,5,not_sac,leaf
+inat_368182665,female_or_no_sacs,6,not_sac,curled dry leaf

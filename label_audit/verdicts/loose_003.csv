@@ -1,0 +1,13 @@
+id,verdict,note
+L0025,keep_label,same photo as L0024 in another split; label covers both sacs; prediction only the lower one
+L0026,keep_label,label follows the row of sacs partly hidden behind the leaf; prediction only the lower ones
+L0027,keep_label,label tight on the main cluster; prediction also takes in stem and separately labelled sacs
+L0028,keep_label,label tight on the cluster; prediction just looser with stem
+L0029,keep_label,label covers three sacs; prediction only the upper-right one; brown colour cast
+L0030,unclear,too blurred and cut by the top image edge
+L0031,unclear,different objects: label is the central column of small sacs; prediction sits on neighbouring sacs that have their own labels
+L0032,unclear,blurred; label covers only the lower-left sac of a small group; prediction covers the whole group but loosely
+L0033,unclear,blurred macro; small pointed bud; not clearly a pollen sac (could be new growth)
+L0034,keep_label,single blurred sac; label tight; prediction looser
+L0035,unclear,different objects: label covers a withered open flower and a half hidden sac behind; prediction duplicates the green-labelled front sac
+L0036,use_prediction,label is mostly leaf; prediction is tighter round the three sacs in the leaf gap

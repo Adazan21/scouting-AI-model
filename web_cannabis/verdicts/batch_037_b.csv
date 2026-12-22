@@ -1,0 +1,112 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_773989189,female_or_no_sacs,1,not_sac,"coverage=none; vegetative plant, no flowers; pale spot between leaflets"
+inat_773989224,female_or_no_sacs,1,not_sac,"coverage=none; vegetative plant, no flowers; ground debris beside cup"
+inat_773989224,female_or_no_sacs,2,not_sac,grass
+inat_773948381,female_or_no_sacs,1,not_sac,"coverage=none; cannabis is one small distant vegetative plant (x 330-420 y 820-1020), no flowers; orange poppy flower"
+inat_773948381,female_or_no_sacs,2,not_sac,dead leaf
+inat_773948381,female_or_no_sacs,3,not_sac,dead leaf
+inat_773948381,female_or_no_sacs,4,not_sac,poppy bud/weed leaf
+inat_773948381,female_or_no_sacs,5,not_sac,weed leaf
+inat_773948381,female_or_no_sacs,6,not_sac,dead leaf
+inat_773948381,female_or_no_sacs,7,not_sac,poppy bud on other plant
+inat_773948381,female_or_no_sacs,8,not_sac,tree leaves
+inat_773948381,female_or_no_sacs,9,not_sac,weed
+inat_773948381,female_or_no_sacs,10,not_sac,tree leaves
+inat_773948381,female_or_no_sacs,11,not_sac,reflection of tree in glass
+inat_773948381,female_or_no_sacs,12,not_sac,tree leaves
+inat_773948381,female_or_no_sacs,13,not_sac,dead leaf
+inat_773948381,female_or_no_sacs,14,not_sac,reflection of tree in glass
+inat_773948381,female_or_no_sacs,15,not_sac,dead leaf
+inat_773948381,female_or_no_sacs,16,not_sac,weed
+inat_773948381,female_or_no_sacs,17,not_sac,weed
+inat_773948850,female_or_no_sacs,1,not_sac,"coverage=none; young vegetative cannabis, no flowers; poppy buds/capsules nearby are not cannabis; poppy stem/bud, not cannabis"
+inat_773948850,female_or_no_sacs,2,not_sac,dead leaf
+inat_773948850,female_or_no_sacs,3,not_sac,hole in plastic barrier
+inat_773948850,female_or_no_sacs,4,not_sac,hole in plastic barrier
+inat_773948850,female_or_no_sacs,5,not_sac,poppy seed capsule
+inat_773948850,female_or_no_sacs,6,not_sac,weed leaf
+inat_773948850,female_or_no_sacs,7,not_sac,hole in plastic barrier
+inat_773948850,female_or_no_sacs,8,not_sac,weed
+inat_773948850,female_or_no_sacs,9,not_sac,poppy seed capsule
+inat_773948850,female_or_no_sacs,10,not_sac,dead leaf
+inat_773948850,female_or_no_sacs,11,not_sac,weed
+inat_773948850,female_or_no_sacs,12,not_sac,"leaf node of vegetative cannabis, no sac"
+inat_773948850,female_or_no_sacs,13,not_sac,"leaf node of vegetative cannabis, no sac"
+inat_773948850,female_or_no_sacs,14,not_sac,weed leaf
+inat_773948850,female_or_no_sacs,15,not_sac,weed leaf
+inat_773948850,female_or_no_sacs,16,not_sac,bud of other plant
+inat_773948850,female_or_no_sacs,17,not_sac,leaf base on vegetative cannabis
+inat_773783228,female_or_no_sacs,1,not_sac,coverage=none; seeded female plants with brown hairs; stipule/bract at node on stem
+inat_773783228,female_or_no_sacs,2,not_sac,leaf tip beside female bud
+inat_773783233,female_or_no_sacs,1,not_sac,coverage=none; female plants with hairy buds; pale stipule/bract on petiole
+inat_773491274,male_sacs_visible,1,real_sac,coverage=partial; photo is soft/blurred; missed: x 150-350 y 980-1150 (~10 sacs); x 400-600 y 1030-1260 (~12 sacs); x 380-520 y 1270-1420 (~6 sacs); x 560-700 y 850-960 (~4 sacs); x 760-850 y 700-760 (~3 sacs); x 410-470 y 590-700 (~3 sacs); fuzzy buds on upper stem x 540-680 y 300-700 uncertain; cluster
+inat_773491274,male_sacs_visible,2,real_sac,
+inat_773491274,male_sacs_visible,3,real_sac,
+inat_773491274,male_sacs_visible,4,real_sac,
+inat_773491274,male_sacs_visible,5,real_sac,
+inat_773491274,male_sacs_visible,6,unclear,"blurred, probably open male flower"
+inat_773491274,male_sacs_visible,7,unclear,"blurred, box between sacs"
+inat_773491274,male_sacs_visible,8,real_sac,partly open
+inat_773491274,male_sacs_visible,9,real_sac,
+inat_773491274,male_sacs_visible,10,real_sac,
+inat_773491274,male_sacs_visible,11,real_sac,
+inat_773491274,male_sacs_visible,12,unclear,"yellowish pointed bud, blurred"
+inat_773491274,male_sacs_visible,13,real_sac,
+inat_773491274,male_sacs_visible,14,real_sac,blurred
+inat_773491274,male_sacs_visible,15,real_sac,
+inat_773491274,male_sacs_visible,16,unclear,large box over a bunch already boxed individually (4/7/9/17)
+inat_773491274,male_sacs_visible,17,real_sac,
+inat_773464260,female_or_no_sacs,1,not_sac,"coverage=none; vegetative plant from above, no flowers; weed leaf on ground"
+inat_773464260,female_or_no_sacs,2,not_sac,clover leaflet
+inat_773464260,female_or_no_sacs,3,not_sac,weed leaf on ground
+inat_773464289,female_or_no_sacs,1,not_sac,"coverage=none; vegetative plant, no flowers; all boxes are clover/weed leaflets on the ground; clover/weed leaflet"
+inat_773464289,female_or_no_sacs,2,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,3,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,4,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,5,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,6,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,7,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,8,not_sac,ground litter/weed
+inat_773464289,female_or_no_sacs,9,not_sac,ground litter/weed
+inat_773464289,female_or_no_sacs,10,not_sac,ground litter/weed
+inat_773464289,female_or_no_sacs,11,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,12,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,13,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,14,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,15,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,16,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,17,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,18,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,19,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,20,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,21,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,22,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,23,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,24,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,25,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,26,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,27,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,28,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,29,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,30,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,31,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,32,not_sac,clover/weed leaflet
+inat_773464289,female_or_no_sacs,33,not_sac,clover/weed leaflet
+inat_773444441,female_or_no_sacs,1,not_sac,"coverage=none; female plant with white-haired buds, yellowing leaves; 9 boxes sit on the camera watermark text; digit in timestamp watermark"
+inat_773444441,female_or_no_sacs,2,not_sac,digit in timestamp watermark
+inat_773444441,female_or_no_sacs,3,not_sac,digit in timestamp watermark
+inat_773444441,female_or_no_sacs,4,not_sac,digit in timestamp watermark
+inat_773444441,female_or_no_sacs,5,not_sac,letter in watermark
+inat_773444441,female_or_no_sacs,6,not_sac,leaf tip against sky
+inat_773444441,female_or_no_sacs,7,not_sac,digit in timestamp watermark
+inat_773444441,female_or_no_sacs,8,not_sac,yellow leaf
+inat_773444441,female_or_no_sacs,9,not_sac,digit in timestamp watermark
+inat_773444441,female_or_no_sacs,10,not_sac,digit in timestamp watermark
+inat_773444441,female_or_no_sacs,11,not_sac,yellow leaf
+inat_773444441,female_or_no_sacs,12,not_sac,timestamp watermark
+inat_773444441,female_or_no_sacs,13,not_sac,part of female bud
+inat_773444441,female_or_no_sacs,14,not_sac,node on stem
+inat_773444441,female_or_no_sacs,15,not_sac,yellow leaf tip
+inat_773444441,female_or_no_sacs,16,not_sac,leaf against sky
+inat_773444441,female_or_no_sacs,17,not_sac,node on stem
+inat_773444441,female_or_no_sacs,18,not_sac,letter in watermark

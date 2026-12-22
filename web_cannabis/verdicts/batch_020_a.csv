@@ -1,0 +1,74 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_436563786,female_or_no_sacs,1,not_sac,"coverage=none; female plant: pistillate buds with white hairs at nodes; box on female bud/leaves"
+inat_436563786,female_or_no_sacs,2,not_sac,female bud with white hairs
+inat_436563786,female_or_no_sacs,3,not_sac,female bud tip
+inat_436563782,female_or_no_sacs,1,not_sac,"coverage=none; female buds with white hairs on main stem; boxes on yellowing leaves"
+inat_436563782,female_or_no_sacs,2,not_sac,dead leaf
+inat_436563782,female_or_no_sacs,3,not_sac,dead leaf
+inat_436563782,female_or_no_sacs,4,not_sac,leaf
+inat_436563782,female_or_no_sacs,5,not_sac,leaf/stem background
+inat_436563782,female_or_no_sacs,6,not_sac,yellow leaf
+inat_436563782,female_or_no_sacs,7,not_sac,leaf
+inat_434820130,unclear,1,not_sac,"coverage=none; wild hemp at distance, buds look female/seeded (leafy bracts) but too low-res to exclude males; box on other plant (red-stemmed weed)"
+inat_434820130,unclear,2,not_sac,other plant
+inat_434820130,unclear,3,unclear,small round blob in cannabis bud; seed or calyx
+inat_434820130,unclear,4,not_sac,other plant foliage
+inat_434820130,unclear,5,not_sac,other plant foliage
+inat_434820130,unclear,6,not_sac,other plant
+inat_434820130,unclear,7,not_sac,leaves
+inat_434820130,unclear,8,not_sac,leaf of other plant
+inat_434820130,unclear,9,not_sac,other plant
+inat_434820130,unclear,10,not_sac,other plant
+inat_434820130,unclear,11,not_sac,other plant buds/berries
+inat_434820130,unclear,12,not_sac,other plant buds
+inat_434820286,unclear,1,not_sac,"coverage=none; same site as inat_434820130; cannabis spikes show orange hairs (female) but low-res; yellow cluster near x 1020-1070 y 1520-1580 unclear (possibly other plant); boxes on blobs/leaves"
+inat_434820286,unclear,2,not_sac,out-of-focus blob between leaves
+inat_434820286,unclear,3,not_sac,other plant (dry burrs)
+inat_434820286,unclear,4,not_sac,leaf
+inat_434820286,unclear,5,not_sac,leaf
+inat_434820286,unclear,6,not_sac,blob in background
+inat_434820286,unclear,7,unclear,small yellowish bit in bud
+inat_434820286,unclear,8,not_sac,leaf
+inat_434820286,unclear,9,not_sac,background blob
+inat_434820286,unclear,10,not_sac,background foliage
+inat_434820286,unclear,11,not_sac,leaf
+inat_434820286,unclear,12,not_sac,leaf/bract
+inat_434820286,unclear,13,not_sac,background blob
+inat_434820286,unclear,14,not_sac,background other plant
+inat_434434257,female_or_no_sacs,,,"coverage=none; female cola with white/orange pistils"
+inat_434434299,female_or_no_sacs,1,not_sac,"coverage=none; female cola with orange hairs; box on pistil/calyx"
+inat_434434299,female_or_no_sacs,2,not_sac,yellow flower of other plant
+inat_434434299,female_or_no_sacs,3,not_sac,leaves
+inat_434434299,female_or_no_sacs,4,not_sac,background
+inat_434434361,female_or_no_sacs,1,not_sac,"coverage=none; female plant with buds and pistils; box on stipule/axil bit"
+inat_434434361,female_or_no_sacs,2,not_sac,stem/stipule
+inat_434434361,female_or_no_sacs,3,not_sac,background sky/leaf
+inat_434434361,female_or_no_sacs,4,not_sac,leaf axil
+inat_432912978,unclear,1,not_sac,"coverage=none; ruderal plant, spiky bract tips look female (probably same plant as inat_432913009 which is female) but low-res; nodes have rounded clusters (seeds?) not clearly sacs"
+inat_432912978,unclear,2,unclear,out-of-focus green teardrop near bud; could be seeded calyx
+inat_432912978,unclear,3,not_sac,pole/stem
+inat_432912978,unclear,4,not_sac,leaf
+inat_432912978,unclear,5,not_sac,leaf
+inat_432912978,unclear,6,unclear,small node cluster
+inat_432912978,unclear,7,not_sac,leaf
+inat_432912978,unclear,8,not_sac,leaf
+inat_432912978,unclear,9,not_sac,leaf/dry background
+inat_432912978,unclear,10,unclear,small node cluster
+inat_432912978,unclear,11,unclear,small node cluster
+inat_432912978,unclear,12,unclear,"same object as box 2, larger"
+inat_432912978,unclear,13,unclear,small node cluster
+inat_432912978,unclear,14,not_sac,grass
+inat_432913009,female_or_no_sacs,1,not_sac,"coverage=none; female with pink/white pistils held in hand; box on leaf"
+inat_428325820,unclear,1,not_sac,"coverage=none; main raceme spiky, looks female; yellow round bud clusters on thin curly stalks at x 380-470 y 960-1090 may be a vine (tendrils) or possibly male cannabis flowers - cannot tell; box on leaf"
+inat_428325820,unclear,2,not_sac,leaf tip
+inat_428325820,unclear,3,not_sac,"green leafy bract, off target near yellow clusters"
+inat_428325820,unclear,4,not_sac,female-type bud
+inat_428325820,unclear,5,not_sac,background weeds
+inat_428325820,unclear,6,not_sac,female-type bud
+inat_428325820,unclear,7,not_sac,bud tip
+inat_428325820,unclear,8,not_sac,bud
+inat_428325820,unclear,9,not_sac,leaf
+inat_428325820,unclear,10,not_sac,female-type bud
+inat_428325820,unclear,11,not_sac,female-type bud
+inat_428325820,unclear,12,not_sac,bracts on main raceme
+inat_428325820,unclear,13,not_sac,bud/leaves

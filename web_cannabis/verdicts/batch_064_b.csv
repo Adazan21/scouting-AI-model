@@ -1,0 +1,125 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_736392879,unclear,,,coverage=none; in-focus content is leaves only; blurred yellow-green lumps behind the leaf at x 350-900 y 0-350 could be male flowers but too out of focus to tell
+inat_736325238,female_or_no_sacs,1,not_sac,"coverage=none; seeded female hemp, hairy calyxes holding seeds; box: seeded female calyx, hairy"
+inat_736325238,female_or_no_sacs,2,not_sac,"seeded female calyx, hairy"
+inat_736325238,female_or_no_sacs,3,not_sac,"seeded female calyx, hairy"
+inat_736325238,female_or_no_sacs,4,not_sac,"seeded female calyx, hairy"
+inat_736325238,female_or_no_sacs,5,not_sac,"seeded female calyx, hairy"
+inat_736325264,female_or_no_sacs,1,not_sac,"coverage=none; hemp field from a distance, seeded female tops, no sacs resolvable; box: leaf"
+inat_736325264,female_or_no_sacs,2,not_sac,leaf
+inat_736325264,female_or_no_sacs,3,not_sac,leaf
+inat_736325264,female_or_no_sacs,4,not_sac,dried curled remnant on dead stalk against sky
+inat_736325264,female_or_no_sacs,5,not_sac,female top leaves
+inat_736325264,female_or_no_sacs,6,not_sac,dried curled remnant on dead stalk
+inat_736325264,female_or_no_sacs,7,not_sac,foliage
+inat_736325264,female_or_no_sacs,8,not_sac,leaf
+inat_736325264,female_or_no_sacs,9,not_sac,leaf
+inat_736325264,female_or_no_sacs,10,not_sac,dried curled remnant on dead stalk
+inat_736147478,unclear,1,not_sac,coverage=none; all boxes on timestamp overlay digits; held shoot at x 850-950 y 780-900 looks like young hairy female bracts; blurred yellowish strings in background x 700-1150 y 80-450 may be male inflorescences but out of focus; box: timestamp overlay text
+inat_736147478,unclear,2,not_sac,timestamp overlay text
+inat_736147478,unclear,3,not_sac,timestamp overlay text
+inat_736147478,unclear,4,not_sac,timestamp overlay text
+inat_736147478,unclear,5,not_sac,timestamp overlay text
+inat_736147478,unclear,6,not_sac,timestamp overlay text
+inat_736147478,unclear,7,not_sac,timestamp overlay text
+inat_736147478,unclear,8,not_sac,timestamp overlay text
+inat_736147478,unclear,9,not_sac,timestamp overlay text
+inat_736147478,unclear,10,not_sac,timestamp overlay text
+inat_736147478,unclear,11,not_sac,timestamp overlay text
+inat_736147478,unclear,12,not_sac,timestamp overlay text
+inat_736147478,unclear,13,not_sac,timestamp overlay text
+inat_736147478,unclear,14,not_sac,timestamp overlay text
+inat_736147478,unclear,15,not_sac,timestamp overlay text
+inat_736147540,male_sacs_visible,1,not_sac,"coverage=none; missed: x 100-780 y 380-980 (~60 sacs, several small distant male panicles on the plants at left and centre); plant at right looks female; most boxes sit on timestamp overlay digits; box: timestamp overlay text"
+inat_736147540,male_sacs_visible,2,not_sac,timestamp overlay text
+inat_736147540,male_sacs_visible,3,not_sac,timestamp overlay text
+inat_736147540,male_sacs_visible,4,not_sac,other plant leaf
+inat_736147540,male_sacs_visible,5,not_sac,timestamp overlay text
+inat_736147540,male_sacs_visible,6,not_sac,timestamp overlay text
+inat_736147540,male_sacs_visible,7,not_sac,timestamp overlay text
+inat_736147540,male_sacs_visible,8,not_sac,timestamp overlay text
+inat_736147540,male_sacs_visible,9,not_sac,timestamp overlay text
+inat_736147540,male_sacs_visible,10,not_sac,timestamp overlay text
+inat_736147540,male_sacs_visible,11,not_sac,timestamp overlay text
+inat_736147540,male_sacs_visible,12,not_sac,other plant leaflets
+inat_736147540,male_sacs_visible,13,unclear,pale speck inside overlay digit
+inat_736147540,male_sacs_visible,14,not_sac,timestamp overlay text
+inat_736147540,male_sacs_visible,15,not_sac,timestamp overlay text
+inat_736147540,male_sacs_visible,16,not_sac,timestamp overlay text
+inat_736147540,male_sacs_visible,17,not_sac,timestamp overlay text
+inat_736147540,male_sacs_visible,18,not_sac,timestamp overlay text
+inat_736147540,male_sacs_visible,19,not_sac,timestamp overlay text
+inat_736147540,male_sacs_visible,20,not_sac,pale leaf highlight
+inat_736147540,male_sacs_visible,21,not_sac,timestamp overlay text
+inat_736147540,male_sacs_visible,22,not_sac,other plant leaf
+inat_736147540,male_sacs_visible,23,not_sac,other plant leaf
+inat_736147540,male_sacs_visible,24,not_sac,leaf at photo edge
+inat_736147540,male_sacs_visible,25,not_sac,stipule at node
+inat_736147540,male_sacs_visible,26,unclear,"tiny yellowish bits at a node, too small"
+inat_736147540,male_sacs_visible,27,not_sac,timestamp overlay text
+inat_736147540,male_sacs_visible,28,unclear,"tiny yellowish lump at node, blurred; possibly male buds"
+inat_736147540,male_sacs_visible,29,not_sac,leaf
+inat_736147540,male_sacs_visible,30,not_sac,timestamp overlay text
+inat_736147540,male_sacs_visible,31,not_sac,leaf
+inat_736147540,male_sacs_visible,32,not_sac,leaf
+inat_736147540,male_sacs_visible,33,not_sac,timestamp overlay text
+inat_736147540,male_sacs_visible,34,not_sac,other plant leaves
+inat_736147540,male_sacs_visible,35,unclear,"same spot as 28, blurred"
+inat_736147540,male_sacs_visible,36,not_sac,timestamp overlay text
+inat_736147540,male_sacs_visible,37,not_sac,other plant leaflets
+inat_736147540,male_sacs_visible,38,not_sac,other plant leaf under overlay text
+inat_736147540,male_sacs_visible,39,not_sac,timestamp overlay text
+inat_736023709,female_or_no_sacs,1,not_sac,"coverage=none; seeded female plant seen whole, more cannabis far at right with no sacs resolvable; box: leaf of grass or weed"
+inat_736023709,female_or_no_sacs,2,not_sac,leaf of grass or weed
+inat_736023709,female_or_no_sacs,3,not_sac,leaf of grass or weed
+inat_736023709,female_or_no_sacs,4,not_sac,leaf of grass or weed
+inat_736023709,female_or_no_sacs,5,not_sac,leaf of grass or weed
+inat_736023709,female_or_no_sacs,6,not_sac,leaf of grass or weed
+inat_736023709,female_or_no_sacs,7,not_sac,leaf of grass or weed
+inat_736023709,female_or_no_sacs,8,not_sac,leaf of grass or weed
+inat_736023709,female_or_no_sacs,9,not_sac,leaf against dark background
+inat_736023709,female_or_no_sacs,10,not_sac,leaf of grass or weed
+inat_736023709,female_or_no_sacs,11,not_sac,female bract
+inat_736023709,female_or_no_sacs,12,not_sac,leaf of grass or weed
+inat_736023709,female_or_no_sacs,13,not_sac,female bract
+inat_736023709,female_or_no_sacs,14,not_sac,leaf of grass or weed
+inat_736023709,female_or_no_sacs,15,not_sac,female bract
+inat_736023709,female_or_no_sacs,16,not_sac,background blob
+inat_736023709,female_or_no_sacs,17,not_sac,leaf of grass or weed
+inat_736023709,female_or_no_sacs,18,not_sac,female bract
+inat_736023709,female_or_no_sacs,19,not_sac,leaf of grass or weed
+inat_736023709,female_or_no_sacs,20,not_sac,background foliage
+inat_736023709,female_or_no_sacs,21,not_sac,leaf
+inat_736023709,female_or_no_sacs,22,not_sac,leaf of grass or weed
+inat_736023709,female_or_no_sacs,23,not_sac,leaf of grass or weed
+inat_736023709,female_or_no_sacs,24,not_sac,female bract
+inat_736023709,female_or_no_sacs,25,not_sac,female bract
+inat_736023709,female_or_no_sacs,26,not_sac,female bract
+inat_736023709,female_or_no_sacs,27,not_sac,leaf of grass or weed
+inat_735887319,female_or_no_sacs,1,not_sac,coverage=none; young female plant with white pistil tufts; boxes on ground weeds; box: weed leaf on ground
+inat_735887319,female_or_no_sacs,2,not_sac,weed leaf on ground
+inat_735887319,female_or_no_sacs,3,not_sac,weed leaf on ground
+inat_735887319,female_or_no_sacs,4,not_sac,weed leaf on ground
+inat_735887319,female_or_no_sacs,5,not_sac,weed leaf on ground
+inat_735887319,female_or_no_sacs,6,not_sac,weed leaf on ground
+inat_735858389,female_or_no_sacs,1,not_sac,coverage=none; seeded female plant; neighbouring pinkish spike is another species; box: female bract / sugar leaf
+inat_735858389,female_or_no_sacs,2,not_sac,female bract / sugar leaf
+inat_735858389,female_or_no_sacs,3,not_sac,female bract / sugar leaf
+inat_735858410,female_or_no_sacs,1,not_sac,coverage=none; seeded female plant; neighbouring pinkish spikes are another species; box: leaf tip
+inat_735858410,female_or_no_sacs,2,not_sac,female bract / sugar leaf
+inat_735858410,female_or_no_sacs,3,not_sac,leaf tip
+inat_735858410,female_or_no_sacs,4,not_sac,female bract / sugar leaf
+inat_735858410,female_or_no_sacs,5,not_sac,female bract / sugar leaf
+inat_735858410,female_or_no_sacs,6,not_sac,leaf tip
+inat_735858410,female_or_no_sacs,7,not_sac,female bract / sugar leaf
+inat_735858410,female_or_no_sacs,8,not_sac,node on other plant stem
+inat_735858410,female_or_no_sacs,9,not_sac,female bract / sugar leaf
+inat_735858410,female_or_no_sacs,10,not_sac,female bract / sugar leaf
+inat_735858410,female_or_no_sacs,11,not_sac,leaf of other plant
+inat_735837261,female_or_no_sacs,1,not_sac,coverage=none; female close-up with seeds and resin; box: out-of-focus background blob
+inat_735837261,female_or_no_sacs,2,not_sac,blurred stem in background
+inat_735837261,female_or_no_sacs,3,not_sac,out-of-focus background blob
+inat_735837261,female_or_no_sacs,4,not_sac,out-of-focus background blob
+inat_735837261,female_or_no_sacs,5,not_sac,leaf at photo edge
+inat_735837261,female_or_no_sacs,6,not_sac,out-of-focus background blob
+inat_735837261,female_or_no_sacs,7,not_sac,large box of blurred background

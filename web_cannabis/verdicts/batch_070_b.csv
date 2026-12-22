@@ -1,0 +1,176 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_731564766,male_sacs_visible,1,real_sac,"coverage=partial; open male flowers and sac bunches; missed: x 620-870 y 330-740 (~25 sacs); x 740-870 y 870-1060 (~8 sacs); x 640-860 y 1170-1360 (~10 sacs, blurred); x 520-680 y 860-980 (~2 open flowers); x 760-900 y 30-130 (~5 sacs, blurred); open male flower"
+inat_731564766,male_sacs_visible,2,real_sac,open male flower sepals
+inat_731564766,male_sacs_visible,3,real_sac,cluster
+inat_731564766,male_sacs_visible,4,unclear,blurred bud
+inat_731564766,male_sacs_visible,5,real_sac,
+inat_731564766,male_sacs_visible,6,unclear,tip of open flower sepal only
+inat_731564766,male_sacs_visible,7,real_sac,open male flower
+inat_731564766,male_sacs_visible,8,real_sac,cluster
+inat_731564766,male_sacs_visible,9,unclear,large box over blurred sac bunch and leaf
+inat_731564766,male_sacs_visible,10,real_sac,open male flower
+inat_731564766,male_sacs_visible,11,real_sac,open male flower
+inat_731564766,male_sacs_visible,12,real_sac,
+inat_731564766,male_sacs_visible,13,unclear,blurred
+inat_731564766,male_sacs_visible,14,real_sac,cluster
+inat_731564766,male_sacs_visible,15,real_sac,
+inat_731564766,male_sacs_visible,16,unclear,dark blurred area
+inat_731564766,male_sacs_visible,17,real_sac,cluster
+inat_731564766,male_sacs_visible,18,real_sac,
+inat_731564766,male_sacs_visible,19,real_sac,
+inat_731564766,male_sacs_visible,20,real_sac,cluster; large box
+inat_731564766,male_sacs_visible,21,real_sac,open male flower
+inat_731564766,male_sacs_visible,22,unclear,large blurred box
+inat_731564766,male_sacs_visible,23,real_sac,
+inat_731564766,male_sacs_visible,24,real_sac,cluster
+inat_731553445,female_or_no_sacs,1,not_sac,coverage=none; female top with white pistils; box is leaf serration at bottom edge
+inat_731553466,female_or_no_sacs,1,not_sac,"coverage=none; leafy flowering tops, same plant as inat_731553445 (female with pistils); box on blurred leaf"
+inat_731551046,unclear,1,not_sac,coverage=none; distant plant: in-focus clusters look female/seeded with brown hairs but tips too small/blurred to exclude sacs; leaf/stem or leafy flower tip
+inat_731551046,unclear,2,not_sac,stem/dried leaf
+inat_731551046,unclear,3,not_sac,leaf/stem or leafy flower tip
+inat_731551046,unclear,4,not_sac,leaf at bottom edge
+inat_731551046,unclear,5,not_sac,leaf/stem or leafy flower tip
+inat_731551046,unclear,6,not_sac,leaf/stem or leafy flower tip
+inat_731551046,unclear,7,not_sac,leaf/stem or leafy flower tip
+inat_731551046,unclear,8,not_sac,leaf/stem or leafy flower tip
+inat_731551046,unclear,9,not_sac,leaf/stem or leafy flower tip
+inat_731551046,unclear,10,not_sac,leaf/stem or leafy flower tip
+inat_731551046,unclear,11,not_sac,leaf/stem or leafy flower tip
+inat_731551046,unclear,12,not_sac,leaf/stem or leafy flower tip
+inat_731551046,unclear,13,not_sac,dark background at edge
+inat_731551046,unclear,14,not_sac,leaf/stem or leafy flower tip
+inat_731551046,unclear,15,not_sac,leaf/stem or leafy flower tip
+inat_731551046,unclear,16,not_sac,leaf/stem or leafy flower tip
+inat_731551046,unclear,17,not_sac,leaf/stem or leafy flower tip
+inat_731551046,unclear,18,not_sac,leaf/stem or leafy flower tip
+inat_731551082,female_or_no_sacs,1,not_sac,"coverage=none; seeded female clusters with brown hairs, no hanging sacs seen (moderate confidence); blurred leaf"
+inat_731551082,female_or_no_sacs,2,not_sac,light spot on stem
+inat_731551082,female_or_no_sacs,3,not_sac,stem/leaf at node
+inat_731551082,female_or_no_sacs,4,not_sac,leaf edge
+inat_731551082,female_or_no_sacs,5,not_sac,background leaves
+inat_731551082,female_or_no_sacs,6,not_sac,leaf tip
+inat_731551082,female_or_no_sacs,7,not_sac,blurred leaf at top edge
+inat_731551082,female_or_no_sacs,8,not_sac,leaf
+inat_731534071,female_or_no_sacs,1,not_sac,coverage=none; tall female plant with dense colas; box on grass
+inat_731534071,female_or_no_sacs,2,not_sac,grass/weeds
+inat_731528829,female_or_no_sacs,1,not_sac,"coverage=none; female plant, calyxes with white/orange pistils; leaf"
+inat_731528829,female_or_no_sacs,2,not_sac,hollow dried stem end in background
+inat_731528829,female_or_no_sacs,3,not_sac,female calyx with hairs
+inat_731528829,female_or_no_sacs,4,not_sac,out-of-focus calyx/seed in female bud
+inat_731528829,female_or_no_sacs,5,not_sac,background grass
+inat_731528829,female_or_no_sacs,6,not_sac,background
+inat_731528829,female_or_no_sacs,7,not_sac,leaf/bract
+inat_731528829,female_or_no_sacs,8,not_sac,leaf tip
+inat_731528829,female_or_no_sacs,9,not_sac,leaf at edge
+inat_731528829,female_or_no_sacs,10,not_sac,leaf
+inat_731528829,female_or_no_sacs,11,not_sac,out-of-focus calyx in female bud
+inat_731528829,female_or_no_sacs,12,not_sac,out-of-focus calyx in female bud
+inat_731528829,female_or_no_sacs,13,not_sac,leaf
+inat_731528829,female_or_no_sacs,14,not_sac,background
+inat_731512872,female_or_no_sacs,1,not_sac,coverage=none; female top with curled pistils; boxes in bokeh background or on leaves; blurred background vegetation
+inat_731512872,female_or_no_sacs,2,not_sac,blurred background vegetation
+inat_731512872,female_or_no_sacs,3,not_sac,blurred background vegetation
+inat_731512872,female_or_no_sacs,4,not_sac,blurred background vegetation
+inat_731512872,female_or_no_sacs,5,not_sac,blurred background vegetation
+inat_731512872,female_or_no_sacs,6,not_sac,blurred background vegetation
+inat_731512872,female_or_no_sacs,7,not_sac,blurred background vegetation
+inat_731512872,female_or_no_sacs,8,not_sac,blurred background vegetation
+inat_731512872,female_or_no_sacs,9,not_sac,blurred background vegetation
+inat_731512872,female_or_no_sacs,10,not_sac,blurred background vegetation
+inat_731512872,female_or_no_sacs,11,not_sac,cannabis leaf
+inat_731512872,female_or_no_sacs,12,not_sac,cannabis leaf
+inat_731512872,female_or_no_sacs,13,not_sac,blurred background vegetation
+inat_731512872,female_or_no_sacs,14,not_sac,blurred background vegetation
+inat_731512872,female_or_no_sacs,15,not_sac,blurred background vegetation
+inat_731512872,female_or_no_sacs,16,not_sac,blurred background vegetation
+inat_731512872,female_or_no_sacs,17,not_sac,blurred background vegetation
+inat_731512872,female_or_no_sacs,18,not_sac,cannabis leaf
+inat_731512872,female_or_no_sacs,19,not_sac,blurred background vegetation
+inat_731512872,female_or_no_sacs,20,not_sac,blurred background vegetation
+inat_731512872,female_or_no_sacs,21,not_sac,blurred background vegetation
+inat_731512872,female_or_no_sacs,22,not_sac,blurred background vegetation
+inat_731512872,female_or_no_sacs,23,not_sac,blurred background vegetation
+inat_731447652,female_or_no_sacs,1,not_sac,coverage=none; seeded female cannabis (same plant as inat_731447717) among dock and other weeds; oversharpened phone photo; other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,2,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,3,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,4,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,5,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,6,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,7,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,8,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,9,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,10,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,11,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,12,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,13,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,14,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,15,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,16,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,17,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,18,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,19,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,20,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,21,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,22,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,23,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,24,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,25,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,26,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,27,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,28,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,29,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,30,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,31,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,32,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,33,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,34,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,35,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,36,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,37,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,38,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,39,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,40,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,41,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,42,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,43,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,44,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,45,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447652,female_or_no_sacs,46,not_sac,other plant (dock seed clusters / clover-like leaves) or cannabis leaf
+inat_731447717,female_or_no_sacs,1,not_sac,coverage=none; female plant with seeded calyxes and white hairs; leaf/stem
+inat_731447717,female_or_no_sacs,2,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,3,not_sac,dark curled leaf
+inat_731447717,female_or_no_sacs,4,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,5,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,6,not_sac,swollen seeded female calyx
+inat_731447717,female_or_no_sacs,7,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,8,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,9,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,10,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,11,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,12,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,13,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,14,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,15,not_sac,female calyxes with hairs
+inat_731447717,female_or_no_sacs,16,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,17,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,18,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,19,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,20,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,21,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,22,not_sac,female calyx with white hairs
+inat_731447717,female_or_no_sacs,23,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,24,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,25,not_sac,female calyx
+inat_731447717,female_or_no_sacs,26,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,27,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,28,not_sac,swollen seeded female calyx
+inat_731447717,female_or_no_sacs,29,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,30,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,31,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,32,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,33,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,34,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,35,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,36,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,37,not_sac,leaf/stem
+inat_731447717,female_or_no_sacs,38,not_sac,leaf/stem

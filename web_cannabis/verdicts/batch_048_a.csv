@@ -1,0 +1,146 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_755419672,female_or_no_sacs,1,not_sac,coverage=none; female plant (pistils at top); box on grass/leaf
+inat_755419672,female_or_no_sacs,2,not_sac,background vegetation
+inat_755419672,female_or_no_sacs,3,not_sac,agrimony burr (other plant)
+inat_755419672,female_or_no_sacs,4,not_sac,background vegetation
+inat_755419672,female_or_no_sacs,5,not_sac,background vegetation
+inat_755419672,female_or_no_sacs,6,not_sac,agrimony burr (other plant)
+inat_755419672,female_or_no_sacs,7,not_sac,background vegetation
+inat_755419672,female_or_no_sacs,8,not_sac,agrimony burr (other plant)
+inat_755419672,female_or_no_sacs,9,not_sac,background vegetation
+inat_755419672,female_or_no_sacs,10,not_sac,agrimony burr (other plant)
+inat_755419672,female_or_no_sacs,11,not_sac,background vegetation
+inat_755419672,female_or_no_sacs,12,not_sac,agrimony burr (other plant)
+inat_755419672,female_or_no_sacs,13,not_sac,agrimony burr (other plant)
+inat_755419672,female_or_no_sacs,14,not_sac,background vegetation
+inat_755419672,female_or_no_sacs,15,not_sac,background vegetation
+inat_755419672,female_or_no_sacs,16,not_sac,agrimony burr (other plant)
+inat_755419672,female_or_no_sacs,17,not_sac,background vegetation
+inat_755419672,female_or_no_sacs,18,not_sac,background vegetation
+inat_755419672,female_or_no_sacs,19,not_sac,background vegetation
+inat_755419672,female_or_no_sacs,20,not_sac,agrimony burr (other plant)
+inat_755419672,female_or_no_sacs,21,not_sac,background vegetation
+inat_755398349,male_sacs_visible,1,real_sac,coverage=partial; cluster; missed: x 520-660 y 220-560 (~20 sacs); x 490-710 y 620-720 (~12 sacs); x 620-660 y 830-970 (~4 sacs); x 540-760 y 1270-1400 (~15 sacs)
+inat_755398349,male_sacs_visible,2,real_sac,cluster
+inat_755398349,male_sacs_visible,3,real_sac,cluster
+inat_755398349,male_sacs_visible,4,real_sac,cluster
+inat_755398349,male_sacs_visible,5,unclear,"between clusters, mostly stem/background"
+inat_755398349,male_sacs_visible,6,real_sac,cluster
+inat_755398349,male_sacs_visible,7,real_sac,cluster
+inat_755398349,male_sacs_visible,8,real_sac,cluster (loose bunch)
+inat_755398349,male_sacs_visible,9,real_sac,
+inat_755398349,male_sacs_visible,10,real_sac,cluster
+inat_755398349,male_sacs_visible,11,real_sac,
+inat_755398349,male_sacs_visible,12,real_sac,cluster
+inat_755398349,male_sacs_visible,13,real_sac,
+inat_755398349,male_sacs_visible,14,unclear,"too large, spans two clusters and stem"
+inat_755398381,male_sacs_visible,1,real_sac,coverage=partial; cluster; missed: x 520-670 y 200-330 (~8 sacs); x 520-660 y 450-540 (~8 sacs); x 640-720 y 820-870 (~2 sacs); x 600-800 y 1260-1380 (~15 sacs)
+inat_755398381,male_sacs_visible,2,real_sac,cluster
+inat_755398381,male_sacs_visible,3,real_sac,cluster
+inat_755398381,male_sacs_visible,4,real_sac,cluster
+inat_755398381,male_sacs_visible,5,real_sac,cluster
+inat_755398381,male_sacs_visible,6,real_sac,cluster of young buds at tip
+inat_755398381,male_sacs_visible,7,real_sac,cluster
+inat_755398381,male_sacs_visible,8,real_sac,
+inat_755398381,male_sacs_visible,9,unclear,"loose, much background"
+inat_755398381,male_sacs_visible,10,real_sac,
+inat_755398381,male_sacs_visible,11,real_sac,
+inat_755398381,male_sacs_visible,12,unclear,"loose bunch, much background"
+inat_755398381,male_sacs_visible,13,real_sac,cluster
+inat_755380859,female_or_no_sacs,1,not_sac,coverage=none; seeded female plant (mottled seeds in bracts); yellow leaf fragment
+inat_755380859,female_or_no_sacs,2,not_sac,grass/leaf background
+inat_755380859,female_or_no_sacs,3,not_sac,grass/leaf background
+inat_755380859,female_or_no_sacs,4,not_sac,grass/leaf background
+inat_755380859,female_or_no_sacs,5,not_sac,grass/leaf background
+inat_755380859,female_or_no_sacs,6,not_sac,grass/leaf background
+inat_755380859,female_or_no_sacs,7,not_sac,yellow leaf fragment
+inat_755380859,female_or_no_sacs,8,not_sac,grass/leaf background
+inat_755380859,female_or_no_sacs,9,not_sac,yellow leaf fragment
+inat_755380859,female_or_no_sacs,10,not_sac,grass/leaf background
+inat_755380859,female_or_no_sacs,11,not_sac,grass/leaf background
+inat_755380859,female_or_no_sacs,12,not_sac,grass/leaf background
+inat_755380859,female_or_no_sacs,13,not_sac,grass/leaf background
+inat_755380859,female_or_no_sacs,14,not_sac,grass/leaf background
+inat_755380859,female_or_no_sacs,15,not_sac,grass/leaf background
+inat_755380859,female_or_no_sacs,16,not_sac,grass/leaf background
+inat_755380859,female_or_no_sacs,17,not_sac,grass/leaf background
+inat_755380859,female_or_no_sacs,18,not_sac,grass/leaf background
+inat_755380859,female_or_no_sacs,19,not_sac,grass/leaf background
+inat_755380859,female_or_no_sacs,20,not_sac,grass/leaf background
+inat_755380859,female_or_no_sacs,21,not_sac,grass/leaf background
+inat_755378030,female_or_no_sacs,1,not_sac,"coverage=none; dense female colas, no hanging sacs; leaf/sky gap"
+inat_755378030,female_or_no_sacs,2,not_sac,leaf/background
+inat_755378030,female_or_no_sacs,3,not_sac,leaf/background
+inat_755378030,female_or_no_sacs,4,not_sac,leaf/background
+inat_755378030,female_or_no_sacs,5,not_sac,leaf/background
+inat_755360657,female_or_no_sacs,1,not_sac,"coverage=none; seeded female (stalkless swollen calyxes with seeds, dried pistils); female bud"
+inat_755360657,female_or_no_sacs,2,not_sac,seeded female calyx cluster
+inat_755360657,female_or_no_sacs,3,not_sac,yellow leaf
+inat_755360657,female_or_no_sacs,4,not_sac,leaf/female bud area
+inat_755360657,female_or_no_sacs,5,not_sac,seeded female calyx cluster
+inat_755360657,female_or_no_sacs,6,not_sac,leaf/female bud area
+inat_755360657,female_or_no_sacs,7,not_sac,leaf/stem
+inat_755360657,female_or_no_sacs,8,not_sac,leaf/female bud area
+inat_755360657,female_or_no_sacs,9,not_sac,leaf/female bud area
+inat_755360657,female_or_no_sacs,10,not_sac,leaf/female bud area
+inat_755360657,female_or_no_sacs,11,not_sac,other plant leaf
+inat_755360657,female_or_no_sacs,12,not_sac,leaf/female bud area
+inat_755360657,female_or_no_sacs,13,not_sac,leaf/female bud area
+inat_755360657,female_or_no_sacs,14,not_sac,leaf/female bud area
+inat_755360657,female_or_no_sacs,15,not_sac,leaf/female bud area
+inat_755374159,female_or_no_sacs,1,not_sac,coverage=none; small female plant (brown pistils at bracts); gravel
+inat_755374159,female_or_no_sacs,2,not_sac,gravel
+inat_755374159,female_or_no_sacs,3,not_sac,gravel
+inat_755374159,female_or_no_sacs,4,not_sac,gravel
+inat_755374159,female_or_no_sacs,5,not_sac,gravel
+inat_755374159,female_or_no_sacs,6,not_sac,gravel
+inat_755374159,female_or_no_sacs,7,not_sac,gravel
+inat_755374159,female_or_no_sacs,8,not_sac,gravel
+inat_755374159,female_or_no_sacs,9,not_sac,gravel
+inat_755374159,female_or_no_sacs,10,not_sac,gravel
+inat_755374159,female_or_no_sacs,11,not_sac,gravel
+inat_755374159,female_or_no_sacs,12,not_sac,gravel
+inat_755374159,female_or_no_sacs,13,not_sac,gravel
+inat_755374159,female_or_no_sacs,14,not_sac,gravel
+inat_755374159,female_or_no_sacs,15,not_sac,gravel
+inat_755374159,female_or_no_sacs,16,not_sac,gravel
+inat_755374159,female_or_no_sacs,17,not_sac,gravel
+inat_755374159,female_or_no_sacs,18,not_sac,damaged leaf
+inat_755374159,female_or_no_sacs,19,not_sac,gravel
+inat_755374159,female_or_no_sacs,20,not_sac,gravel
+inat_755350695,male_sacs_visible,1,real_sac,coverage=most; closed sac; missed: x 770-900 y 640-720 (~8 sacs/flowers); x 760-880 y 190-280 (~4 open flowers)
+inat_755350695,male_sacs_visible,2,real_sac,
+inat_755350695,male_sacs_visible,3,real_sac,opening flower
+inat_755350695,male_sacs_visible,4,real_sac,open flower
+inat_755350695,male_sacs_visible,5,real_sac,cluster
+inat_755350695,male_sacs_visible,6,unclear,part of open flower sepal
+inat_755350695,male_sacs_visible,7,unclear,mass of open flower parts
+inat_755350695,male_sacs_visible,8,real_sac,open flower
+inat_755350695,male_sacs_visible,9,real_sac,dangling anther of open flower
+inat_755350695,male_sacs_visible,10,unclear,"blurry, mostly background"
+inat_755350695,male_sacs_visible,11,unclear,sepal fragments
+inat_755350695,male_sacs_visible,12,unclear,sepal fragments
+inat_755350695,male_sacs_visible,13,not_sac,"off target, sepal/leaf"
+inat_755350695,male_sacs_visible,14,real_sac,open flower
+inat_755350695,male_sacs_visible,15,not_sac,background leaves
+inat_755350695,male_sacs_visible,16,unclear,mostly background below anther
+inat_755350695,male_sacs_visible,17,not_sac,background leaves
+inat_755350695,male_sacs_visible,18,unclear,between flowers
+inat_755350695,male_sacs_visible,19,real_sac,small closed sac
+inat_755350695,male_sacs_visible,20,unclear,partial bud at edge
+inat_755350695,male_sacs_visible,21,unclear,"pale sepal, boundary uncertain"
+inat_755350695,male_sacs_visible,22,real_sac,
+inat_755350695,male_sacs_visible,23,unclear,sepal bits
+inat_755350695,male_sacs_visible,24,real_sac,
+inat_755350695,male_sacs_visible,25,unclear,between flowers
+inat_755350695,male_sacs_visible,26,unclear,sepal bits
+inat_755350695,male_sacs_visible,27,real_sac,cluster of small buds
+inat_755350695,male_sacs_visible,28,unclear,blurry bud
+inat_755350695,male_sacs_visible,29,unclear,blurry anther
+inat_755350695,male_sacs_visible,30,real_sac,cluster
+inat_755350695,male_sacs_visible,31,unclear,blurry
+inat_755350698,male_sacs_visible,,,"coverage=none; ridged round male buds in bunches, unopened; missed: x 600-980 y 330-700 (~40 sacs); x 620-800 y 260-330 (~8 sacs); x 420-500 y 200-340 (~10 sacs); x 60-150 y 100-240 (~10 sacs)"
+inat_755336479,unclear,1,not_sac,coverage=none; plant flowers too small/blurred to tell sex; box on grass
+inat_755336479,unclear,2,not_sac,grass stem
+inat_755336479,unclear,3,not_sac,grass stem node
+inat_755336479,unclear,4,not_sac,small white flowers of other plant

@@ -1,0 +1,155 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_768508514,female_or_no_sacs,1,not_sac,"coverage=none; vegetative plants seen from above, no flowers visible; box1: leaf/shoot"
+inat_768508514,female_or_no_sacs,2,not_sac,shoot tip
+inat_768508514,female_or_no_sacs,3,not_sac,leaves
+inat_768508514,female_or_no_sacs,4,not_sac,shoot tip
+inat_768508514,female_or_no_sacs,5,not_sac,leaf
+inat_768508542,female_or_no_sacs,1,not_sac,"coverage=none; foliage and stems only, no sacs seen; box1: yellow leaf"
+inat_768508542,female_or_no_sacs,2,not_sac,yellow leaf patch
+inat_768508542,female_or_no_sacs,3,not_sac,yellow leaf patch
+inat_768508542,female_or_no_sacs,4,not_sac,leaf
+inat_768508542,female_or_no_sacs,5,not_sac,stem/dead leaf
+inat_768508542,female_or_no_sacs,6,not_sac,soil debris at edge
+inat_768508542,female_or_no_sacs,7,not_sac,dead leaf
+inat_768508542,female_or_no_sacs,8,not_sac,leaf
+inat_768508542,female_or_no_sacs,9,not_sac,leaf patch
+inat_768473717,female_or_no_sacs,1,not_sac,"coverage=none; young vegetative plant, no flowers; box1: leaf in shade"
+inat_768473717,female_or_no_sacs,2,not_sac,grass
+inat_768473717,female_or_no_sacs,3,not_sac,grass
+inat_768473717,female_or_no_sacs,4,not_sac,stem node/stipule
+inat_768473717,female_or_no_sacs,5,not_sac,grass/debris
+inat_768473717,female_or_no_sacs,6,not_sac,shoot tip
+inat_768473717,female_or_no_sacs,7,not_sac,leaf in shade
+inat_768473717,female_or_no_sacs,8,not_sac,grass
+inat_768473717,female_or_no_sacs,9,not_sac,grass
+inat_768473717,female_or_no_sacs,10,not_sac,leaf
+inat_768473717,female_or_no_sacs,11,not_sac,grass/debris
+inat_768473743,female_or_no_sacs,1,not_sac,"coverage=none; vegetative plant from above, no flowers; box1: litter"
+inat_768473743,female_or_no_sacs,2,not_sac,paper/grass
+inat_768473743,female_or_no_sacs,3,not_sac,dry grass
+inat_768473743,female_or_no_sacs,4,not_sac,leaf/stem
+inat_768473743,female_or_no_sacs,5,not_sac,grass
+inat_768473743,female_or_no_sacs,6,not_sac,paper/leaf
+inat_768473743,female_or_no_sacs,7,not_sac,leaf
+inat_768473743,female_or_no_sacs,8,not_sac,grass
+inat_768473743,female_or_no_sacs,9,not_sac,leaf serration
+inat_768472147,male_sacs_visible,1,real_sac,"coverage=partial; stand of flowering male hemp, hundreds of sacs unboxed; missed: x 550-800 y 350-950 (~150 sacs, central spikes); x 950-1630 y 30-750 (~300 sacs, right plants against sky and foliage); x 230-650 y 780-1210 (~120 sacs, lower left); x 780-880 y 1040-1160 (~20 sacs)"
+inat_768472147,male_sacs_visible,2,not_sac,leaf
+inat_768472147,male_sacs_visible,3,real_sac,
+inat_768472147,male_sacs_visible,4,real_sac,
+inat_768472147,male_sacs_visible,5,real_sac,
+inat_768472147,male_sacs_visible,6,real_sac,
+inat_768472147,male_sacs_visible,7,real_sac,
+inat_768472147,male_sacs_visible,8,real_sac,
+inat_768472147,male_sacs_visible,9,real_sac,
+inat_768472147,male_sacs_visible,10,real_sac,
+inat_768472147,male_sacs_visible,11,unclear,"shoot tip against sky, cannot tell buds from leaf bases"
+inat_768472147,male_sacs_visible,12,real_sac,
+inat_768472147,male_sacs_visible,13,not_sac,leaf
+inat_768472147,male_sacs_visible,14,not_sac,leaf in shade
+inat_768472147,male_sacs_visible,15,real_sac,
+inat_768472147,male_sacs_visible,16,not_sac,leaf against sky
+inat_768472147,male_sacs_visible,17,not_sac,leaf/stem against sky
+inat_768472147,male_sacs_visible,18,not_sac,leaf
+inat_768472147,male_sacs_visible,19,not_sac,leaf
+inat_768472147,male_sacs_visible,20,unclear,shoot tip against sky
+inat_768472147,male_sacs_visible,21,real_sac,
+inat_768472147,male_sacs_visible,22,not_sac,leaf
+inat_768472147,male_sacs_visible,23,real_sac,
+inat_768472147,male_sacs_visible,24,real_sac,cluster
+inat_768472147,male_sacs_visible,25,real_sac,"cluster, small distant sacs"
+inat_768472147,male_sacs_visible,26,real_sac,"cluster, small"
+inat_768472147,male_sacs_visible,27,real_sac,cluster
+inat_768472147,male_sacs_visible,28,not_sac,leafy shoot
+inat_768472147,male_sacs_visible,29,real_sac,
+inat_768472147,male_sacs_visible,30,real_sac,overlaps boxes 6/10
+inat_768472147,male_sacs_visible,31,real_sac,
+inat_768472147,male_sacs_visible,32,not_sac,leaf
+inat_768472147,male_sacs_visible,33,real_sac,cluster
+inat_768472147,male_sacs_visible,34,not_sac,leaf
+inat_768472147,male_sacs_visible,35,real_sac,
+inat_768472147,male_sacs_visible,36,real_sac,in shade
+inat_768472147,male_sacs_visible,37,unclear,shoot tip against sky
+inat_768472147,male_sacs_visible,38,real_sac,
+inat_768472147,male_sacs_visible,39,not_sac,leaf bases on stem
+inat_768472147,male_sacs_visible,40,not_sac,leaf bases
+inat_768472147,male_sacs_visible,41,real_sac,
+inat_768472147,male_sacs_visible,42,unclear,dark
+inat_768472147,male_sacs_visible,43,not_sac,leaf
+inat_768472147,male_sacs_visible,44,real_sac,"blurred, box a little loose"
+inat_768472147,male_sacs_visible,45,unclear,"dark, blurred"
+inat_768472147,male_sacs_visible,46,unclear,shoot tip against sky
+inat_768472147,male_sacs_visible,47,unclear,at image edge
+inat_768472147,male_sacs_visible,48,real_sac,in shade
+inat_768472147,male_sacs_visible,49,unclear,"box spans a whole spike tip with ~10 tiny sacs, too coarse"
+inat_768472147,male_sacs_visible,50,not_sac,leaf
+inat_768472147,male_sacs_visible,51,real_sac,"cluster, tiny distant sacs"
+inat_768472147,male_sacs_visible,52,unclear,at image edge
+inat_768472147,male_sacs_visible,53,real_sac,cluster
+inat_768453470,female_or_no_sacs,,,"coverage=none; young plant, shoot tips show white pistils only"
+inat_768453464,female_or_no_sacs,1,not_sac,"coverage=none; vegetative cannabis, boxes mostly on neighbouring clover/alfalfa; box1: other plant at edge"
+inat_768453464,female_or_no_sacs,2,not_sac,other plant
+inat_768453464,female_or_no_sacs,3,not_sac,bud of other plant
+inat_768453464,female_or_no_sacs,4,not_sac,bud of other plant
+inat_768453464,female_or_no_sacs,5,not_sac,flower head of other plant
+inat_768453464,female_or_no_sacs,6,not_sac,other plant
+inat_768453464,female_or_no_sacs,7,not_sac,yellow flower of other plant
+inat_768453464,female_or_no_sacs,8,not_sac,blurred grass
+inat_768453464,female_or_no_sacs,9,not_sac,blurred grass
+inat_768453464,female_or_no_sacs,10,not_sac,flower of other plant
+inat_768453464,female_or_no_sacs,11,not_sac,stem node/stipules
+inat_768453464,female_or_no_sacs,12,not_sac,other plant
+inat_768276773,female_or_no_sacs,1,not_sac,"coverage=none; female flowering branch, pointed bracts with white pistils; box1: leaf stalk"
+inat_768276773,female_or_no_sacs,2,not_sac,female flowers
+inat_768276773,female_or_no_sacs,3,not_sac,female calyx with white hairs
+inat_768276773,female_or_no_sacs,4,not_sac,stem
+inat_768276773,female_or_no_sacs,5,not_sac,female flowers
+inat_768337553,female_or_no_sacs,1,not_sac,"coverage=none; vegetative cannabis bed under sunflowers, no flowers; box1: sunflower leaf / wire mesh"
+inat_768337553,female_or_no_sacs,2,not_sac,sunflower leaf / wire mesh
+inat_768337553,female_or_no_sacs,3,not_sac,sunflower leaf
+inat_768337553,female_or_no_sacs,4,not_sac,sunflower leaf / wire mesh
+inat_768337553,female_or_no_sacs,5,not_sac,sunflower leaf / wire mesh
+inat_768337553,female_or_no_sacs,6,not_sac,sunflower leaf / wire mesh
+inat_768337553,female_or_no_sacs,7,not_sac,sunflower leaf / wire mesh
+inat_768337553,female_or_no_sacs,8,not_sac,cannabis leaf/shoot
+inat_768337553,female_or_no_sacs,9,not_sac,leaf litter
+inat_768337553,female_or_no_sacs,10,not_sac,sunflower leaf / wire mesh
+inat_768337553,female_or_no_sacs,11,not_sac,sunflower leaf / wire mesh
+inat_768337553,female_or_no_sacs,12,not_sac,leaf base
+inat_768337553,female_or_no_sacs,13,not_sac,leaf/shoot
+inat_768337553,female_or_no_sacs,14,not_sac,sunflower leaf
+inat_768337553,female_or_no_sacs,15,not_sac,sunflower leaf / wire mesh
+inat_768337553,female_or_no_sacs,16,not_sac,sunflower leaf / wire mesh
+inat_768337553,female_or_no_sacs,17,not_sac,sunflower leaf / wire mesh
+inat_768337553,female_or_no_sacs,18,not_sac,sunflower leaf
+inat_768337553,female_or_no_sacs,19,not_sac,sunflower leaf
+inat_768337553,female_or_no_sacs,20,not_sac,sunflower leaf / wire mesh
+inat_768337553,female_or_no_sacs,21,not_sac,shoot tip
+inat_768337553,female_or_no_sacs,22,not_sac,sunflower leaf / wire mesh
+inat_768337553,female_or_no_sacs,23,not_sac,sunflower leaf / wire mesh
+inat_768337553,female_or_no_sacs,24,not_sac,sunflower leaf
+inat_768337553,female_or_no_sacs,25,not_sac,sunflower leaf / wire mesh
+inat_768337553,female_or_no_sacs,26,not_sac,sunflower leaf / wire mesh
+inat_768337553,female_or_no_sacs,27,not_sac,wire mesh
+inat_768337553,female_or_no_sacs,28,not_sac,sunflower leaf / wire mesh
+inat_768337553,female_or_no_sacs,29,not_sac,cable tie/mesh
+inat_768337553,female_or_no_sacs,30,not_sac,shoot tip
+inat_768337553,female_or_no_sacs,31,not_sac,debris
+inat_768309819,male_sacs_visible,1,not_sac,"coverage=none; mixed stand of nettle, female hemp and male hemp; male panicles with reddish sacs/open flowers are small and many out of focus; missed: x 655-720 y 625-900 (~60 sacs, sharpest male panicle); x 780-875 y 690-900 (~50 sacs, blurred); x 30-330 y 650-1000 (~80 sacs, blurred foreground); x 270-430 y 30-420 (~100 sacs, blurred background panicles); x 530-580 y 130-330 (~30, blurred); x 880-960 y 250-700 (~60, blurred); box1: leaf"
+inat_768309819,male_sacs_visible,2,not_sac,"female hemp spike, blurred"
+inat_768309819,male_sacs_visible,3,not_sac,female hemp top
+inat_768309819,male_sacs_visible,4,unclear,small yellowish blob at edge
+inat_768309819,male_sacs_visible,5,not_sac,leaves
+inat_768309819,male_sacs_visible,6,not_sac,brown stems
+inat_768309819,male_sacs_visible,7,unclear,"blurred, in out-of-focus male panicle"
+inat_768309819,male_sacs_visible,8,not_sac,"female hemp spike, blurred"
+inat_768309819,male_sacs_visible,9,not_sac,female hemp top
+inat_768309819,male_sacs_visible,10,not_sac,nettle node
+inat_768309819,male_sacs_visible,11,unclear,"blurred, in out-of-focus male panicle"
+inat_768309819,male_sacs_visible,12,not_sac,leafy shoot
+inat_768309819,male_sacs_visible,13,not_sac,leaves
+inat_768309819,male_sacs_visible,14,not_sac,nettle/leaf
+inat_768309819,male_sacs_visible,15,not_sac,dark foliage
+inat_768309819,male_sacs_visible,16,not_sac,nettle inflorescence
+inat_768309819,male_sacs_visible,17,not_sac,"female hemp spike, blurred"
+inat_768309819,male_sacs_visible,18,unclear,blurred green bud

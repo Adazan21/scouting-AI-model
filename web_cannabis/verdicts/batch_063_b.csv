@@ -1,0 +1,109 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_737011436,unclear,1,not_sac,"coverage=none; main plant is female (purple/white pistils); blurred second cannabis plant at left edge x 0-150 y 150-400 has round yellow-green lumps that could be seeded calyxes or male buds, cannot tell; other plant seed head (mugwort-like), background"
+inat_737011436,unclear,2,not_sac,"other plant seed head, background"
+inat_737011436,unclear,3,not_sac,stipule / leaf axil
+inat_737011436,unclear,4,not_sac,stipule / leaf axil
+inat_737011436,unclear,5,not_sac,female flower tuft
+inat_737011436,unclear,6,not_sac,blurred background plant
+inat_737005157,female_or_no_sacs,1,not_sac,coverage=none; female plant with pink pistils; leaf tip
+inat_737005157,female_or_no_sacs,2,not_sac,leaf / stem
+inat_737005175,female_or_no_sacs,1,not_sac,coverage=none; female inflorescence with pink-white pistils; left background too blurred to judge; pale bract / petiole base in female bud
+inat_737005175,female_or_no_sacs,2,not_sac,pale bract / petiole base in female bud
+inat_737005175,female_or_no_sacs,3,not_sac,other plant
+inat_737000839,female_or_no_sacs,1,not_sac,"coverage=none; seeded female plant (grey seeds in calyxes), no male sacs seen; seeded female calyx"
+inat_737000839,female_or_no_sacs,2,not_sac,background litter / other plant
+inat_737000839,female_or_no_sacs,3,not_sac,background litter / other plant
+inat_737000839,female_or_no_sacs,4,not_sac,seeded female calyxes
+inat_737000839,female_or_no_sacs,5,not_sac,background litter / other plant
+inat_737000839,female_or_no_sacs,6,not_sac,seeded female calyx
+inat_737000839,female_or_no_sacs,7,not_sac,background litter / other plant
+inat_737000839,female_or_no_sacs,8,not_sac,background litter / other plant
+inat_737000839,female_or_no_sacs,9,not_sac,leaf bud
+inat_737000839,female_or_no_sacs,10,not_sac,background litter / other plant
+inat_737000839,female_or_no_sacs,11,not_sac,yellow leaf
+inat_737000839,female_or_no_sacs,12,not_sac,background litter / other plant
+inat_737000839,female_or_no_sacs,13,not_sac,background litter / other plant
+inat_737000839,female_or_no_sacs,14,not_sac,seed / seeded calyx
+inat_736991587,female_or_no_sacs,1,not_sac,coverage=none; female bud with purple calyxes; leaf serrations
+inat_736991587,female_or_no_sacs,2,not_sac,leaf serrations
+inat_736991587,female_or_no_sacs,3,not_sac,leaf tip
+inat_736991587,female_or_no_sacs,4,not_sac,dry seed head of other plant
+inat_736991587,female_or_no_sacs,5,not_sac,leaf serrations
+inat_736991587,female_or_no_sacs,6,not_sac,blurred background
+inat_736991587,female_or_no_sacs,7,not_sac,blurred background
+inat_736991587,female_or_no_sacs,8,not_sac,leaf serrations
+inat_736991669,female_or_no_sacs,1,not_sac,coverage=none; female bud with purple calyxes; blurred background
+inat_736991669,female_or_no_sacs,2,not_sac,leaf serrations
+inat_736991669,female_or_no_sacs,3,not_sac,blurred background
+inat_736991669,female_or_no_sacs,4,not_sac,leaf tip
+inat_736991669,female_or_no_sacs,5,not_sac,blurred grass
+inat_736991669,female_or_no_sacs,6,not_sac,blurred background
+inat_736991669,female_or_no_sacs,7,not_sac,blurred background
+inat_736908483,female_or_no_sacs,1,not_sac,"coverage=none; seeded female plant: swollen stalkless calyxes with dried stigmas, no male sacs seen; swollen seeded female calyx"
+inat_736908483,female_or_no_sacs,2,not_sac,female calyx
+inat_736908483,female_or_no_sacs,3,not_sac,female calyx
+inat_736908483,female_or_no_sacs,4,not_sac,dry curled leaf
+inat_736908483,female_or_no_sacs,5,not_sac,swollen seeded female calyx
+inat_736908483,female_or_no_sacs,6,not_sac,dry curled leaf
+inat_736908483,female_or_no_sacs,7,not_sac,female calyx
+inat_736908483,female_or_no_sacs,8,not_sac,female bud tip
+inat_736878885,female_or_no_sacs,1,not_sac,"coverage=none; vegetative plant, leaves only; stem node / grass stalk"
+inat_736725261,male_sacs_visible,1,not_sac,coverage=most; mostly vegetative plant with one clear early male sac (box 9); no other clear sacs found; leaf axil / stipule / leaf
+inat_736725261,male_sacs_visible,2,not_sac,leaf axil / stipule / leaf
+inat_736725261,male_sacs_visible,3,not_sac,leaf axil by hand
+inat_736725261,male_sacs_visible,4,not_sac,curved petiole base
+inat_736725261,male_sacs_visible,5,not_sac,leaf axil / stipule / leaf
+inat_736725261,male_sacs_visible,6,not_sac,leaf axil / stipule / leaf
+inat_736725261,male_sacs_visible,7,unclear,"small oval at node, possible sac, too small"
+inat_736725261,male_sacs_visible,8,not_sac,leaf axil / stipule / leaf
+inat_736725261,male_sacs_visible,9,real_sac,single striped oval sac on short stalk at node
+inat_736725261,male_sacs_visible,10,not_sac,leaf axil / stipule / leaf
+inat_736725261,male_sacs_visible,11,unclear,"pale oval at node, too blurred"
+inat_736725261,male_sacs_visible,12,not_sac,leaf axil / stipule / leaf
+inat_736725261,male_sacs_visible,13,not_sac,petiole base
+inat_736725261,male_sacs_visible,14,not_sac,leaf axil / stipule / leaf
+inat_736725261,male_sacs_visible,15,not_sac,leaf axil / stipule / leaf
+inat_736725261,male_sacs_visible,16,not_sac,leaf axil / stipule / leaf
+inat_736725261,male_sacs_visible,17,not_sac,leaf axil / stipule / leaf
+inat_736725261,male_sacs_visible,18,not_sac,leaf axil / stipule / leaf
+inat_736725261,male_sacs_visible,19,not_sac,leaf axil / stipule / leaf
+inat_736725261,male_sacs_visible,20,not_sac,leaf
+inat_736725261,male_sacs_visible,21,not_sac,leaf axil / stipule / leaf
+inat_736725261,male_sacs_visible,22,not_sac,leaf axil / stipule / leaf
+inat_736725261,male_sacs_visible,23,not_sac,leaves
+inat_736725261,male_sacs_visible,24,not_sac,stipules on background plant
+inat_736725261,male_sacs_visible,25,not_sac,leaf axil / stipule / leaf
+inat_736725261,male_sacs_visible,26,not_sac,leaf axil / stipule / leaf
+inat_736725261,male_sacs_visible,27,not_sac,leaf axil / stipule / leaf
+inat_736725261,male_sacs_visible,28,not_sac,blurred shoot
+inat_736725336,unclear,1,not_sac,coverage=none; vegetative-looking plant; a few possible early male preflowers at nodes (boxes 3 and 16/30) but none clear enough to confirm; leaf shadow on hand
+inat_736725336,unclear,2,unclear,"small oval against sky, possible bud"
+inat_736725336,unclear,3,unclear,"smooth oval at node, possible male preflower"
+inat_736725336,unclear,4,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,5,not_sac,leaflet against hand
+inat_736725336,unclear,6,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,7,not_sac,small young leaf
+inat_736725336,unclear,8,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,9,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,10,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,11,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,12,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,13,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,14,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,15,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,16,unclear,"round bud at node, possible male preflower, blurred"
+inat_736725336,unclear,17,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,18,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,19,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,20,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,21,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,22,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,23,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,24,unclear,"pale bud at shoot tip, too blurred"
+inat_736725336,unclear,25,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,26,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,27,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,28,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,29,not_sac,leaf / stipule / gap between leaves
+inat_736725336,unclear,30,unclear,"two round buds at node, possible male preflowers, blurred"
+inat_736725336,unclear,31,unclear,"pale curved object, too blurred"

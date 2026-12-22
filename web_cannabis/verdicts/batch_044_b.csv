@@ -1,0 +1,46 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_761949408,female_or_no_sacs,1,not_sac,"coverage=none; vegetative young plant on soil; box on emoji sticker overlay"
+inat_761949408,female_or_no_sacs,2,not_sac,emoji sticker overlay
+inat_761949408,female_or_no_sacs,3,not_sac,emoji sticker overlay
+inat_761949408,female_or_no_sacs,4,not_sac,soil/debris
+inat_761949408,female_or_no_sacs,5,not_sac,pebble
+inat_761949408,female_or_no_sacs,6,not_sac,pebble
+inat_761892523,female_or_no_sacs,1,not_sac,"coverage=none; vegetative plant among grass; box on leaf litter"
+inat_761892523,female_or_no_sacs,2,not_sac,debris at photo edge
+inat_761892523,female_or_no_sacs,3,not_sac,dead leaf/background
+inat_761892523,female_or_no_sacs,4,not_sac,debris/seed husk on soil
+inat_761649992,unclear,1,unclear,"coverage=none; sprawling wild hemp with small pale bud clusters at shoot tips (e.g. review x 1050-1200 y 150-330, x 1300-1600 y 300-360); could be male buds but heavy compression/blur prevents telling male from female; no confirmed sacs"
+inat_761649992,unclear,2,unclear,node with small bud; too blurry
+inat_761649992,unclear,3,not_sac,leaf with white debris
+inat_761649992,unclear,4,unclear,small bud behind leaf; too blurry
+inat_761649992,unclear,5,not_sac,stem node
+inat_761649992,unclear,6,unclear,blurry blob in shadow
+inat_761649992,unclear,7,unclear,within pale bud cluster; cannot resolve individual sacs
+inat_761649992,unclear,8,not_sac,leaf base
+inat_761649992,unclear,9,not_sac,leaf at photo edge
+inat_761649992,unclear,10,not_sac,leaf at photo edge
+inat_761650017,unclear,1,unclear,"coverage=none; same plant/observation as inat_761649992; pale round bud cluster behind leaf near boxes 1/9 may be male buds but image too soft to confirm; no confirmed sacs"
+inat_761650017,unclear,2,not_sac,leaf/stem in litter
+inat_761650017,unclear,3,not_sac,leaf junction
+inat_761650017,unclear,4,unclear,small pale bud at node; too blurry
+inat_761650017,unclear,5,unclear,growth tip/bud cluster; too blurry
+inat_761650017,unclear,6,unclear,growth tip/bud cluster; too blurry
+inat_761650017,unclear,7,not_sac,leaf stalk
+inat_761650017,unclear,8,not_sac,leaf
+inat_761650017,unclear,9,unclear,pale bud cluster partly hidden by leaf; possible male buds
+inat_761650017,unclear,10,not_sac,dead stem
+inat_761608177,female_or_no_sacs,,,"coverage=none; vegetative plant, blurry growth tip only"
+inat_761607881,female_or_no_sacs,,,"coverage=none; vegetative top close-up"
+inat_761607886,female_or_no_sacs,,,"coverage=none; vegetative plants"
+inat_761542815,female_or_no_sacs,1,not_sac,"coverage=none; wild hemp female plants with seeded leafy calyx clusters; no hanging sacs seen; box on leaf against sky"
+inat_761542815,female_or_no_sacs,2,not_sac,leaf/bract against sky
+inat_761542815,female_or_no_sacs,3,not_sac,blurred leaf
+inat_761542815,female_or_no_sacs,4,not_sac,female bract/leaf tip
+inat_761542815,female_or_no_sacs,5,not_sac,curled leaf
+inat_761542815,female_or_no_sacs,6,not_sac,stem
+inat_761542815,female_or_no_sacs,7,not_sac,blurred foliage at bottom edge
+inat_761542815,female_or_no_sacs,8,not_sac,seeded female calyx/stem node
+inat_761542815,female_or_no_sacs,9,not_sac,leaf tip
+inat_761542802,female_or_no_sacs,1,not_sac,"coverage=none; female branch with resinous calyxes and hairs; box on blurred background"
+inat_761542802,female_or_no_sacs,2,not_sac,leaf/bract in female bud
+inat_761260536,female_or_no_sacs,,,"coverage=none; vegetative plant among other plants"

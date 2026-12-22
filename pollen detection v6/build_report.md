@@ -1,6 +1,6 @@
 # pollen detection v6: build report
 
-Built by `scripts/build_v6.py --neg2 1500 --pasted 1000 --field 0 --leak-policy keep-train`. 7043 files hard-linked, 0 copied.
+Built by `scripts/build_v6.py --neg2 1500 --pasted 1000 --field 0 --field-tiles 400 --leak-policy keep-train`. 7944 files hard-linked, 0 copied.
 
 ## Images per source
 
@@ -11,9 +11,10 @@ Built by `scripts/build_v6.py --neg2 1500 --pasted 1000 --field 0 --leak-policy 
 | train: neg_v5 | 691 | 0 | 691 | 0 |
 | train: neg2 | 1500 | 0 | 1500 | 0 |
 | train: field | 0 | 0 | 0 | 0 |
+| train: field_tiles | 400 | 235 | 165 | 1088 |
 | train: pasted | 1000 | 1000 | 0 | 9654 |
-| train: web_cannabis | 0 | 0 | 0 | 0 |
-| **train total** | 5495 | 2302 | 3193 | 14497 |
+| train: web_cannabis | 901 | 204 | 697 | 6298 |
+| **train total** | 6796 | 2741 | 4055 | 21883 |
 | valid | 601 | 110 | 491 | 344 |
 | test | 324 | 69 | 255 | 251 |
 
@@ -28,7 +29,7 @@ Train keeps its photos. A valid/test photo is *leaked* when it is in a duplicate
 | test_clean | 191 | 20 | 171 | 108 |
 | test_leaked | 133 | 49 | 84 | 143 |
 
-Sources: real = corrected v5 photos; far = v5 far-away composites; neg_v5 = v5 look-alike negatives (linked into neg2/images under their old neg_ names); neg2 = negatives_web2; field / pasted = synthetic; web_cannabis = reviewed web photos (linked into real/web_cannabis).
+Sources: real = corrected v5 photos; far = v5 far-away composites; neg_v5 = v5 look-alike negatives (linked into neg2/images under their old neg_ names); neg2 = negatives_web2; field / field_tiles / pasted = synthetic (field_tiles = 1280 px tiles of the field frames); web_cannabis = reviewed web photos (linked into real/web_cannabis).
 
 ## Box sizes per source (square root of box area, pixels of the stored image)
 
@@ -36,7 +37,9 @@ Sources: real = corrected v5 photos; far = v5 far-away composites; neg_v5 = v5 l
 |---|---:|---:|---:|---:|---:|---:|---:|
 | real | 2 | 26 | 296 | 589 | 520 | 294 | 18 |
 | far | 210 | 972 | 951 | 762 | 200 | 3 | 0 |
+| field_tiles | 2 | 580 | 475 | 31 | 0 | 0 | 0 |
 | pasted | 4 | 415 | 2509 | 3794 | 2215 | 692 | 25 |
+| web_cannabis | 0 | 232 | 2257 | 2720 | 889 | 195 | 5 |
 | valid | 0 | 3 | 48 | 105 | 111 | 70 | 7 |
 | test | 0 | 0 | 43 | 83 | 66 | 55 | 4 |
 
@@ -170,11 +173,10 @@ Audit verdicts read: L:keep_label = 41, L:unclear = 12, L:use_prediction = 3, M:
 ## Warnings
 
 - S0087: crop verdict not_sac but the photo review says line 1 of train/IMG_0784_jpeg.rf.70dcd74d6b431e06bc0925c895aa16c6.jpg is real_sac; label kept
-- input missing, skipped: A:\python_project\web_cannabis\train_list.txt / A:\python_project\web_cannabis\labels_final (no web cannabis photos)
 
 ## Sanity checks passed
 
-- all 5495 training images exist and open; all labels parse with values in [0, 1]
+- all 6796 training images exist and open; all labels parse with values in [0, 1]
 - no training image is byte-identical to any of 1796 protected files (valid_clean/test_clean, held-out negatives, web_test_images)
 - no photo in valid_clean/test_clean shares a duplicate group with a training image, or with the other clean set
 - no training image carries a held-out or web test file name

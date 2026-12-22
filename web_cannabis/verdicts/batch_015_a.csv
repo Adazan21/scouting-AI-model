@@ -1,0 +1,46 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_750703746,female_or_no_sacs,1,not_sac,"coverage=none; leaf blade between leaflets; plants are seeded female spikes"
+inat_750703746,female_or_no_sacs,2,not_sac,pale bract tip at female bud
+inat_750703746,female_or_no_sacs,3,not_sac,pale spot on leaf stalk
+inat_750703746,female_or_no_sacs,4,not_sac,leaflet fragment
+inat_750703836,female_or_no_sacs,1,not_sac,"coverage=none; ground debris; motion-blurred photo of female seeded spikes, left half heavily smeared"
+inat_750703836,female_or_no_sacs,2,not_sac,blurred ground vegetation
+inat_749736515,female_or_no_sacs,1,not_sac,"coverage=none; pale bract/leaf base inside female bud with white pistils"
+inat_749736515,female_or_no_sacs,2,not_sac,curled leaf tip
+inat_747025972,male_sacs_visible,,,"coverage=none; left plant top is a male cluster of round pale sacs (flash photo, smeared detail, right plant is female); missed: x 340-520 y 380-540 (~20 sacs)"
+inat_747025965,male_sacs_visible,1,not_sac,"coverage=none; leaf tip; left plant top is a male cluster of round pale sacs (flash photo, smeared detail, right plant is female); missed: x 340-540 y 180-370 (~20 sacs)"
+inat_747025965,male_sacs_visible,2,not_sac,leaf of ground weed
+inat_747025965,male_sacs_visible,3,not_sac,dark background weed
+inat_747025965,male_sacs_visible,4,not_sac,dark background weed
+inat_747025965,male_sacs_visible,5,not_sac,dark background weed
+inat_747025965,male_sacs_visible,6,not_sac,leaf of ground weed
+inat_747025965,male_sacs_visible,7,not_sac,dark background weed
+inat_747025965,male_sacs_visible,8,not_sac,leaf of ground weed
+inat_742611379,female_or_no_sacs,1,not_sac,"coverage=none; blurred fallen leaf on ground; plant centre shows white pistils only"
+inat_742611379,female_or_no_sacs,2,not_sac,other seedling on ground
+inat_742611407,female_or_no_sacs,1,not_sac,"coverage=none; swollen stalkless female calyx inside a bud with white pistils"
+inat_742611407,female_or_no_sacs,2,not_sac,blurred leaf shoot
+inat_742611407,female_or_no_sacs,3,not_sac,blurred leaf tip
+inat_742611407,female_or_no_sacs,4,not_sac,blurred background
+inat_742611407,female_or_no_sacs,5,not_sac,leaves and pistils
+inat_742611407,female_or_no_sacs,6,not_sac,leaflets
+inat_742611407,female_or_no_sacs,7,not_sac,small leaves beside calyx
+inat_742611407,female_or_no_sacs,8,not_sac,female bracts with pistils
+inat_742611407,female_or_no_sacs,9,not_sac,female bracts with pistils
+inat_742611407,female_or_no_sacs,10,not_sac,female calyx with pistils
+inat_742611407,female_or_no_sacs,11,not_sac,small leaves and pistil
+inat_742611407,female_or_no_sacs,12,not_sac,leaf base
+inat_742137035,female_or_no_sacs,1,not_sac,"coverage=none; yellow leaf of another plant; cannabis is seeded female spikes"
+inat_742137035,female_or_no_sacs,2,not_sac,leaf in grass
+inat_742137035,female_or_no_sacs,3,not_sac,female bract
+inat_742137035,female_or_no_sacs,4,not_sac,female bract
+inat_742137035,female_or_no_sacs,5,not_sac,female bract
+inat_742137035,female_or_no_sacs,6,not_sac,female bract
+inat_742137037,female_or_no_sacs,1,not_sac,"coverage=none; yellow leaf of another plant; cannabis is seeded female spikes"
+inat_742137037,female_or_no_sacs,2,not_sac,female bract
+inat_742137037,female_or_no_sacs,3,not_sac,female bract beside dried dark material
+inat_742137037,female_or_no_sacs,4,not_sac,female bract
+inat_742137037,female_or_no_sacs,5,not_sac,female bract
+inat_742137037,female_or_no_sacs,6,not_sac,female bract
+inat_742137037,female_or_no_sacs,7,not_sac,female bract
+inat_742136988,female_or_no_sacs,,,"coverage=none; seeded female spikes with pointed bracts, no sacs"

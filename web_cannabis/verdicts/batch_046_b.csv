@@ -1,0 +1,251 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_757691640,female_or_no_sacs,1,not_sac,"coverage=none; dead winter female/seeded plant, no male sacs; dried seeded female branch"
+inat_757691640,female_or_no_sacs,2,not_sac,
+inat_757691640,female_or_no_sacs,3,not_sac,
+inat_757691640,female_or_no_sacs,4,not_sac,
+inat_757691640,female_or_no_sacs,5,not_sac,
+inat_757691640,female_or_no_sacs,6,not_sac,
+inat_757691640,female_or_no_sacs,7,not_sac,
+inat_757691640,female_or_no_sacs,8,not_sac,
+inat_757691640,female_or_no_sacs,9,not_sac,
+inat_757691653,female_or_no_sacs,1,not_sac,coverage=none; female plant with leafy buds; leaf tip
+inat_757691653,female_or_no_sacs,2,not_sac,female bud bract
+inat_757691653,female_or_no_sacs,3,not_sac,leaf
+inat_757463222,male_sacs_visible,1,not_sac,"coverage=none; loose pale male-type panicle at cannabis top, blurry; missed: x 580-770 y 30-560 (~100 flowers, whole inflorescence); pokeweed flower spike"
+inat_757463222,male_sacs_visible,2,not_sac,dark leaf/shadow
+inat_757463222,male_sacs_visible,3,not_sac,pokeweed flowers
+inat_757463222,male_sacs_visible,4,not_sac,pokeweed flowers
+inat_757463222,male_sacs_visible,5,unclear,"pale cannabis flowers on brick, blurred, box over several"
+inat_757463222,male_sacs_visible,6,not_sac,dark leaf/shadow
+inat_757463222,male_sacs_visible,7,unclear,"small pale flower on cannabis panicle, too blurred"
+inat_757463222,male_sacs_visible,8,not_sac,pokeweed
+inat_757463222,male_sacs_visible,9,not_sac,pokeweed
+inat_757463222,male_sacs_visible,10,not_sac,pokeweed
+inat_757463222,male_sacs_visible,11,not_sac,pokeweed
+inat_757463222,male_sacs_visible,12,not_sac,dark leaf/shadow
+inat_757463222,male_sacs_visible,13,not_sac,ground debris
+inat_757463222,male_sacs_visible,14,not_sac,pokeweed
+inat_757463222,male_sacs_visible,15,not_sac,pokeweed
+inat_757463222,male_sacs_visible,16,not_sac,grey blob under pokeweed
+inat_757462820,unclear,1,not_sac,"coverage=none; flower clusters along branches could be male or female, low resolution; fallen leaf on ground"
+inat_757462820,unclear,2,not_sac,fallen leaf on ground
+inat_757462820,unclear,3,unclear,"yellow-green flower cluster, too blurred to tell male/female"
+inat_757462820,unclear,4,not_sac,fallen leaf on ground
+inat_757462820,unclear,5,unclear,"yellow-green flower cluster, too blurred to tell male/female"
+inat_757462820,unclear,6,unclear,"yellow-green flower cluster, too blurred to tell male/female"
+inat_757462820,unclear,7,unclear,"yellow-green flower cluster, too blurred to tell male/female"
+inat_757462820,unclear,8,not_sac,fallen leaf on ground
+inat_757462820,unclear,9,not_sac,fallen leaf on ground
+inat_757462820,unclear,10,unclear,"yellow-green flower cluster, too blurred to tell male/female"
+inat_757462820,unclear,11,unclear,"yellow-green flower cluster, too blurred to tell male/female"
+inat_757462820,unclear,12,not_sac,background
+inat_757462820,unclear,13,unclear,"yellow-green flower cluster, too blurred to tell male/female"
+inat_757462820,unclear,14,unclear,"yellow-green flower cluster, too blurred to tell male/female"
+inat_757462820,unclear,15,not_sac,background
+inat_757462820,unclear,16,unclear,"yellow-green flower cluster, too blurred to tell male/female"
+inat_757462820,unclear,17,not_sac,fallen leaf on ground
+inat_757462820,unclear,18,not_sac,fallen leaf on ground
+inat_757462820,unclear,19,unclear,"yellow-green flower cluster, too blurred to tell male/female"
+inat_757462820,unclear,20,unclear,"yellow-green flower cluster, too blurred to tell male/female"
+inat_757462820,unclear,21,unclear,"yellow-green flower cluster, too blurred to tell male/female"
+inat_757462820,unclear,22,unclear,"yellow-green flower cluster, too blurred to tell male/female"
+inat_757462820,unclear,23,not_sac,background
+inat_757462820,unclear,24,unclear,"yellow-green flower cluster, too blurred to tell male/female"
+inat_757462820,unclear,25,unclear,"yellow-green flower cluster, too blurred to tell male/female"
+inat_757462820,unclear,26,unclear,"yellow-green flower cluster, too blurred to tell male/female"
+inat_757458428,female_or_no_sacs,1,not_sac,coverage=none; stand of leafy female-looking plants; wiry panicles are another plant; stem/leaf
+inat_757390057,female_or_no_sacs,1,not_sac,coverage=none; seedling; leaf/background
+inat_757390057,female_or_no_sacs,2,not_sac,leaf/background
+inat_757390057,female_or_no_sacs,3,not_sac,leaf/background
+inat_757390057,female_or_no_sacs,4,not_sac,leaf/background
+inat_757390057,female_or_no_sacs,5,not_sac,leaf/background
+inat_757390057,female_or_no_sacs,6,not_sac,leaf/background
+inat_757390057,female_or_no_sacs,7,not_sac,leaf/background
+inat_757390057,female_or_no_sacs,8,not_sac,leaf/background
+inat_757390057,female_or_no_sacs,9,not_sac,leaf/background
+inat_757390057,female_or_no_sacs,10,not_sac,leaf/background
+inat_757390057,female_or_no_sacs,11,not_sac,leaf/background
+inat_757390115,female_or_no_sacs,1,not_sac,coverage=none; seedling; leaf/background
+inat_757390115,female_or_no_sacs,2,not_sac,leaf/background
+inat_757390115,female_or_no_sacs,3,not_sac,leaf/background
+inat_757390115,female_or_no_sacs,4,not_sac,leaf/background
+inat_757390115,female_or_no_sacs,5,not_sac,leaf/background
+inat_757390115,female_or_no_sacs,6,not_sac,leaf/background
+inat_757390115,female_or_no_sacs,7,not_sac,leaf/background
+inat_757390115,female_or_no_sacs,8,not_sac,leaf/background
+inat_757390115,female_or_no_sacs,9,not_sac,leaf/background
+inat_757390115,female_or_no_sacs,10,not_sac,leaf/background
+inat_757390115,female_or_no_sacs,11,not_sac,leaf/background
+inat_757390115,female_or_no_sacs,12,not_sac,leaf/background
+inat_757390115,female_or_no_sacs,13,not_sac,leaf/background
+inat_757390115,female_or_no_sacs,14,not_sac,leaf/background
+inat_757390115,female_or_no_sacs,15,not_sac,leaf/background
+inat_757390115,female_or_no_sacs,16,not_sac,leaf/background
+inat_757390115,female_or_no_sacs,17,not_sac,leaf/background
+inat_757390115,female_or_no_sacs,18,not_sac,leaf/background
+inat_757086301,unclear,1,unclear,"coverage=none; compact cluster of oval purplish buds at top without visible hairs, but same site as inat_757086295 (seeded female) - likely seeded female bracts; folded bract at node"
+inat_757086301,unclear,2,unclear,"oval purplish bud in top cluster, male bud or seeded female bract"
+inat_757086301,unclear,3,unclear,"oval bud in top cluster, ambiguous"
+inat_757086301,unclear,4,not_sac,leaf tips
+inat_757086301,unclear,5,unclear,"bud in top cluster, ambiguous"
+inat_757086301,unclear,6,not_sac,leaf
+inat_757086301,unclear,7,not_sac,curled dried stipule/leaf base at node
+inat_757086301,unclear,8,not_sac,stem
+inat_757086301,unclear,9,unclear,"bract cluster, ambiguous"
+inat_757086301,unclear,10,unclear,"rounded bud with curled tip, ambiguous"
+inat_757086295,female_or_no_sacs,1,not_sac,coverage=none; seeded female plant with dense brown colas; boxes all on ground weeds; rest look similar (ground weeds); weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,2,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,3,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,4,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,5,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,6,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,7,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,8,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,9,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,10,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,11,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,12,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,13,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,14,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,15,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,16,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,17,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,18,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,19,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,20,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,21,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,22,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,23,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,24,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,25,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,26,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,27,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,28,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,29,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,30,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,31,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,32,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,33,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,34,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,35,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,36,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,37,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,38,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,39,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,40,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,41,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,42,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,43,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,44,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,45,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,46,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,47,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,48,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,49,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,50,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,51,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,52,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,53,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,54,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,55,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,56,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,57,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,58,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,59,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,60,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,61,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,62,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,63,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,64,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,65,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,66,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,67,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,68,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,69,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,70,not_sac,weed seedling/leaf on ground
+inat_757086295,female_or_no_sacs,71,unclear,not reviewed
+inat_757086295,female_or_no_sacs,72,unclear,not reviewed
+inat_757086295,female_or_no_sacs,73,unclear,not reviewed
+inat_757086295,female_or_no_sacs,74,unclear,not reviewed
+inat_757086295,female_or_no_sacs,75,unclear,not reviewed
+inat_757086295,female_or_no_sacs,76,unclear,not reviewed
+inat_757086295,female_or_no_sacs,77,unclear,not reviewed
+inat_757086295,female_or_no_sacs,78,unclear,not reviewed
+inat_757086295,female_or_no_sacs,79,unclear,not reviewed
+inat_757086295,female_or_no_sacs,80,unclear,not reviewed
+inat_757086295,female_or_no_sacs,81,unclear,not reviewed
+inat_757086295,female_or_no_sacs,82,unclear,not reviewed
+inat_757086295,female_or_no_sacs,83,unclear,not reviewed
+inat_757086295,female_or_no_sacs,84,unclear,not reviewed
+inat_757086295,female_or_no_sacs,85,unclear,not reviewed
+inat_757086295,female_or_no_sacs,86,unclear,not reviewed
+inat_757086295,female_or_no_sacs,87,unclear,not reviewed
+inat_757086295,female_or_no_sacs,88,unclear,not reviewed
+inat_757086295,female_or_no_sacs,89,unclear,not reviewed
+inat_757086295,female_or_no_sacs,90,unclear,not reviewed
+inat_757086295,female_or_no_sacs,91,unclear,not reviewed
+inat_757086295,female_or_no_sacs,92,unclear,not reviewed
+inat_757086295,female_or_no_sacs,93,unclear,not reviewed
+inat_757086295,female_or_no_sacs,94,unclear,not reviewed
+inat_757086295,female_or_no_sacs,95,unclear,not reviewed
+inat_757086295,female_or_no_sacs,96,unclear,not reviewed
+inat_757086295,female_or_no_sacs,97,unclear,not reviewed
+inat_757086295,female_or_no_sacs,98,unclear,not reviewed
+inat_757086295,female_or_no_sacs,99,unclear,not reviewed
+inat_757086295,female_or_no_sacs,100,unclear,not reviewed
+inat_757086295,female_or_no_sacs,101,unclear,not reviewed
+inat_757086295,female_or_no_sacs,102,unclear,not reviewed
+inat_757086295,female_or_no_sacs,103,unclear,not reviewed
+inat_757086295,female_or_no_sacs,104,unclear,not reviewed
+inat_757086295,female_or_no_sacs,105,unclear,not reviewed
+inat_757086295,female_or_no_sacs,106,unclear,not reviewed
+inat_757086295,female_or_no_sacs,107,unclear,not reviewed
+inat_757086295,female_or_no_sacs,108,unclear,not reviewed
+inat_757086295,female_or_no_sacs,109,unclear,not reviewed
+inat_757086295,female_or_no_sacs,110,unclear,not reviewed
+inat_757086295,female_or_no_sacs,111,unclear,not reviewed
+inat_757086295,female_or_no_sacs,112,unclear,not reviewed
+inat_757086295,female_or_no_sacs,113,unclear,not reviewed
+inat_757086295,female_or_no_sacs,114,unclear,not reviewed
+inat_757086295,female_or_no_sacs,115,unclear,not reviewed
+inat_757086295,female_or_no_sacs,116,unclear,not reviewed
+inat_757086295,female_or_no_sacs,117,unclear,not reviewed
+inat_757086295,female_or_no_sacs,118,unclear,not reviewed
+inat_757086295,female_or_no_sacs,119,unclear,not reviewed
+inat_757086295,female_or_no_sacs,120,unclear,not reviewed
+inat_757086295,female_or_no_sacs,121,unclear,not reviewed
+inat_757086295,female_or_no_sacs,122,unclear,not reviewed
+inat_757086295,female_or_no_sacs,123,unclear,not reviewed
+inat_757086295,female_or_no_sacs,124,unclear,not reviewed
+inat_757086295,female_or_no_sacs,125,unclear,not reviewed
+inat_757086295,female_or_no_sacs,126,unclear,not reviewed
+inat_757086295,female_or_no_sacs,127,unclear,not reviewed
+inat_757025618,male_sacs_visible,1,not_sac,"coverage=none; drooping pale dense male-type panicles on cannabis, small in frame; missed: x 350-780 y 450-900 (~300 flowers, whole inflorescences); other plant leaf/flower"
+inat_757025618,male_sacs_visible,2,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,3,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,4,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,5,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,6,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,7,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,8,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,9,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,10,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,11,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,12,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,13,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,14,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,15,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,16,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,17,unclear,"small round pale bud near cannabis, probably other plant"
+inat_757025618,male_sacs_visible,18,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,19,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,20,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,21,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,22,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,23,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,24,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,25,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,26,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,27,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,28,not_sac,other plant leaf/flower
+inat_757025618,male_sacs_visible,29,not_sac,other plant leaf/flower

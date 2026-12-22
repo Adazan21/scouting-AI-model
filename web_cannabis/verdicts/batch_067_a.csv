@@ -1,0 +1,45 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_733736092,female_or_no_sacs,1,not_sac,"coverage=none; leaf tip; female cola with white pistils at nodes, no male sacs seen"
+inat_733721563,female_or_no_sacs,1,not_sac,"coverage=none; stem/weed seed head in background (not cannabis); dense female buds with white hairs"
+inat_733721563,female_or_no_sacs,2,not_sac,blurred blob on other plant
+inat_733721556,female_or_no_sacs,1,not_sac,"coverage=none; female calyx/sugar leaf in dense female bud"
+inat_733721556,female_or_no_sacs,2,not_sac,female calyx in bud
+inat_733721556,female_or_no_sacs,3,not_sac,dried weed seed head
+inat_733721556,female_or_no_sacs,4,not_sac,female calyx in bud
+inat_733721556,female_or_no_sacs,5,not_sac,female calyx in bud
+inat_733721556,female_or_no_sacs,6,not_sac,female calyx in bud
+inat_733721556,female_or_no_sacs,7,not_sac,female calyx in bud
+inat_733714810,unclear,1,not_sac,"coverage=none; olive fruit; young cannabis with tiny round buds at tips (x 240-320 y 520-600; x 740-860 y 540-650) possibly immature male buds but too small/blurred to confirm"
+inat_733714810,unclear,2,not_sac,olive leaf
+inat_733714810,unclear,3,not_sac,ivy/bindweed leaf bud
+inat_733714810,unclear,4,unclear,tiny buds at shoot tip node; cannot tell male from female
+inat_733714810,unclear,5,unclear,tiny bud at shoot tip; cannot tell male from female
+inat_733714868,unclear,1,not_sac,"coverage=none; olive leaf at image edge; same plant as inat_733714810, tiny round buds at tips (x 100-200 y 590-690; x 720-820 y 710-800) possibly immature male, too blurred to confirm"
+inat_733669290,female_or_no_sacs,1,not_sac,"coverage=none; out-of-focus seeded female calyx; plant shows swollen seeded female bracts"
+inat_733669340,female_or_no_sacs,1,not_sac,"coverage=none; seeded female calyx (seed visible in bract)"
+inat_733669340,female_or_no_sacs,2,not_sac,seeded female calyx
+inat_733669340,female_or_no_sacs,3,not_sac,stem with pink pistil
+inat_733669340,female_or_no_sacs,4,not_sac,leaf serration
+inat_733669340,female_or_no_sacs,5,not_sac,seeded female calyx
+inat_733669340,female_or_no_sacs,6,not_sac,large box over leaves
+inat_733669340,female_or_no_sacs,7,not_sac,seeded female calyx
+inat_733669340,female_or_no_sacs,8,not_sac,seeded female calyx
+inat_733669340,female_or_no_sacs,9,not_sac,leaf
+inat_733669340,female_or_no_sacs,10,not_sac,leaf serration
+inat_733574525,female_or_no_sacs,1,not_sac,"coverage=none; leaf; dry seeded female plant with pointed resinous bracts"
+inat_733574525,female_or_no_sacs,2,not_sac,stem node/stipule
+inat_733574525,female_or_no_sacs,3,not_sac,dried papery bract/stipule
+inat_733574525,female_or_no_sacs,4,not_sac,stem node
+inat_733574525,female_or_no_sacs,5,not_sac,leaf/stipule at node
+inat_733574525,female_or_no_sacs,6,not_sac,stem node
+inat_733574525,female_or_no_sacs,7,not_sac,leaf
+inat_733561192,not_cannabis_or_unusable,1,not_sac,"coverage=none; yellow flower of another shrub; scene is bamboo/grass thicket, no cannabis visible"
+inat_733561192,not_cannabis_or_unusable,2,not_sac,other plant leaf
+inat_733561192,not_cannabis_or_unusable,3,not_sac,other plant leaves
+inat_733561192,not_cannabis_or_unusable,4,not_sac,other plant leaf
+inat_733561192,not_cannabis_or_unusable,5,not_sac,other plant leaf
+inat_733561192,not_cannabis_or_unusable,6,not_sac,other plant leaf
+inat_733561192,not_cannabis_or_unusable,7,not_sac,bamboo leaves
+inat_733561192,not_cannabis_or_unusable,8,not_sac,other plant leaf
+inat_733561192,not_cannabis_or_unusable,9,not_sac,other plant leaves
+inat_733548407,female_or_no_sacs,,,"coverage=none; female cola with white/brown pistils, no male sacs"

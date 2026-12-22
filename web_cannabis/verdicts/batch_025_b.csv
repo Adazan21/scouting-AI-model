@@ -1,0 +1,47 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_210750884,female_or_no_sacs,1,not_sac,"coverage=none; vegetative plant, no flowers seen; box 1 growth tip at image edge"
+inat_210750884,female_or_no_sacs,2,not_sac,stipule / leaf bud
+inat_181465427,unclear,1,not_sac,"coverage=none; young pre-flowering plants; only possible flower buds are tiny pale buds at box 7 (too small to sex); box 1 leaves"
+inat_181465427,unclear,2,not_sac,leaves
+inat_181465427,unclear,3,not_sac,leaves / shadow
+inat_181465427,unclear,4,not_sac,leaves
+inat_181465427,unclear,5,not_sac,leaves below small buds
+inat_181465427,unclear,6,not_sac,leaves
+inat_181465427,unclear,7,unclear,two tiny pale round buds; possibly young male buds but too low resolution
+inat_181465427,unclear,8,not_sac,leaves
+inat_181465427,unclear,9,not_sac,leaves
+inat_181465427,unclear,10,not_sac,leaves
+inat_181465427,unclear,11,not_sac,leaf bud / growth tip
+inat_181465427,unclear,12,not_sac,leaves
+inat_181465427,unclear,13,not_sac,leaf node
+inat_181465427,unclear,14,not_sac,leaves
+inat_181465427,unclear,15,not_sac,leaves
+inat_181465427,unclear,16,not_sac,leaves
+inat_181465427,unclear,17,not_sac,apical growth tip
+inat_181465427,unclear,18,not_sac,leaves
+inat_179733387,female_or_no_sacs,,,"coverage=none; female flowers with white and orange pistils"
+inat_179744532,female_or_no_sacs,1,not_sac,"coverage=none; female flower clusters with pistils at nodes; background blurred; box 1 stem/leaf at top edge"
+inat_179744554,female_or_no_sacs,1,not_sac,"coverage=none; female top with white pistils; box 1 calyx with orange pistil; nettles in background"
+inat_179502834,unclear,1,not_sac,"coverage=none; distant stand of plants, flowers too small to tell male from female; box 1 leaf of another plant"
+inat_179502834,unclear,2,not_sac,yellowing leaf of another plant
+inat_179503447,unclear,1,unclear,"coverage=none; distant stand of cannabis, flowers too small to tell male from female; box 1 on a distant flowering top"
+inat_179503447,unclear,2,unclear,distant flowering top; cannot sex
+inat_178156030,female_or_no_sacs,,,"coverage=none; female flowers with white pistils at top and nodes"
+inat_176890199,female_or_no_sacs,1,not_sac,"coverage=none; female node clusters with pistils; box 1 ground debris"
+inat_176890199,female_or_no_sacs,2,not_sac,ground debris
+inat_176890199,female_or_no_sacs,3,not_sac,ground debris / stem
+inat_176890199,female_or_no_sacs,4,not_sac,small seedling leaf
+inat_175492396,male_sacs_visible,1,not_sac,"coverage=partial; tall male plant with loose panicles of small round sacs, low resolution; missed: x 200-1100 y 200-1050 (~200+ sacs, whole plant inflorescences); box 1 shadow near yellow flower of another plant"
+inat_175492396,male_sacs_visible,2,not_sac,leaves
+inat_175492396,male_sacs_visible,3,real_sac,cluster; low resolution
+inat_175492396,male_sacs_visible,4,not_sac,yellow flower of another plant behind leaves
+inat_175492396,male_sacs_visible,5,not_sac,leaves at bottom edge
+inat_175492396,male_sacs_visible,6,real_sac,cluster; low resolution
+inat_175492396,male_sacs_visible,7,not_sac,yellow flower of another plant
+inat_175492396,male_sacs_visible,8,unclear,pale blobs on stem; probably sacs but blurred
+inat_175492396,male_sacs_visible,9,not_sac,yellow flower of another plant
+inat_175492396,male_sacs_visible,10,not_sac,yellow flower of another plant behind leaves
+inat_175492396,male_sacs_visible,11,real_sac,cluster; low resolution
+inat_175492396,male_sacs_visible,12,not_sac,yellow flower of another plant
+inat_175492396,male_sacs_visible,13,real_sac,cluster; low resolution
+inat_175492396,male_sacs_visible,14,not_sac,purple flower / other plant

@@ -1,0 +1,108 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_730397578,female_or_no_sacs,,,"coverage=none; vegetative/pre-flower tip held in hand, no flowers or sacs visible"
+inat_730320643,female_or_no_sacs,1,not_sac,"coverage=none; seeded female heads (swollen calyxes with brown hairs) at x 230-650 y 700-860 and lower; no hanging male sacs seen; box on stem"
+inat_730320643,female_or_no_sacs,2,not_sac,background blob
+inat_730320643,female_or_no_sacs,3,not_sac,background
+inat_730320643,female_or_no_sacs,4,not_sac,dead leaf
+inat_730320643,female_or_no_sacs,5,not_sac,dead leaf/background
+inat_730320643,female_or_no_sacs,6,not_sac,stem/background
+inat_730320643,female_or_no_sacs,7,not_sac,leaf
+inat_730312757,unclear,,,"coverage=none; foreground plant vegetative/pre-flower with no sacs; blurred loose panicle in background at x 850-1000 y 30-150 might be a male cannabis inflorescence, too blurred to tell"
+inat_730312758,unclear,,,"coverage=none; foreground plant vegetative with no sacs; blurred panicle of small round buds in background at x 1050-1200 y 30-250 could be male cannabis flowers, too blurred to confirm"
+inat_730165313,unclear,1,not_sac,"coverage=none; plants seen from far away, leafy flowering tops; flowers too small to tell male from female (tiny pale dots at tips x 80-450 y 750-850); box on grass/leaf"
+inat_730074017,unclear,1,unclear,"coverage=none; young plant with pale fuzzy buds at apex, cannot tell male buds from female preflowers; grey Chenopodium/Artemisia around"
+inat_730074017,unclear,2,unclear,pale bud at apex; male/female not determinable
+inat_730074017,unclear,3,unclear,pale bud at apex
+inat_730074017,unclear,4,not_sac,Artemisia leaf (other plant)
+inat_730074017,unclear,5,unclear,pale lumpy cluster near lower branch; possibly other plant
+inat_730074017,unclear,6,not_sac,Chenopodium mealy flower cluster (other plant)
+inat_730074017,unclear,7,not_sac,grass/debris
+inat_730074017,unclear,8,not_sac,dry grass
+inat_730074017,unclear,9,not_sac,grass
+inat_730074017,unclear,10,not_sac,debris
+inat_730074017,unclear,11,not_sac,debris
+inat_730051557,male_sacs_visible,1,not_sac,"coverage=partial; grass at photo edge; missed: x 380-470 y 450-780 (~60 sacs and open flowers, panicle); x 500-560 y 220-370 (~25 sacs); x 800-880 y 330-600 (~35 sacs); x 740-810 y 180-280 (~10 sacs, possibly); x 590-620 y 480-540 (~5 sacs); x 630-700 y 1220-1290 (~8 sacs)"
+inat_730051557,male_sacs_visible,2,not_sac,clover flower head (other plant)
+inat_730051557,male_sacs_visible,3,not_sac,off target (sacs to the right)
+inat_730051557,male_sacs_visible,4,real_sac,cluster
+inat_730051557,male_sacs_visible,5,real_sac,cluster
+inat_730051557,male_sacs_visible,6,not_sac,grass
+inat_730051557,male_sacs_visible,7,not_sac,leaves
+inat_730051557,male_sacs_visible,8,not_sac,leaf next to clover
+inat_730051557,male_sacs_visible,9,real_sac,cluster
+inat_730051557,male_sacs_visible,10,real_sac,cluster
+inat_730051557,male_sacs_visible,11,real_sac,sac in open-flower panicle
+inat_730051557,male_sacs_visible,12,not_sac,grass
+inat_730051557,male_sacs_visible,13,not_sac,clover flower head (other plant)
+inat_730051557,male_sacs_visible,14,not_sac,grass at edge
+inat_730051557,male_sacs_visible,15,real_sac,sac in panicle
+inat_730051557,male_sacs_visible,16,not_sac,grass seed head
+inat_730051566,male_sacs_visible,1,not_sac,"coverage=partial; leaf/grass; missed: x 330-400 y 490-800 (~60 sacs and open flowers, panicle); x 460-510 y 240-380 (~25 sacs); x 820-900 y 340-590 (~35 sacs); x 770-820 y 230-320 (~10 sacs); x 390-440 y 660-740 (~10 sacs); x 380-420 y 1260-1300 (~5 sacs); x 660-690 y 1320-1340 (~3 sacs)"
+inat_730051566,male_sacs_visible,2,real_sac,
+inat_730051566,male_sacs_visible,3,real_sac,
+inat_730051566,male_sacs_visible,4,real_sac,cluster (short raceme of sacs)
+inat_730051566,male_sacs_visible,5,not_sac,grass
+inat_730051566,male_sacs_visible,6,real_sac,cluster
+inat_730051566,male_sacs_visible,7,not_sac,clover bud (other plant)
+inat_730051566,male_sacs_visible,8,real_sac,
+inat_730051566,male_sacs_visible,9,unclear,tiny pale bud in grass
+inat_730051566,male_sacs_visible,10,real_sac,cluster
+inat_730051566,male_sacs_visible,11,unclear,small bead cluster near nettle; plant identity uncertain
+inat_730051566,male_sacs_visible,12,not_sac,nettle leaf
+inat_730051566,male_sacs_visible,13,not_sac,grass
+inat_730051566,male_sacs_visible,14,real_sac,
+inat_730051566,male_sacs_visible,15,not_sac,grass/soil
+inat_730051566,male_sacs_visible,16,not_sac,leaf
+inat_730051566,male_sacs_visible,17,not_sac,grass
+inat_730051566,male_sacs_visible,18,unclear,tiny pale thing in grass
+inat_730051566,male_sacs_visible,19,real_sac,sac in open-flower panicle
+inat_730051566,male_sacs_visible,20,unclear,small raceme at photo edge; possibly sacs
+inat_730051566,male_sacs_visible,21,not_sac,soil/grass
+inat_730051566,male_sacs_visible,22,unclear,pale oval bud at node near nettle stem
+inat_730039748,female_or_no_sacs,1,not_sac,"coverage=none; seeded female plant: dense leafy colas with swollen calyxes and dried brown pistils, no hanging male sacs anywhere; box on swollen seeded calyx"
+inat_730039748,female_or_no_sacs,2,not_sac,swollen female calyx/bract
+inat_730039748,female_or_no_sacs,3,not_sac,swollen female calyx/bract
+inat_730039748,female_or_no_sacs,4,not_sac,swollen female calyx/bract
+inat_730039748,female_or_no_sacs,5,not_sac,stem
+inat_730039748,female_or_no_sacs,6,not_sac,swollen female calyx/bract
+inat_730039748,female_or_no_sacs,7,not_sac,bract/leaf of female bud
+inat_730039748,female_or_no_sacs,8,not_sac,bract/leaf of female bud
+inat_730039748,female_or_no_sacs,9,not_sac,swollen female calyx/bract
+inat_730039748,female_or_no_sacs,10,not_sac,stem
+inat_730039748,female_or_no_sacs,11,not_sac,bract/leaf of female bud
+inat_730039748,female_or_no_sacs,12,not_sac,swollen female calyx/bract
+inat_730039748,female_or_no_sacs,13,not_sac,stem
+inat_730039748,female_or_no_sacs,14,not_sac,swollen female calyx/bract
+inat_730039748,female_or_no_sacs,15,not_sac,bract/leaf of female bud
+inat_730039748,female_or_no_sacs,16,not_sac,stem
+inat_730039748,female_or_no_sacs,17,not_sac,stem
+inat_730039748,female_or_no_sacs,18,not_sac,bract/leaf of female bud
+inat_730039748,female_or_no_sacs,19,not_sac,bract/leaf of female bud
+inat_730039748,female_or_no_sacs,20,not_sac,swollen female calyx/bract
+inat_730039748,female_or_no_sacs,21,not_sac,bract/leaf of female bud
+inat_730039748,female_or_no_sacs,22,not_sac,bract/leaf of female bud
+inat_730039748,female_or_no_sacs,23,not_sac,bract/leaf of female bud
+inat_730039748,female_or_no_sacs,24,not_sac,swollen female calyx/bract
+inat_730039748,female_or_no_sacs,25,not_sac,bract/leaf of female bud
+inat_730039748,female_or_no_sacs,26,not_sac,bract/leaf of female bud
+inat_730039748,female_or_no_sacs,27,not_sac,bract/leaf of female bud
+inat_730039748,female_or_no_sacs,28,not_sac,bract/leaf of female bud
+inat_730039748,female_or_no_sacs,29,not_sac,swollen female calyx/bract
+inat_730039748,female_or_no_sacs,30,not_sac,bract/leaf of female bud
+inat_730039748,female_or_no_sacs,31,not_sac,stem
+inat_730039748,female_or_no_sacs,32,not_sac,swollen female calyx/bract
+inat_730039748,female_or_no_sacs,33,not_sac,bract/leaf of female bud
+inat_730039748,female_or_no_sacs,34,not_sac,swollen female calyx/bract
+inat_730039748,female_or_no_sacs,35,not_sac,swollen female calyx/bract
+inat_730039748,female_or_no_sacs,36,not_sac,bract/leaf of female bud
+inat_730039748,female_or_no_sacs,37,not_sac,bract/leaf of female bud
+inat_730039748,female_or_no_sacs,38,not_sac,bract/leaf of female bud
+inat_730039748,female_or_no_sacs,39,not_sac,swollen female calyx/bract
+inat_730039748,female_or_no_sacs,40,not_sac,swollen female calyx/bract
+inat_730039748,female_or_no_sacs,41,not_sac,bract/leaf of female bud
+inat_730039748,female_or_no_sacs,42,not_sac,stem
+inat_730016412,unclear,1,not_sac,"coverage=none; sparse late-season cannabis among Artemisia, nightshade and burdock; tiny buds at cannabis branch tips (x 700-800 y 550-620) too small to tell male from female; box on dry leaf"
+inat_730016412,unclear,2,not_sac,dry leaf
+inat_730016412,unclear,3,unclear,small pale round bud among other plants; identity unclear
+inat_730016412,unclear,4,not_sac,stone/debris
+inat_730016412,unclear,5,not_sac,nightshade flower buds (other plant)

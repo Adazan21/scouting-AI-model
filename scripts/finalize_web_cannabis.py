@@ -16,6 +16,8 @@ Decisions per photo
       more than 45 % of the image would be grey, or when more than 60 % of its boxes are unreviewed.
       A real_sac box that encloses other kept boxes (a clump box) is not kept as a label: it is greyed outside
       the boxes it holds; a box lying inside exactly one larger kept box is dropped.
+      ISLANDS (--partial islands, default): when coverage is partial, or most without `missed:` regions, the
+      photo is still used, but the training copy is grey everywhere except a padded window round each kept box.
   female_or_no_sacs -> NEGATIVE (empty label, image untouched).
   not_cannabis_or_unusable -> NEGATIVE unless the note says unusable / blank / microscope / diagram ...
   unclear, or male_sacs_visible without a real_sac box -> skipped.
@@ -59,6 +61,10 @@ PAD = 0.10                 # grey regions are grown by this fraction of their wi
 MAX_GREY = 0.45
 MAX_UNREVIEWED = 0.60
 HOLD_FRAC = 0.15
+PARTIAL_MODE = "islands"   # --partial: islands = salvage coverage=partial / most-without-missed photos; skip = drop them
+ISLAND_PAD = 0.35          # window round a kept box: this share of its longer side on every side ...
+ISLAND_MIN_PAD = 12        # ... but at least this many (original) pixels
+ISLAND_MIN_VISIBLE = 0.005 # an island photo showing less than this share of the image is skipped
 CLUSTER_MODE = "keep"      # --cluster: keep `cluster`-noted real_sac boxes as labels, or grey them
 MISSING_COVERAGE = "most"  # how a positive photo without a coverage tag is treated (reported)
 EXPECTED = [f"batch_{i:03d}_{s}" for i in range(1, 76) for s in "ab"]
@@ -231,9 +237,14 @@ def padded(b, w, h):
     return (max(0, b[0] - pw), max(0, b[1] - ph), min(w, b[2] + pw), min(h, b[3] + ph))
 
 
-def grey_mask(w, h, grey, kept):
-    """bool mask (h, w) of pixels to grey: union of the (already padded) regions minus the kept boxes."""
+def grey_mask(w, h, grey, kept, windows=None):
+    """bool mask (h, w) of pixels to grey: union of the (already padded) regions minus the kept boxes.
+    With `windows` (islands mode) everything outside the windows is grey as well."""
     mask = np.zeros((h, w), dtype=bool)
+    if windows is not None:
+        mask[:] = True
+        for x1, y1, x2, y2 in windows:
+            mask[int(np.floor(y1)):int(np.ceil(y2)), int(np.floor(x1)):int(np.ceil(x2))] = False
     for x1, y1, x2, y2 in grey:
         mask[int(np.floor(y1)):int(np.ceil(y2)), int(np.floor(x1)):int(np.ceil(x2))] = True
     for x1, y1, x2, y2 in kept:
@@ -244,7 +255,8 @@ def grey_mask(w, h, grey, kept):
 def decide(pid, rec, man, problems):
     """-> dict(decision=positive|negative|skip, reason, kept, grey, grey_frac, coverage, ...)."""
     d = {"decision": "skip", "reason": "", "kept": [], "grey": [], "grey_frac": 0.0, "coverage": None,
-         "n_cluster": 0, "n_merged": 0, "n_container": 0, "n_inner": 0, "grey_src": Counter()}
+         "n_cluster": 0, "n_merged": 0, "n_container": 0, "n_inner": 0, "grey_src": Counter(),
+         "windows": None}
     w, h, boxes = man["w"], man["h"], man["boxes"]
     cov, missed, bad_missed = parse_note(rec, man, problems)
     d["coverage"] = cov
@@ -285,13 +297,16 @@ def decide(pid, rec, man, problems):
     if cov is None:
         cov = MISSING_COVERAGE
         d["coverage"] = "missing"
-    if cov in ("partial", "none"):
+    # islands: the reviewer did not (or could not) say where all the other sacs are, so only a padded window
+    # round each kept box is shown and the rest of the photo is grey
+    islands = PARTIAL_MODE == "islands" and (cov == "partial" or (cov == "most" and not missed))
+    if cov == "none" or (cov == "partial" and not islands):
         d["reason"] = f"coverage={cov}"
         return d
-    if bad_missed:
+    if bad_missed and not islands:
         d["reason"] = "missed-region note could not be interpreted"
         return d
-    if boxes and len(unreviewed) / len(boxes) > MAX_UNREVIEWED:
+    if not islands and boxes and len(unreviewed) / len(boxes) > MAX_UNREVIEWED:
         d["reason"] = f"{len(unreviewed)}/{len(boxes)} boxes unreviewed (> {MAX_UNREVIEWED:.0%})"
         return d
     kept_n = []
@@ -339,6 +354,17 @@ def decide(pid, rec, man, problems):
         r = (max(0, r[0]), max(0, r[1]), min(w, r[2]), min(h, r[3]))
         grey.append(padded(r, w, h)); d["grey_src"]["missed region"] += 1
     d["kept"], d["grey"] = kept, grey
+    if islands:
+        d["windows"] = []
+        for b in kept:
+            p = max(ISLAND_MIN_PAD, ISLAND_PAD * max(b[2] - b[0], b[3] - b[1]))
+            d["windows"].append((max(0, b[0] - p), max(0, b[1] - p), min(w, b[2] + p), min(h, b[3] + p)))
+        d["grey_frac"] = float(grey_mask(w, h, grey, kept, d["windows"]).mean())
+        if 1 - d["grey_frac"] < ISLAND_MIN_VISIBLE:
+            d["reason"] = f"islands: visible area {1 - d['grey_frac']:.2%} of the image (< {ISLAND_MIN_VISIBLE:.1%})"
+            return d
+        d["decision"] = "positive"
+        return d
     if grey:
         d["grey_frac"] = float(grey_mask(w, h, grey, kept).mean())
         if d["grey_frac"] > MAX_GREY:
@@ -383,21 +409,21 @@ def write_training_image(src, dst, man, d):
     """Returns (how, scale). Greys and/or downsizes when needed, hard-links otherwise."""
     w, h = man["w"], man["h"]
     scale = min(1.0, MAX_SIDE / max(w, h))
-    if not d["grey"] and scale == 1.0:
+    if not d["grey"] and d["windows"] is None and scale == 1.0:
         return place(src, dst), 1.0
     dst.parent.mkdir(parents=True, exist_ok=True)
     with Image.open(src) as im:
         im = im.convert("RGB")
         if im.size != (w, h):
             raise SystemExit(f"{src}: size {im.size} differs from the manifest ({w}x{h})")
-        if d["grey"]:
+        if d["grey"] or d["windows"] is not None:
             arr = np.asarray(im).copy()
-            arr[grey_mask(w, h, d["grey"], d["kept"])] = GREY
+            arr[grey_mask(w, h, d["grey"], d["kept"], d["windows"])] = GREY
             im = Image.fromarray(arr)
         if scale < 1.0:
             im = im.resize((round(w * scale), round(h * scale)), Image.LANCZOS)
         im.save(dst, "JPEG", quality=JPEG_Q)
-    return ("greyed" if d["grey"] else "resized"), scale
+    return ("islands" if d["windows"] is not None else "greyed" if d["grey"] else "resized"), scale
 
 
 def render_preview(img_path, lab_path, out):
@@ -427,9 +453,14 @@ def main():
     ap.add_argument("--previews", type=int, default=16)
     ap.add_argument("--cluster", choices=("keep", "grey"), default="keep",
                     help="real_sac boxes noted `cluster` (2-3 sacs in one box): keep as labels (default) or grey them out")
+    ap.add_argument("--partial", choices=("islands", "skip"), default="islands",
+                    help="male photos with coverage=partial, or coverage=most without missed regions: islands (default) = "
+                         "grey everything except a padded window round each kept box; skip = drop partial photos and "
+                         "treat most-without-missed as ordinary positives (the old behaviour)")
+    ap.add_argument("--island-previews", type=int, default=8)
     args = ap.parse_args()
-    global CLUSTER_MODE
-    CLUSTER_MODE = args.cluster
+    global CLUSTER_MODE, PARTIAL_MODE
+    CLUSTER_MODE, PARTIAL_MODE = args.cluster, args.partial
 
     sources = {r["photo_id"]: r for r in read_csv(WEBC / "sources.csv")}
     manifest = {}
@@ -447,9 +478,11 @@ def main():
     clean()
     counts, skipped, how = Counter(), [], Counter()
     train_list, held_list, ignore_rows = [], [], []
+    island_fracs = []
     sizes, grey_fracs, cov_count, grey_src = [], [], Counter(), Counter()
     n_boxes = Counter()
-    positives_done = []
+    positives_done, islands_done, held_rows = [], [], []
+    cat = defaultdict(Counter)                      # category -> photos / boxes
     tier_tab = defaultdict(Counter)
     file_tab = defaultdict(Counter)
     for pid in sorted(photos):
@@ -473,24 +506,29 @@ def main():
         key = f"{src_row.get('source', '')}:{key}"
         lab = label_text(d["kept"], w, h)
         kind = d["decision"]
+        island = d["windows"] is not None
         if held_out_group(key):
+            truth = "" if kind == "negative" else ("partial" if island else "complete")
+            held_rows.append([pid, kind, d["coverage"] or "", truth, len(d["kept"])])
+            c = cat["held-out " + ("negatives" if kind == "negative" else "positives, partial truth" if island else "positives, complete truth")]
+            c["photos"] += 1; c["boxes"] += len(d["kept"])
             dst = HELD / "images" / f"{pid}.jpg"
             how["held-out " + place(src, dst)] += 1
             (HELD / "labels").mkdir(parents=True, exist_ok=True)
             (HELD / "labels" / f"{pid}.txt").write_text(lab)
             held_list.append(dst.as_posix())
             for g in d["grey"]:
-                ignore_rows.append([pid] + [round(x) for x in g])
+                ignore_rows.append([pid, d["coverage"] or ""] + [round(x) for x in g])
             counts[f"held out {kind}"] += 1
             n_boxes["held out"] += len(d["kept"])
             tier_tab[tier]["held out " + kind] += 1
             file_tab[rec["file"]]["held out " + kind] += 1
             continue
         lic = src_row.get("license", "")
-        modify = bool(d["grey"]) or max(w, h) > MAX_SIDE
+        modify = bool(d["grey"]) or island or max(w, h) > MAX_SIDE
         if modify and (is_nd(lic) or not KNOWN_LIC.match(lic.strip())):
             why = "NoDerivatives licence" if is_nd(lic) else f"licence not recognised ({lic[:30]!r})"
-            skipped.append((pid, rec["file"], f"{why}: photo would have to be {'greyed' if d['grey'] else 'resized'}"))
+            skipped.append((pid, rec["file"], f"{why}: photo would have to be {'greyed' if d['grey'] or island else 'resized'}"))
             counts["skipped"] += 1
             tier_tab[tier]["skipped"] += 1
             file_tab[rec["file"]]["skipped"] += 1
@@ -505,8 +543,10 @@ def main():
         counts[f"train {kind}"] += 1
         tier_tab[tier]["train " + kind] += 1
         file_tab[rec["file"]]["train " + kind] += 1
+        c = cat["train " + ("negatives" if kind == "negative" else "island positives" if island else "full positives")]
+        c["photos"] += 1; c["boxes"] += len(d["kept"])
         if kind == "positive":
-            positives_done.append(pid)
+            (islands_done if island else positives_done).append(pid)
             n_boxes["train"] += len(d["kept"])
             n_boxes["train cluster-noted"] += d["n_cluster"]
             n_boxes["duplicates merged"] += d["n_merged"]
@@ -514,7 +554,7 @@ def main():
             n_boxes["inner"] += d["n_inner"]
             cov_count[d["coverage"]] += 1
             grey_src.update(d["grey_src"])
-            grey_fracs.append(d["grey_frac"])
+            (island_fracs if island else grey_fracs).append(d["grey_frac"])
             for x1, y1, x2, y2 in d["kept"]:
                 sizes.append(max(x2 - x1, y2 - y1) * scale)
 
@@ -523,20 +563,40 @@ def main():
     HELD.mkdir(parents=True, exist_ok=True)
     with open(HELD / "ignore_regions.csv", "w", newline="", encoding="utf-8") as f:
         wr = csv.writer(f)
-        wr.writerow(["photo_id", "x1", "y1", "x2", "y2"])   # ORIGINAL-photo pixels: unclear / unreviewed / missed areas
+        wr.writerow(["photo_id", "coverage", "x1", "y1", "x2", "y2"])   # ORIGINAL-photo pixels: unclear / unreviewed / missed areas
         wr.writerows(ignore_rows)
+    with open(HELD / "photos.csv", "w", newline="", encoding="utf-8") as f:
+        wr = csv.writer(f)
+        # truth = partial: the labels are only SOME of the sacs (coverage partial, or most without missed regions);
+        # a detection outside the labels and ignore regions of such a photo is not necessarily a false positive
+        wr.writerow(["photo_id", "kind", "coverage", "truth", "n_boxes"])
+        wr.writerows(held_rows)
 
     # previews
     rnd = random.Random(args.preview_seed)
     sample = rnd.sample(positives_done, min(args.previews, len(positives_done)))
+    isample = rnd.sample(islands_done, min(args.island_previews, len(islands_done)))
     for pid in sample:
         render_preview(FINAL / "images" / f"{pid}.jpg", FINAL / "labels" / f"{pid}.txt", PREVIEW / f"{pid}.jpg")
+    for pid in isample:
+        render_preview(FINAL / "images" / f"{pid}.jpg", FINAL / "labels" / f"{pid}.txt", PREVIEW / f"island_{pid}.jpg")
 
     # ---- report
     R = []
     R += ["# Web cannabis: verdicts -> training data", "",
           f"Verdict files read: {len(files)} of {len(EXPECTED)} expected; photos with a usable verdict: {len(photos)} of {len(manifest)}.", ""]
-    R += [f"Options: --cluster {CLUSTER_MODE}.", ""]
+    R += [f"Options: --cluster {CLUSTER_MODE} --partial {PARTIAL_MODE}.", ""]
+    R += ["## Categories", "", "| category | photos | boxes |", "|---|---|---|"]
+    for k in ("train full positives", "train island positives", "train negatives", "held-out positives, complete truth",
+              "held-out positives, partial truth", "held-out negatives"):
+        R.append(f"| {k} | {cat[k]['photos']} | {cat[k]['boxes']} |")
+    R += ["", "Full positive = coverage complete, or most with missed regions given (uncertain areas greyed). Island positive = "
+          "coverage partial, or most without missed regions: everything is grey except a window round each kept box "
+          f"(pad {ISLAND_PAD:.0%} of the box's longer side, at least {ISLAND_MIN_PAD} px).", ""]
+    if island_fracs:
+        vis = [1 - x for x in island_fracs]
+        R += [f"Island positives: visible (non-grey) share of the image: median {statistics.median(vis):.1%}, "
+              f"min {min(vis):.2%}, max {max(vis):.1%}.", ""]
     R += ["## Photos per decision", "", "| decision | photos |", "|---|---|"]
     for k in ("train positive", "train negative", "held out positive", "held out negative", "skipped"):
         R.append(f"| {k} | {counts[k]} |")
@@ -570,7 +630,7 @@ def main():
               f"90th percentile {pct(g, .9):.1%}, max {max(g):.1%}",
               "- photos by greyed share: " + ", ".join(
                   f"{a:.0%}-{b:.0%}: {sum(1 for x in g if a < x <= b)}" for a, b in ((0, .05), (.05, .15), (.15, .30), (.30, .45)))]
-    why = Counter(re.sub(r"\d+/\d+ boxes|\d+ real_sac|\d+% of|\(note:.*|\('.*", "", r).strip() for _, _, r in skipped)
+    why = Counter(re.sub(r"\d+/\d+ boxes|\d+ real_sac|\d+% of|\d+\.\d+% of|\(note:.*|\('.*", "", r).strip() for _, _, r in skipped)
     R += ["", f"## Skipped photos ({len(skipped)})", "", "| reason | photos |", "|---|---|"]
     R += [f"| {k} | {v} |" for k, v in why.most_common()]
     R += ["", "| photo | verdict file | reason |", "|---|---|---|"]
@@ -599,7 +659,10 @@ def main():
         print(f"  {k:20s} {counts[k]}")
     print(f"  boxes kept: train {n_boxes['train']}, held out {n_boxes['held out']}; parse problems {len(problems)}")
     print("  skipped:", dict(why.most_common()))
+    for k in sorted(cat):
+        print(f"  {k:36s} {cat[k]['photos']:5d} photos {cat[k]['boxes']:6d} boxes")
     print("  previews:", " ".join(sorted(sample)))
+    print("  island previews:", " ".join(sorted(isample)))
     return 0
 
 

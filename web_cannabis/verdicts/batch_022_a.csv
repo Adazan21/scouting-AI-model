@@ -1,0 +1,49 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_319875089,unclear,1,not_sac,"coverage=none; box on camera watermark text; low-res photo: white structures at shoot tips (x 500-650 y 580-880; x 130-250 y 1100-1250) look like pistils but could be small open male flowers, too blurred to tell"
+inat_319875089,unclear,2,unclear,white flower structure at shoot tip; too blurred to tell male from female
+inat_319875118,unclear,1,not_sac,"coverage=none; grass/thistle stem; same plant/camera as inat_319875089, low-res: pale structures at tips (x 450-560 y 680-850; x 260-330 y 960-1020) could be pistils or small male flowers, too blurred"
+inat_319875118,unclear,2,not_sac,grass
+inat_319875118,unclear,3,not_sac,grass
+inat_319875118,unclear,4,not_sac,grass
+inat_319875118,unclear,5,not_sac,grass
+inat_319875118,unclear,6,not_sac,grass
+inat_319875118,unclear,7,not_sac,camera watermark logo
+inat_319353645,female_or_no_sacs,,,"coverage=none; seeded female top with brown seeds/calyxes, no male sacs"
+inat_319353625,female_or_no_sacs,1,not_sac,"coverage=none; seeded female calyx cluster; whole plant is seeded female (pointed stalkless calyxes, dried hairs)"
+inat_319353625,female_or_no_sacs,2,not_sac,swollen seeded female calyx
+inat_319353625,female_or_no_sacs,3,not_sac,seeded female calyxes
+inat_319353607,female_or_no_sacs,1,not_sac,"coverage=none; female calyx with purple pistil; plant is seeded female"
+inat_319353607,female_or_no_sacs,2,not_sac,leaf edge
+inat_319353607,female_or_no_sacs,3,not_sac,female bud/leaf blur
+inat_319353607,female_or_no_sacs,4,not_sac,female calyx/leaf
+inat_319232119,female_or_no_sacs,1,not_sac,"coverage=none; hole in leaf; plant is female with pistils and seeds"
+inat_319232119,female_or_no_sacs,2,not_sac,female calyx
+inat_317643149,female_or_no_sacs,1,not_sac,"coverage=none; female bud with white pistils; whole plant female"
+inat_317643149,female_or_no_sacs,2,not_sac,background post
+inat_317643149,female_or_no_sacs,3,not_sac,female bud with pistils
+inat_317419689,unclear,1,not_sac,"coverage=none; gap between leaves; heavily compressed photo: yellowish flower clusters at x 380-820 y 30-190 and node clusters could be male flowers or seeded female, cannot tell"
+inat_317419689,unclear,2,unclear,young flower cluster at node; too compressed to tell
+inat_317419689,unclear,3,not_sac,white spot on leaf
+inat_317419689,unclear,4,unclear,young flower cluster at node; too compressed to tell
+inat_317419689,unclear,5,unclear,growing tip; too compressed
+inat_317419689,unclear,6,unclear,growing tip; too compressed
+inat_317419689,unclear,7,not_sac,leaf
+inat_317419689,unclear,8,unclear,young flower cluster at node; too compressed to tell
+inat_317419930,female_or_no_sacs,1,not_sac,"coverage=none; female calyx; plant has leafy racemes of pointed (seeded) female calyxes with pistils at tips, no stalked hanging sacs; low resolution"
+inat_317419930,female_or_no_sacs,2,not_sac,female calyx at node
+inat_317419930,female_or_no_sacs,3,not_sac,female calyx
+inat_317419930,female_or_no_sacs,4,not_sac,female inflorescence tip
+inat_317419930,female_or_no_sacs,5,not_sac,growing tip
+inat_317419930,female_or_no_sacs,6,not_sac,female calyx
+inat_317419930,female_or_no_sacs,7,not_sac,female calyx
+inat_317419930,female_or_no_sacs,8,not_sac,seeded female calyxes
+inat_317419930,female_or_no_sacs,9,not_sac,growing tip
+inat_317419930,female_or_no_sacs,10,not_sac,seeded female calyxes
+inat_317419930,female_or_no_sacs,11,not_sac,swollen seeded female calyx
+inat_317419930,female_or_no_sacs,12,not_sac,leaf
+inat_317419930,female_or_no_sacs,13,not_sac,female calyx
+inat_317419930,female_or_no_sacs,14,not_sac,female calyx
+inat_317419930,female_or_no_sacs,15,not_sac,seeded female calyx cluster
+inat_317419930,female_or_no_sacs,16,not_sac,growing tip
+inat_317419930,female_or_no_sacs,17,not_sac,female calyx
+inat_317419950,female_or_no_sacs,1,not_sac,"coverage=none; single detached leaf on paper, box at petiole junction"

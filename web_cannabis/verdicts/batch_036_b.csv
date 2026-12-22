@@ -1,0 +1,110 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_776512355,male_sacs_visible,1,unclear,"coverage=none; senescent plant with dried brown spent male flowers / dried closed sacs, no fresh ones clearly seen; missed: x 340-480 y 400-660 (~15 dried sacs/spent flowers); x 340-470 y 780-880 (~8 dried sacs); x 100-420 y 1400-1560 (~20 dried spent flowers); box 1 = small green lumpy bud, cannot tell sac from young growth"
+inat_776512355,male_sacs_visible,2,not_sac,blurred leaf edge
+inat_776512355,male_sacs_visible,3,unclear,"gap/shadow beside cluster of dried sacs, off target"
+inat_776512355,male_sacs_visible,4,not_sac,dried papery leaf/sepal fragment
+inat_776512355,male_sacs_visible,5,not_sac,blurred background plant
+inat_776512355,male_sacs_visible,6,not_sac,blurred background
+inat_776512355,male_sacs_visible,7,not_sac,dry leaf tip
+inat_776512355,male_sacs_visible,8,not_sac,gap between leaves
+inat_776512355,male_sacs_visible,9,not_sac,leaf
+inat_776512355,male_sacs_visible,10,not_sac,gap between leaves
+inat_776512355,male_sacs_visible,11,not_sac,leaf shadow
+inat_776512355,male_sacs_visible,12,unclear,"small green pointed bud, cannot tell sac from leaf bud"
+inat_776269581,unclear,1,not_sac,"coverage=none; young plants with tiny buds at nodes, too small to tell male preflowers from growth; weed seedling on ground"
+inat_776269581,unclear,2,not_sac,blurred weeds
+inat_776269581,unclear,3,not_sac,weed on ground
+inat_776269581,unclear,4,not_sac,stem node
+inat_776269581,unclear,5,not_sac,leaf
+inat_776269581,unclear,6,not_sac,growth tip / node
+inat_776269581,unclear,7,not_sac,node with stipules
+inat_776269581,unclear,8,not_sac,growth tip
+inat_776269581,unclear,9,not_sac,leaf base
+inat_776269581,unclear,10,not_sac,node
+inat_776269581,unclear,11,unclear,"small roundish buds at node, possibly early male buds, too small to judge"
+inat_776269581,unclear,12,not_sac,leaf
+inat_776269581,unclear,13,not_sac,leaves
+inat_776265507,male_sacs_visible,1,not_sac,"coverage=partial; missed: x 1120-1180 y 350-470 (~20 sacs in hanging bunches on plant at right edge, only one boxed); round tan seed/berry on ground"
+inat_776265507,male_sacs_visible,2,not_sac,leaf of another plant
+inat_776265507,male_sacs_visible,3,unclear,"tiny pale thing among weeds, too small"
+inat_776265507,male_sacs_visible,4,not_sac,round seed/berry on ground
+inat_776265507,male_sacs_visible,5,not_sac,round seed/berry on ground
+inat_776265507,male_sacs_visible,6,not_sac,debris on ground
+inat_776265507,male_sacs_visible,7,not_sac,round seed/berry on ground
+inat_776265507,male_sacs_visible,8,not_sac,gap in mimosa-like foliage
+inat_776265507,male_sacs_visible,9,not_sac,round seed/berry on ground
+inat_776265507,male_sacs_visible,10,not_sac,round seed/berry on ground
+inat_776265507,male_sacs_visible,11,not_sac,round seed/berry on ground
+inat_776265507,male_sacs_visible,12,not_sac,dead leaf debris
+inat_776265507,male_sacs_visible,13,real_sac,one sac at lower end of a hanging bunch
+inat_776265507,male_sacs_visible,14,unclear,"tiny node on main plant, too small"
+inat_776265507,male_sacs_visible,15,not_sac,leaf
+inat_776265507,male_sacs_visible,16,not_sac,leaf
+inat_776264665,unclear,1,not_sac,"coverage=none; distant stand of tall thin cannabis, some tops look like male spikes but no sacs resolvable; leaf of a weed"
+inat_776264665,unclear,2,not_sac,yellowing leaf
+inat_776264665,unclear,3,not_sac,tree leaf
+inat_776264665,unclear,4,not_sac,leaf
+inat_776264665,unclear,5,not_sac,leaf
+inat_776264665,unclear,6,not_sac,yellowing leaf
+inat_776264665,unclear,7,not_sac,fence finial
+inat_776264665,unclear,8,not_sac,leaf
+inat_776264665,unclear,9,not_sac,fence finial
+inat_776264665,unclear,10,not_sac,stone/dead leaf
+inat_776264665,unclear,11,not_sac,leaf
+inat_776264665,unclear,12,not_sac,leaf
+inat_776264665,unclear,13,not_sac,tree leaf
+inat_776264665,unclear,14,not_sac,leaf
+inat_776264665,unclear,15,not_sac,leaf
+inat_776264665,unclear,16,not_sac,leaf
+inat_776264665,unclear,17,not_sac,leaf
+inat_776264665,unclear,18,not_sac,tree leaf
+inat_776264665,unclear,19,not_sac,tree leaf
+inat_776264665,unclear,20,not_sac,fence finial
+inat_776230830,female_or_no_sacs,1,not_sac,"coverage=none; young vegetative plant, no flowers; leaf of a weed"
+inat_776230830,female_or_no_sacs,2,not_sac,weed leaf
+inat_776230830,female_or_no_sacs,3,not_sac,yellow leaf
+inat_776230830,female_or_no_sacs,4,not_sac,yellow leaf
+inat_776230830,female_or_no_sacs,5,not_sac,weed leaf
+inat_776230830,female_or_no_sacs,6,not_sac,weed leaf
+inat_776230830,female_or_no_sacs,7,not_sac,weed leaf
+inat_776230830,female_or_no_sacs,8,not_sac,yellow leaf
+inat_776230830,female_or_no_sacs,9,not_sac,leaf
+inat_776230830,female_or_no_sacs,10,not_sac,weed leaf
+inat_776230830,female_or_no_sacs,11,not_sac,small pale leaf
+inat_776231929,female_or_no_sacs,1,not_sac,"coverage=none; young vegetative plants, no flowers; leaf base at stem"
+inat_776231929,female_or_no_sacs,2,not_sac,weed bud/leaf
+inat_776231929,female_or_no_sacs,3,not_sac,sunlit leaf
+inat_776231929,female_or_no_sacs,4,not_sac,blurred leaf
+inat_776231929,female_or_no_sacs,5,not_sac,weed leaf
+inat_776231929,female_or_no_sacs,6,not_sac,leaf
+inat_776231929,female_or_no_sacs,7,not_sac,sunlit spot through leaf hole
+inat_775955854,unclear,1,not_sac,"coverage=none; distant blurred stand of cannabis, pale specks in canopy could be male flowers but nothing resolvable; pale weed leaf"
+inat_775955854,unclear,2,not_sac,pale weed leaf
+inat_775955854,unclear,3,not_sac,leaf
+inat_775955854,unclear,4,not_sac,weed leaf/stem
+inat_775959279,female_or_no_sacs,,,"coverage=none; seedling, leaves only"
+inat_775850339,unclear,1,not_sac,"coverage=none; distant stand of cannabis in harsh light, sex and sacs not resolvable; pale stone/dead leaf"
+inat_775850339,unclear,2,not_sac,pale stone/dead leaf
+inat_775850339,unclear,3,not_sac,yellow leaf
+inat_775850339,unclear,4,unclear,"tiny pale blob, too small"
+inat_775850339,unclear,5,unclear,"tiny pale blob in canopy, too small"
+inat_775850339,unclear,6,unclear,"tiny pale blob at image edge, too small"
+inat_775850339,unclear,7,unclear,"tiny pale blob in canopy, too small"
+inat_775830957,female_or_no_sacs,1,not_sac,"coverage=none; female plant, spikes of calyxes with hairs, whole photo checked; bead-like strings at left and right are nettle flowers; leaf"
+inat_775830957,female_or_no_sacs,2,not_sac,nettle flower string
+inat_775830957,female_or_no_sacs,3,not_sac,yellow leaf of another plant
+inat_775830957,female_or_no_sacs,4,not_sac,female calyx / stem
+inat_775830957,female_or_no_sacs,5,not_sac,stem / bract of female spike
+inat_775830957,female_or_no_sacs,6,not_sac,nettle flower string
+inat_775830957,female_or_no_sacs,7,not_sac,female calyx
+inat_775830957,female_or_no_sacs,8,not_sac,leaf
+inat_775830957,female_or_no_sacs,9,not_sac,leaf
+inat_775830957,female_or_no_sacs,10,not_sac,leaf
+inat_775830957,female_or_no_sacs,11,not_sac,female calyx with hairs
+inat_775830957,female_or_no_sacs,12,not_sac,leaf
+inat_775830957,female_or_no_sacs,13,not_sac,leaf
+inat_775830957,female_or_no_sacs,14,not_sac,leaf
+inat_775830957,female_or_no_sacs,15,not_sac,female calyx with hairs
+inat_775830957,female_or_no_sacs,16,not_sac,shadow gap
+inat_775830957,female_or_no_sacs,17,not_sac,yellow nettle leaf
+inat_775830957,female_or_no_sacs,18,not_sac,leaf

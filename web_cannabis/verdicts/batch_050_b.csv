@@ -1,0 +1,118 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_751727780,unclear,1,unclear,"coverage=none; blurry round green buds near top (possibly male buds or calyxes) and brown dried flower clusters; cannot tell sex"
+inat_751727780,unclear,2,not_sac,dried curled leaf/stem
+inat_751727780,unclear,3,not_sac,leaf
+inat_751727780,unclear,4,unclear,blurry round bud
+inat_751727780,unclear,5,not_sac,leaf
+inat_751727780,unclear,6,not_sac,leaf
+inat_751727807,female_or_no_sacs,1,not_sac,"coverage=none; same plant as inat_751727780 seen from afar; top looks like seeded female cola with pointed bracts, dried brown clusters; no male sacs seen; box on other plant leaves"
+inat_751727807,female_or_no_sacs,2,not_sac,other plant
+inat_751727807,female_or_no_sacs,3,not_sac,background weeds at edge
+inat_751571609,unclear,1,unclear,"coverage=none; plant has tight clusters of round hairless buds that look like male flower buds but too blurred to be sure; possible regions: x 450-540 y 230-350 (~20 buds); x 410-470 y 100-170 (~10); x 680-800 y 70-115 (~10); x 585-665 y 1370-1475 (~15); yellowish bud behind leaf"
+inat_751571609,unclear,2,not_sac,leaf
+inat_751571609,unclear,3,unclear,blurry bud in top cluster
+inat_751571609,unclear,4,not_sac,leaves
+inat_751571609,unclear,5,not_sac,leaves
+inat_751571609,unclear,6,unclear,inside top bud cluster; blurry
+inat_751571609,unclear,7,not_sac,leaves
+inat_751571609,unclear,8,not_sac,leaf
+inat_751571609,unclear,9,unclear,dark blurry structure at node
+inat_751571609,unclear,10,unclear,dark blurry structure at node
+inat_751571609,unclear,11,unclear,inside top bud cluster; blurry
+inat_751571609,unclear,12,unclear,dark blurry structure at node
+inat_751568241,female_or_no_sacs,1,not_sac,coverage=none; vegetative plant; leaf bud
+inat_751568241,female_or_no_sacs,2,not_sac,leaf
+inat_751568241,female_or_no_sacs,3,not_sac,leaf/stem
+inat_751568241,female_or_no_sacs,4,not_sac,leaf stalk
+inat_751568241,female_or_no_sacs,5,not_sac,leaf
+inat_751355135,female_or_no_sacs,,,coverage=none; vegetative leaves only
+inat_751355139,not_cannabis_or_unusable,,,coverage=none; very blurred leaf through a loupe/tube
+inat_751224387,male_sacs_visible,1,real_sac,"coverage=partial; missed: x 100-240 y 240-420 (~30 sacs/open flowers, out of focus); x 530-650 y 160-220 (~10 sacs); x 400-480 y 680-760 (~8 sacs); x 600-690 y 1150-1260 (~15 sacs); x 720-790 y 1250-1370 (~10 sacs); x 480-560 y 1090-1130 (~3 sacs); plus unboxed sacs within the boxed clusters"
+inat_751224387,male_sacs_visible,2,real_sac,
+inat_751224387,male_sacs_visible,3,real_sac,
+inat_751224387,male_sacs_visible,4,real_sac,
+inat_751224387,male_sacs_visible,5,real_sac,
+inat_751224387,male_sacs_visible,6,real_sac,
+inat_751224387,male_sacs_visible,7,real_sac,
+inat_751224387,male_sacs_visible,8,real_sac,
+inat_751224387,male_sacs_visible,9,real_sac,
+inat_751224387,male_sacs_visible,10,real_sac,
+inat_751224387,male_sacs_visible,11,real_sac,
+inat_751224387,male_sacs_visible,12,real_sac,
+inat_751224387,male_sacs_visible,13,not_sac,off target (stem/background)
+inat_751224387,male_sacs_visible,14,real_sac,sac seen sideways
+inat_751224387,male_sacs_visible,15,unclear,small dark bud
+inat_751224387,male_sacs_visible,16,real_sac,
+inat_751224387,male_sacs_visible,17,real_sac,
+inat_751224387,male_sacs_visible,18,real_sac,
+inat_751224387,male_sacs_visible,19,real_sac,
+inat_751224387,male_sacs_visible,20,unclear,pale sepals; maybe open flower
+inat_751224387,male_sacs_visible,21,real_sac,
+inat_751224387,male_sacs_visible,22,real_sac,
+inat_751224387,male_sacs_visible,23,real_sac,cluster
+inat_751224387,male_sacs_visible,24,unclear,small box between sacs
+inat_751224387,male_sacs_visible,25,real_sac,
+inat_751224387,male_sacs_visible,26,real_sac,
+inat_751224387,male_sacs_visible,27,unclear,out-of-focus round blob
+inat_751224387,male_sacs_visible,28,unclear,mostly stem; bud at top edge
+inat_751224387,male_sacs_visible,29,real_sac,
+inat_751224387,male_sacs_visible,30,real_sac,
+inat_751224387,male_sacs_visible,31,real_sac,cluster
+inat_751224387,male_sacs_visible,32,unclear,pale elongated part among open flower sepals
+inat_751224387,male_sacs_visible,33,real_sac,cluster
+inat_751224387,male_sacs_visible,34,not_sac,stem/background
+inat_751224387,male_sacs_visible,35,real_sac,
+inat_751224387,male_sacs_visible,36,real_sac,
+inat_751224387,male_sacs_visible,37,real_sac,
+inat_751224387,male_sacs_visible,38,real_sac,
+inat_751224387,male_sacs_visible,39,unclear,small bud on stem
+inat_751224387,male_sacs_visible,40,real_sac,
+inat_751224387,male_sacs_visible,41,real_sac,sac seen sideways
+inat_751224387,male_sacs_visible,42,unclear,edge of sac only
+inat_751224387,male_sacs_visible,43,real_sac,sac seen sideways
+inat_751224387,male_sacs_visible,44,real_sac,
+inat_751224387,male_sacs_visible,45,real_sac,
+inat_751224387,male_sacs_visible,46,real_sac,cluster
+inat_751224387,male_sacs_visible,47,real_sac,
+inat_751224387,male_sacs_visible,48,real_sac,
+inat_751224387,male_sacs_visible,49,real_sac,open male flower
+inat_751224387,male_sacs_visible,50,real_sac,cluster
+inat_751224387,male_sacs_visible,51,real_sac,
+inat_751224387,male_sacs_visible,52,unclear,partial dark sac
+inat_751224387,male_sacs_visible,53,real_sac,
+inat_751224387,male_sacs_visible,54,not_sac,leaf
+inat_751224387,male_sacs_visible,55,real_sac,open male flower
+inat_751224387,male_sacs_visible,56,not_sac,stem
+inat_751224387,male_sacs_visible,57,real_sac,
+inat_751224387,male_sacs_visible,58,real_sac,cluster
+inat_751224387,male_sacs_visible,59,real_sac,
+inat_751224387,male_sacs_visible,60,unclear,large box over sacs and leaves
+inat_751224387,male_sacs_visible,61,real_sac,
+inat_751224387,male_sacs_visible,62,not_sac,off target
+inat_751224387,male_sacs_visible,63,not_sac,off target
+inat_751013081,female_or_no_sacs,1,not_sac,coverage=none; young vegetative plant among shrubs; box on other plant
+inat_751013081,female_or_no_sacs,2,not_sac,other plant
+inat_751012957,female_or_no_sacs,1,not_sac,coverage=none; young vegetative plant; bud of other shrub
+inat_751012957,female_or_no_sacs,2,not_sac,dead leaf
+inat_751012957,female_or_no_sacs,3,not_sac,dead leaf
+inat_751012957,female_or_no_sacs,4,not_sac,dead leaf
+inat_751012957,female_or_no_sacs,5,not_sac,dead leaf
+inat_750997453,unclear,1,not_sac,"coverage=none; plant mostly vegetative/early; tiny node clusters (e.g. at box 11) too small to tell male from female; box on stone"
+inat_750997453,unclear,2,not_sac,stone
+inat_750997453,unclear,3,not_sac,stone
+inat_750997453,unclear,4,not_sac,leaf
+inat_750997453,unclear,5,not_sac,stone
+inat_750997453,unclear,6,not_sac,stone
+inat_750997453,unclear,7,not_sac,stone
+inat_750997453,unclear,8,not_sac,stone
+inat_750997453,unclear,9,not_sac,node/stipule
+inat_750997453,unclear,10,not_sac,node/growth tip
+inat_750997453,unclear,11,unclear,tiny curled node bud cluster
+inat_750997453,unclear,12,not_sac,leaf
+inat_750997453,unclear,13,not_sac,node
+inat_750997453,unclear,14,not_sac,leaf
+inat_750997453,unclear,15,not_sac,stone
+inat_750997453,unclear,16,not_sac,node in shadow
+inat_750997453,unclear,17,not_sac,stone
+inat_750997453,unclear,18,not_sac,node/leaf
+inat_750997453,unclear,19,not_sac,growth tip

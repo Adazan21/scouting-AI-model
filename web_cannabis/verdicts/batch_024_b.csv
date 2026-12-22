@@ -1,0 +1,41 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_246714604,female_or_no_sacs,1,not_sac,"coverage=none; young leafy cannabis raceme in centre shows no hanging sacs or open male flowers (likely female/pre-flower); all boxes on other weeds/background; box 1 background twig"
+inat_246714604,female_or_no_sacs,2,not_sac,blurred background
+inat_246714604,female_or_no_sacs,3,not_sac,other plant
+inat_246714604,female_or_no_sacs,4,not_sac,background twig
+inat_246714604,female_or_no_sacs,5,not_sac,background
+inat_246714604,female_or_no_sacs,6,not_sac,other plant flower cluster (goosefoot-like)
+inat_246714604,female_or_no_sacs,7,not_sac,background
+inat_246714604,female_or_no_sacs,8,not_sac,other plant
+inat_246714604,female_or_no_sacs,9,not_sac,dry stems
+inat_246714604,female_or_no_sacs,10,not_sac,other plant flower cluster
+inat_246714604,female_or_no_sacs,11,not_sac,blurred other plant
+inat_246714604,female_or_no_sacs,12,not_sac,other plant stem
+inat_246714604,female_or_no_sacs,13,not_sac,dry grass
+inat_246714604,female_or_no_sacs,14,not_sac,background
+inat_246714604,female_or_no_sacs,15,not_sac,other plant leaves
+inat_237061503,female_or_no_sacs,,,"coverage=none; female bud with orange/white pistils, resinous leaves"
+inat_237061524,female_or_no_sacs,,,"coverage=none; cut female top with brown pistils on concrete"
+inat_234330500,unclear,,,"coverage=none; flowers too blurred to tell: round ridged buds with pale spreading structures could be male flowers or seeded female calyxes with dried pistils; same observation as 234330528/234330556 which are seeded female; if male, region x 650-1150 y 300-1230"
+inat_234330528,female_or_no_sacs,1,not_sac,"coverage=none; seeded female (mottled seed in bract, hairy pointed bracts); box 1 blurred background"
+inat_234330528,female_or_no_sacs,2,not_sac,background and leaf
+inat_234330556,female_or_no_sacs,1,not_sac,"coverage=none; hand-lens macro of hairy female calyxes with white pistil; box 1 blurred leaf at lens edge"
+inat_234130560,male_sacs_visible,1,real_sac,"coverage=partial; cluster of round ridged male buds at tip; missed: x 480-850 y 410-1080 (~40 sacs, whole inflorescence)"
+inat_234130560,male_sacs_visible,2,unclear,leafy tip with small buds; box mostly leaves
+inat_230781575,male_sacs_visible,1,not_sac,"coverage=partial; blurred background vegetation at right edge; missed: x 250-750 y 150-500 (~15 sacs and open male flowers)"
+inat_230781575,male_sacs_visible,2,real_sac,ridged hanging male bud at top edge
+inat_230781575,male_sacs_visible,3,not_sac,blurred background
+inat_230781575,male_sacs_visible,4,not_sac,leaf
+inat_230781575,male_sacs_visible,5,not_sac,blurred background
+inat_230781575,male_sacs_visible,6,not_sac,leaf serration/shadow
+inat_230781575,male_sacs_visible,7,not_sac,leaf tip over finger
+inat_230781575,male_sacs_visible,8,not_sac,leaf/background
+inat_230781575,male_sacs_visible,9,not_sac,blurred background
+inat_230781575,male_sacs_visible,10,not_sac,blurred background
+inat_230781575,male_sacs_visible,11,not_sac,blurred background
+inat_230781575,male_sacs_visible,12,not_sac,blurred background
+inat_230781575,male_sacs_visible,13,unclear,pale structure under open male flower (sepal edge or bud); off-centre
+inat_229850684,unclear,1,unclear,"coverage=none; small rounded buds without visible hairs at node clusters could be early male buds but too blurred to rule out female calyxes; possible region x 700-1000 y 100-400; box 1 small bud at tip"
+inat_229850684,unclear,2,not_sac,leaf edge against palm
+inat_229850684,unclear,3,unclear,small bud cluster at tip (overlaps box 1)
+inat_229850667,unclear,1,not_sac,"coverage=none; whole plant seen from distance, leafy colas, flowers too small to tell male from female (same obs as 229850684); box 1 leaf against sky"

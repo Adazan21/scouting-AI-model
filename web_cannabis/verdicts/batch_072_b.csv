@@ -1,0 +1,128 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_730016459,male_sacs_visible,1,not_sac,coverage=partial; foreground plant is female seeded; male sacs only on out-of-focus background branch at top; missed: x 610-660 y 160-260 (~2 sacs); x 1100-1150 y 40-90 (~2 sacs); seed/seeded female calyx in female bud
+inat_730016459,male_sacs_visible,2,real_sac,"cluster; background male branch, slightly blurred"
+inat_730016459,male_sacs_visible,3,not_sac,seeded female calyx
+inat_730016459,male_sacs_visible,4,real_sac,background male branch
+inat_730016459,male_sacs_visible,5,unclear,"box much larger than the sac, mostly background"
+inat_730014728,female_or_no_sacs,1,not_sac,coverage=none; distant cannabis plants with tight spiky (female-looking) colas; no hanging male bunches seen; leaf of other plant (vine/shrub)
+inat_730014728,female_or_no_sacs,2,not_sac,leaf of other plant (vine/shrub)
+inat_730014728,female_or_no_sacs,3,not_sac,leaf of other plant (vine/shrub)
+inat_730014728,female_or_no_sacs,4,not_sac,leaf of other plant (vine/shrub)
+inat_730014728,female_or_no_sacs,5,not_sac,leaf of other plant (vine/shrub)
+inat_730014728,female_or_no_sacs,6,not_sac,leaf of other plant (vine/shrub)
+inat_730014728,female_or_no_sacs,7,not_sac,leaf of other plant (vine/shrub)
+inat_730014728,female_or_no_sacs,8,not_sac,leaf of other plant (vine/shrub)
+inat_730014728,female_or_no_sacs,9,not_sac,leaf of other plant (vine/shrub)
+inat_730014728,female_or_no_sacs,10,not_sac,leaf of other plant (vine/shrub)
+inat_730014728,female_or_no_sacs,11,not_sac,leaf / other plant
+inat_730014728,female_or_no_sacs,12,not_sac,leaf of other plant (vine/shrub)
+inat_730014728,female_or_no_sacs,13,not_sac,leaf of other plant (vine/shrub)
+inat_730014728,female_or_no_sacs,14,not_sac,leaf / other plant
+inat_730014728,female_or_no_sacs,15,not_sac,leaf of other plant (vine/shrub)
+inat_730014728,female_or_no_sacs,16,not_sac,leaf of other plant (vine/shrub)
+inat_730014728,female_or_no_sacs,17,not_sac,leaf / other plant
+inat_730014728,female_or_no_sacs,18,not_sac,leaf of other plant (vine/shrub)
+inat_730014728,female_or_no_sacs,19,not_sac,leaf / other plant
+inat_730014728,female_or_no_sacs,20,not_sac,leaf / other plant
+inat_730014728,female_or_no_sacs,21,not_sac,leaf of other plant (vine/shrub)
+inat_730014728,female_or_no_sacs,22,not_sac,leaf / other plant
+inat_730014728,female_or_no_sacs,23,not_sac,leaf / other plant
+inat_730014728,female_or_no_sacs,24,not_sac,leaf of other plant (vine/shrub)
+inat_730014728,female_or_no_sacs,25,not_sac,leaf of other plant (vine/shrub)
+inat_730014728,female_or_no_sacs,26,not_sac,leaf of other plant (vine/shrub)
+inat_730014728,female_or_no_sacs,27,not_sac,leaf of other plant (vine/shrub)
+inat_730014781,female_or_no_sacs,1,not_sac,"coverage=none; cannabis is female with seeds and dried pistils; pale buds are a climbing vine; bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,2,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,3,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,4,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,5,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,6,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,7,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,8,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,9,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,10,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,11,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,12,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,13,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,14,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,15,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,16,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,17,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,18,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,19,not_sac,female cannabis cola
+inat_730014781,female_or_no_sacs,20,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,21,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,22,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,23,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,24,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,25,not_sac,dried bit on stem
+inat_730014781,female_or_no_sacs,26,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,27,not_sac,"bud/fruit of twining bindweed-like vine (white flowers), not cannabis"
+inat_730014781,female_or_no_sacs,28,not_sac,leaf centre
+inat_730014069,female_or_no_sacs,1,not_sac,"coverage=none; distant cannabis plant, tops look female (pointed calyxes, same observation as inat_730014119 which is female); other plant (soapwort-like flower buds/leaves)"
+inat_730014069,female_or_no_sacs,2,not_sac,other plant (soapwort-like flower buds/leaves)
+inat_730014069,female_or_no_sacs,3,not_sac,other plant (soapwort-like flower buds/leaves)
+inat_730014069,female_or_no_sacs,4,not_sac,leaf / debris / other plant
+inat_730014069,female_or_no_sacs,5,not_sac,leaf / debris / other plant
+inat_730014069,female_or_no_sacs,6,not_sac,leaf / debris / other plant
+inat_730014069,female_or_no_sacs,7,not_sac,leaf / debris / other plant
+inat_730014069,female_or_no_sacs,8,not_sac,other plant (soapwort-like flower buds/leaves)
+inat_730014069,female_or_no_sacs,9,not_sac,other plant (soapwort-like flower buds/leaves)
+inat_730014069,female_or_no_sacs,10,not_sac,other plant (soapwort-like flower buds/leaves)
+inat_730014069,female_or_no_sacs,11,not_sac,other plant (soapwort-like flower buds/leaves)
+inat_730014069,female_or_no_sacs,12,not_sac,other plant (soapwort-like flower buds/leaves)
+inat_730014069,female_or_no_sacs,13,not_sac,leaf / debris / other plant
+inat_730014069,female_or_no_sacs,14,not_sac,leaf / debris / other plant
+inat_730014069,female_or_no_sacs,15,not_sac,other plant (soapwort-like flower buds/leaves)
+inat_730014069,female_or_no_sacs,16,not_sac,other plant (soapwort-like flower buds/leaves)
+inat_730014069,female_or_no_sacs,17,not_sac,leaf / debris / other plant
+inat_730014069,female_or_no_sacs,18,not_sac,leaf / debris / other plant
+inat_730014069,female_or_no_sacs,19,not_sac,other plant (soapwort-like flower buds/leaves)
+inat_730014069,female_or_no_sacs,20,not_sac,other plant (soapwort-like flower buds/leaves)
+inat_730014069,female_or_no_sacs,21,not_sac,other plant (soapwort-like flower buds/leaves)
+inat_730014069,female_or_no_sacs,22,not_sac,other plant (soapwort-like flower buds/leaves)
+inat_730014069,female_or_no_sacs,23,not_sac,leaf / debris / other plant
+inat_730014069,female_or_no_sacs,24,not_sac,other plant (soapwort-like flower buds/leaves)
+inat_730014069,female_or_no_sacs,25,not_sac,other plant (soapwort-like flower buds/leaves)
+inat_730014119,female_or_no_sacs,1,not_sac,coverage=none; female plant with white pistils at nodes; stipule/node bud
+inat_730014119,female_or_no_sacs,2,not_sac,leaf bud in female node
+inat_729970983,unclear,1,not_sac,coverage=none; dense stand; flower clusters too small/blurred to tell male (round buds) from female; no clear sacs; leaf
+inat_729970983,unclear,2,unclear,blurred flower cluster; sex not determinable
+inat_729970983,unclear,3,unclear,blurred flower cluster
+inat_729970983,unclear,4,unclear,blurred brownish cluster
+inat_729970983,unclear,5,unclear,blurred brownish cluster
+inat_729970983,unclear,6,unclear,blurred small cluster
+inat_729970983,unclear,7,not_sac,leaves
+inat_729970983,unclear,8,not_sac,leaves
+inat_729970983,unclear,9,unclear,blurred flower cluster
+inat_729970983,unclear,10,not_sac,leaf
+inat_729848468,female_or_no_sacs,,,"coverage=none; young vegetative plant, no flowers"
+inat_729848524,female_or_no_sacs,1,not_sac,coverage=none; small vegetative seedling; debris on bark
+inat_729848524,female_or_no_sacs,2,not_sac,soil/debris
+inat_729740833,female_or_no_sacs,1,not_sac,coverage=none; female seeded plant; grey clustered spike at right is another plant (mugwort-like); seeded female calyx (purple dried pistils)
+inat_729740833,female_or_no_sacs,2,not_sac,seeded female calyx (purple dried pistils)
+inat_729740833,female_or_no_sacs,3,not_sac,seeded female calyx (purple dried pistils)
+inat_729740833,female_or_no_sacs,4,not_sac,seeded female calyx (purple dried pistils)
+inat_729740833,female_or_no_sacs,5,not_sac,seeded female calyx (purple dried pistils)
+inat_729740833,female_or_no_sacs,6,not_sac,female top with pistils
+inat_729740833,female_or_no_sacs,7,not_sac,seeded female calyx (purple dried pistils)
+inat_729740833,female_or_no_sacs,8,not_sac,seeded female calyx
+inat_729740833,female_or_no_sacs,9,not_sac,seeded female calyx (purple dried pistils)
+inat_729740869,female_or_no_sacs,1,not_sac,coverage=none; female seeded plant (same observation as inat_729740833); seeded female calyx / female bud
+inat_729740869,female_or_no_sacs,2,not_sac,seeded female calyx / female bud
+inat_729740869,female_or_no_sacs,3,not_sac,seeded female calyx / female bud
+inat_729740869,female_or_no_sacs,4,not_sac,seeded female calyx / female bud
+inat_729740869,female_or_no_sacs,5,not_sac,seeded female calyx / female bud
+inat_729740869,female_or_no_sacs,6,not_sac,background leaf
+inat_729740869,female_or_no_sacs,7,not_sac,seeded female calyx / female bud
+inat_729740869,female_or_no_sacs,8,not_sac,seeded female calyx / female bud
+inat_729740869,female_or_no_sacs,9,not_sac,seeded female calyx / female bud
+inat_729740869,female_or_no_sacs,10,not_sac,seeded female calyx / female bud
+inat_729740869,female_or_no_sacs,11,not_sac,seeded female calyx / female bud
+inat_729740869,female_or_no_sacs,12,not_sac,seeded female calyx / female bud
+inat_729740869,female_or_no_sacs,13,not_sac,seeded female calyx / female bud
+inat_729740869,female_or_no_sacs,14,not_sac,seeded female calyx / female bud
+inat_729740869,female_or_no_sacs,15,not_sac,seeded female calyx / female bud
+inat_729740869,female_or_no_sacs,16,not_sac,seeded female calyx / female bud
+inat_729740869,female_or_no_sacs,17,not_sac,seeded female calyx / female bud
+inat_729740869,female_or_no_sacs,18,not_sac,seeded female calyx / female bud

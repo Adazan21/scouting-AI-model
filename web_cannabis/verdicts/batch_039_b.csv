@@ -1,0 +1,98 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_770831204,unclear,1,not_sac,coverage=none; distant plant with leafy pointed-bract spikes (looks female/seeding) but small round pale blobs on lower branches x 650-900 y 600-800 too blurred to rule out sacs; leaf on ground
+inat_770831204,unclear,2,not_sac,pale stone/debris on soil
+inat_770831204,unclear,3,not_sac,weed leaf on ground
+inat_770515023,female_or_no_sacs,1,not_sac,"coverage=none; cannabis shows only leafy pointed-bract tops, no hanging sacs; round-grained spikes are a grass/weed seed head, not cannabis; bud of neighbouring broadleaf weed"
+inat_770515023,female_or_no_sacs,2,not_sac,bud of neighbouring broadleaf weed
+inat_770515023,female_or_no_sacs,3,not_sac,grain on weed seed spike
+inat_770515023,female_or_no_sacs,4,not_sac,grain on weed seed spike
+inat_770515023,female_or_no_sacs,5,not_sac,grain on weed seed spike
+inat_770515023,female_or_no_sacs,6,not_sac,grain on weed seed spike
+inat_770515023,female_or_no_sacs,7,not_sac,brown object by shoe
+inat_770515023,female_or_no_sacs,8,not_sac,weed seed spike at edge
+inat_770515023,female_or_no_sacs,9,not_sac,weed spike stalk
+inat_770515023,female_or_no_sacs,10,not_sac,weed leaf
+inat_770515023,female_or_no_sacs,11,not_sac,grass/weed bud on ground
+inat_770515023,female_or_no_sacs,12,not_sac,weed seed spike at edge
+inat_770515023,female_or_no_sacs,13,not_sac,weed leaf
+inat_770515023,female_or_no_sacs,14,not_sac,yellowed weed leaf
+inat_770515023,female_or_no_sacs,15,not_sac,cannabis leaf node
+inat_770515023,female_or_no_sacs,16,not_sac,grass at edge
+inat_770515023,female_or_no_sacs,17,not_sac,grass blade
+inat_770515023,female_or_no_sacs,18,not_sac,grains on weed seed spike
+inat_770515023,female_or_no_sacs,19,not_sac,weed leaf
+inat_770506117,male_sacs_visible,1,not_sac,"coverage=partial; distant male plants with open panicles; missed: x 290-600 y 190-800 (~300 sacs, whole panicle of tall plant); x 700-900 y 500-900 (~150 sacs, second male plant); x 235-270 y 660-710 (~15 sacs, small panicle); stem/leaf in shade"
+inat_770506117,male_sacs_visible,2,not_sac,dark leaf whorl
+inat_770506117,male_sacs_visible,3,not_sac,dark foliage
+inat_770506117,male_sacs_visible,4,not_sac,leaf
+inat_770506117,male_sacs_visible,5,not_sac,dark foliage
+inat_770506117,male_sacs_visible,6,unclear,"pale dots in shade, too small"
+inat_770506117,male_sacs_visible,7,not_sac,dark foliage
+inat_770506117,male_sacs_visible,8,real_sac,"cluster; tiny, tip of male panicle"
+inat_770506117,male_sacs_visible,9,not_sac,leaf
+inat_770506117,male_sacs_visible,10,not_sac,leaf whorl / growth tip
+inat_770506117,male_sacs_visible,11,not_sac,growth tip
+inat_770506117,male_sacs_visible,12,not_sac,leaves
+inat_770506117,male_sacs_visible,13,not_sac,leaf
+inat_770506117,male_sacs_visible,14,unclear,"pale round dots in shade, possibly sacs, too small"
+inat_770506117,male_sacs_visible,15,not_sac,dark foliage
+inat_770506117,male_sacs_visible,16,real_sac,cluster; tip of male panicle
+inat_770506117,male_sacs_visible,17,not_sac,grass/stem
+inat_770506117,male_sacs_visible,18,not_sac,stem
+inat_770506117,male_sacs_visible,19,real_sac,"tiny, in male panicle against girder"
+inat_770506117,male_sacs_visible,20,unclear,"dark, too small"
+inat_770506117,male_sacs_visible,21,not_sac,leaf
+inat_770506117,male_sacs_visible,22,unclear,"pale round dots in shade, possibly sacs, too small"
+inat_770506117,male_sacs_visible,23,not_sac,dark foliage
+inat_770506117,male_sacs_visible,24,not_sac,dark foliage
+inat_770452414,male_sacs_visible,1,not_sac,"coverage=none; male plant, soft focus, open flowers with dangling stamens and pale oval sacs; missed: x 540-680 y 480-620 (~8 open flowers/sacs); x 300-440 y 770-900 (~10 sacs); x 620-710 y 230-350 (~4); x 30-260 y 130-460 (~30 sacs, out of focus pinkish clusters); out-of-focus background blob"
+inat_770452414,male_sacs_visible,2,unclear,"blurred oval in pinkish male cluster, out of focus"
+inat_770452414,male_sacs_visible,3,not_sac,leaf serrations
+inat_770444672,female_or_no_sacs,,,"coverage=none; seedling, leaves only"
+inat_770427471,female_or_no_sacs,,,"coverage=none; young vegetative plant, leaves only"
+inat_770326522,female_or_no_sacs,1,not_sac,coverage=none; young vegetative cannabis among other plants; dead leaf / other plant
+inat_770326522,female_or_no_sacs,2,not_sac,other plant bud
+inat_770326522,female_or_no_sacs,3,not_sac,debris under leaf
+inat_770326522,female_or_no_sacs,4,not_sac,other plant leaves
+inat_770326522,female_or_no_sacs,5,not_sac,other plant bud
+inat_770326522,female_or_no_sacs,6,not_sac,debris under leaf
+inat_770326522,female_or_no_sacs,7,not_sac,other plant buds
+inat_770326522,female_or_no_sacs,8,not_sac,other plant leaf
+inat_769948862,male_sacs_visible,1,unclear,"coverage=partial; male plants at left and lower left, tall foreground plant has no sacs; missed: x 240-460 y 450-800 (~150 sacs, male panicles against sky); x 80-420 y 800-1460 (~150 sacs, male plants in the stand); two tiny pale ovals in shade, probably sacs, overlaps 4"
+inat_769948862,male_sacs_visible,2,unclear,"pale blobs in foliage, too small"
+inat_769948862,male_sacs_visible,3,not_sac,leaf node of tall plant
+inat_769948862,male_sacs_visible,4,unclear,"two tiny pale ovals in shade, probably sacs, overlaps 1"
+inat_769948862,male_sacs_visible,5,real_sac,cluster; male panicle against sky
+inat_769948862,male_sacs_visible,6,not_sac,growth tip
+inat_769948862,male_sacs_visible,7,unclear,pale speck in shade
+inat_769948862,male_sacs_visible,8,real_sac,round sac in male cluster
+inat_769948862,male_sacs_visible,9,not_sac,leaf node of tall plant
+inat_769948860,male_sacs_visible,1,not_sac,"coverage=none; field view, male panicles in the stand; missed: x 350-600 y 220-1100 (~300 sacs, several male panicles, small); yellow-green bracts of spurge"
+inat_769948860,male_sacs_visible,2,not_sac,yellow-green bracts of spurge
+inat_769948860,male_sacs_visible,3,not_sac,yellow-green bracts of spurge
+inat_769948860,male_sacs_visible,4,not_sac,yellow spurge bract
+inat_769948860,male_sacs_visible,5,not_sac,folded young leaves
+inat_769948860,male_sacs_visible,6,not_sac,yellow leaf / spurge
+inat_769866417,female_or_no_sacs,1,not_sac,"coverage=none; vegetative cannabis from above, all boxes on surrounding plants; leaf/bud/flower of other plant"
+inat_769866417,female_or_no_sacs,2,not_sac,leaf/bud/flower of other plant
+inat_769866417,female_or_no_sacs,3,not_sac,leaf/bud/flower of other plant
+inat_769866417,female_or_no_sacs,4,not_sac,leaf/bud/flower of other plant
+inat_769866417,female_or_no_sacs,5,not_sac,leaf/bud/flower of other plant
+inat_769866417,female_or_no_sacs,6,not_sac,leaf/bud/flower of other plant
+inat_769866417,female_or_no_sacs,7,not_sac,leaf/bud/flower of other plant
+inat_769866417,female_or_no_sacs,8,not_sac,leaf/bud/flower of other plant
+inat_769866417,female_or_no_sacs,9,not_sac,leaf/bud/flower of other plant
+inat_769866417,female_or_no_sacs,10,not_sac,leaf/bud/flower of other plant
+inat_769866417,female_or_no_sacs,11,not_sac,leaf/bud/flower of other plant
+inat_769866417,female_or_no_sacs,12,not_sac,leaf/bud/flower of other plant
+inat_769866417,female_or_no_sacs,13,not_sac,leaf/bud/flower of other plant
+inat_769866417,female_or_no_sacs,14,not_sac,leaf/bud/flower of other plant
+inat_769866417,female_or_no_sacs,15,not_sac,leaf/bud/flower of other plant
+inat_769866417,female_or_no_sacs,16,not_sac,leaf/bud/flower of other plant
+inat_769866417,female_or_no_sacs,17,not_sac,leaf/bud/flower of other plant
+inat_769866417,female_or_no_sacs,18,not_sac,leaf/bud/flower of other plant
+inat_769866417,female_or_no_sacs,19,not_sac,leaf/bud/flower of other plant
+inat_769866417,female_or_no_sacs,20,not_sac,leaf/bud/flower of other plant
+inat_769866417,female_or_no_sacs,21,not_sac,leaf/bud/flower of other plant
+inat_769866417,female_or_no_sacs,22,not_sac,leaf/bud/flower of other plant
+inat_769866417,female_or_no_sacs,23,not_sac,leaf/bud/flower of other plant

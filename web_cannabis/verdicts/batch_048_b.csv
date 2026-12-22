@@ -1,0 +1,48 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_755114372,female_or_no_sacs,1,not_sac,"coverage=none; female plant with white-haired calyx clusters, no male sacs seen; box on leaf-stalk junction"
+inat_755114372,female_or_no_sacs,2,not_sac,leaf/stipule at node
+inat_755114372,female_or_no_sacs,3,not_sac,grass blade at image edge
+inat_755114372,female_or_no_sacs,4,not_sac,dark hole/damaged leaf
+inat_755114372,female_or_no_sacs,5,not_sac,grass/stem background
+inat_755114372,female_or_no_sacs,6,not_sac,leaf at node
+inat_755112555,unclear,,,"coverage=none; blurry close-up of hemp with loose shriveled flower clusters; cannot tell spent male flowers from seeded female calyxes"
+inat_755053556,unclear,1,not_sac,"coverage=none; flowering hemp patch, node clusters are yellow-green knobby buds that may be young male flower clusters but too small/soft to resolve; no clear sac; box on grass"
+inat_755053556,unclear,2,unclear,small node bud cluster; too small to tell male/female
+inat_755053556,unclear,3,unclear,pale flower cluster upper left; too blurry
+inat_755053556,unclear,4,unclear,node bud cluster; too small to tell
+inat_755053556,unclear,5,not_sac,leaf/background
+inat_755053556,unclear,6,unclear,node bud cluster; too small to tell
+inat_755053556,unclear,7,unclear,flower cluster; too blurry
+inat_755053556,unclear,8,unclear,node bud cluster; too small to tell
+inat_755053556,unclear,9,unclear,"node bud cluster, box larger; too small to tell"
+inat_755053556,unclear,10,not_sac,leaf
+inat_755053556,unclear,11,unclear,node bud cluster; too small to tell
+inat_755053556,unclear,12,not_sac,leaves/background
+inat_755053556,unclear,13,unclear,node bud cluster; too small to tell
+inat_755014928,female_or_no_sacs,1,not_sac,"coverage=none; female plant with white/pinkish pistils on calyx clusters, no male sacs; box on leaf stalk"
+inat_755014928,female_or_no_sacs,2,not_sac,leaf tip at edge
+inat_755014928,female_or_no_sacs,3,not_sac,leaf/stipule
+inat_755014928,female_or_no_sacs,4,not_sac,stem/background
+inat_755014928,female_or_no_sacs,5,not_sac,female calyx with hairs
+inat_754962511,female_or_no_sacs,1,not_sac,"coverage=none; tall female hemp with dense leafy colas, no male sacs seen; box on Chenopodium (goosefoot) flower cluster in foreground"
+inat_754962511,female_or_no_sacs,2,not_sac,sky gap between leaves
+inat_754962511,female_or_no_sacs,3,not_sac,sky gap between leaves
+inat_754962511,female_or_no_sacs,4,not_sac,Chenopodium flower cluster (other plant)
+inat_754962511,female_or_no_sacs,5,not_sac,Chenopodium flower cluster (other plant)
+inat_754962511,female_or_no_sacs,6,not_sac,Chenopodium flower cluster (other plant)
+inat_754962511,female_or_no_sacs,7,not_sac,background weeds
+inat_754962511,female_or_no_sacs,8,not_sac,cola tip leaves
+inat_754962511,female_or_no_sacs,9,not_sac,female cola
+inat_754962511,female_or_no_sacs,10,not_sac,other plant against sky
+inat_754962511,female_or_no_sacs,11,not_sac,Chenopodium flower cluster (other plant)
+inat_754962511,female_or_no_sacs,12,not_sac,female cola
+inat_754962511,female_or_no_sacs,13,not_sac,leaves
+inat_754962511,female_or_no_sacs,14,not_sac,leaves
+inat_754962518,female_or_no_sacs,1,not_sac,"coverage=none; seeded female hemp (seeds visible in held bud), no male sacs; box on swollen female calyx/bract"
+inat_754962518,female_or_no_sacs,2,not_sac,Chenopodium/other plant background
+inat_754962518,female_or_no_sacs,3,not_sac,leaf serration
+inat_754907080,female_or_no_sacs,,,"coverage=none; small vegetative plant, hazy, no flowers"
+inat_754656939,female_or_no_sacs,,,"coverage=none; vegetative seedling leaves only"
+inat_754552804,female_or_no_sacs,,,"coverage=none; vegetative shoot leaves only"
+inat_754552849,female_or_no_sacs,1,not_sac,"coverage=none; vegetative shoot leaves only; box on leaf"
+inat_754552849,female_or_no_sacs,2,not_sac,leaf serration

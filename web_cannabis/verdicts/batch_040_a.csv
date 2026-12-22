@@ -1,0 +1,121 @@
+photo_id,photo_verdict,box_number,box_verdict,note
+inat_769828285,female_or_no_sacs,1,not_sac,"coverage=none; vegetative cannabis leaves in front, no flowers; leaf or dead leaf of other plants on ground"
+inat_769828285,female_or_no_sacs,2,not_sac,leaf or dead leaf of other plants on ground
+inat_769828285,female_or_no_sacs,3,not_sac,leaf or dead leaf of other plants on ground
+inat_769828285,female_or_no_sacs,4,not_sac,leaf or dead leaf of other plants on ground
+inat_769828285,female_or_no_sacs,5,not_sac,leaf or dead leaf of other plants on ground
+inat_769828285,female_or_no_sacs,6,not_sac,leaf or dead leaf of other plants on ground
+inat_769828285,female_or_no_sacs,7,not_sac,leaf or dead leaf of other plants on ground
+inat_769828285,female_or_no_sacs,8,not_sac,leaf or dead leaf of other plants on ground
+inat_769828285,female_or_no_sacs,9,not_sac,leaf or dead leaf of other plants on ground
+inat_769828285,female_or_no_sacs,10,not_sac,leaf or dead leaf of other plants on ground
+inat_769828285,female_or_no_sacs,11,not_sac,leaf or dead leaf of other plants on ground
+inat_769828285,female_or_no_sacs,12,not_sac,leaf or dead leaf of other plants on ground
+inat_769828285,female_or_no_sacs,13,not_sac,leaf or dead leaf of other plants on ground
+inat_769828285,female_or_no_sacs,14,not_sac,leaf or dead leaf of other plants on ground
+inat_769828285,female_or_no_sacs,15,not_sac,leaf or dead leaf of other plants on ground
+inat_769828285,female_or_no_sacs,16,not_sac,leaf or dead leaf of other plants on ground
+inat_769828285,female_or_no_sacs,17,not_sac,leaf or dead leaf of other plants on ground
+inat_769828285,female_or_no_sacs,18,not_sac,leaf or dead leaf of other plants on ground
+inat_769812360,female_or_no_sacs,1,not_sac,"coverage=none; vegetative cannabis seen from above, no flowers; fallen leaf / ground litter"
+inat_769812360,female_or_no_sacs,2,not_sac,fallen leaf / ground litter
+inat_769812360,female_or_no_sacs,3,not_sac,dark gap between leaves
+inat_769812360,female_or_no_sacs,4,not_sac,fallen leaf / ground litter
+inat_769812360,female_or_no_sacs,5,not_sac,fallen leaf / ground litter
+inat_769812360,female_or_no_sacs,6,not_sac,fallen leaf / ground litter
+inat_769812360,female_or_no_sacs,7,not_sac,leaf of other plant
+inat_769812360,female_or_no_sacs,8,not_sac,fallen leaf / ground litter
+inat_769812360,female_or_no_sacs,9,not_sac,stem of other plant
+inat_769812360,female_or_no_sacs,10,not_sac,stem of other plant
+inat_769812360,female_or_no_sacs,11,not_sac,stipule / growth tip at node
+inat_769812360,female_or_no_sacs,12,not_sac,fallen leaf / ground litter
+inat_769812360,female_or_no_sacs,13,not_sac,fallen leaf / ground litter
+inat_769812360,female_or_no_sacs,14,not_sac,ground between weeds
+inat_769812360,female_or_no_sacs,15,not_sac,fallen leaf / ground litter
+inat_769812360,female_or_no_sacs,16,not_sac,leaf damage spot
+inat_769812360,female_or_no_sacs,17,not_sac,fallen leaf / ground litter
+inat_769812360,female_or_no_sacs,18,not_sac,fallen leaf / ground litter
+inat_769812360,female_or_no_sacs,19,not_sac,fallen leaf / ground litter
+inat_769812360,female_or_no_sacs,20,not_sac,fallen leaf / ground litter
+inat_769812360,female_or_no_sacs,21,not_sac,fallen leaf / ground litter
+inat_769812360,female_or_no_sacs,22,not_sac,fallen leaf / ground litter
+inat_769812360,female_or_no_sacs,23,not_sac,fallen leaf / ground litter
+inat_769812360,female_or_no_sacs,24,not_sac,fallen leaf / ground litter
+inat_769812360,female_or_no_sacs,25,not_sac,fallen leaf / ground litter
+inat_769812360,female_or_no_sacs,26,not_sac,fallen leaf / ground litter
+inat_769761435,male_sacs_visible,1,real_sac,"coverage=partial; missed: x 490-540 y 290-350 (~3 sacs); x 455-525 y 495-560 (~4 sacs beside boxes 1 and 4); x 470-530 y 780-850 (~3 sacs, one open flower); x 440-560 y 60-200 (~10 sacs, blurred top of stem); open male flower with stamens"
+inat_769761435,male_sacs_visible,2,not_sac,young leaf / stipule at node of lower plant
+inat_769761435,male_sacs_visible,3,unclear,"duplicate of box 1, covers only lower half of the same open flower"
+inat_769761435,male_sacs_visible,4,real_sac,closed sac hanging beside stem
+inat_769432409,female_or_no_sacs,,,"coverage=none; leaves and stem only, no flowers"
+inat_769334560,female_or_no_sacs,1,not_sac,"coverage=none; dead dried seeded female plants, no male sacs; seed in dried female calyx"
+inat_769334560,female_or_no_sacs,2,not_sac,seed in dried female calyx
+inat_769334560,female_or_no_sacs,3,not_sac,seed in dried female calyx
+inat_769334560,female_or_no_sacs,4,not_sac,dried bract / empty calyx
+inat_769334560,female_or_no_sacs,5,not_sac,seed in dried female calyx
+inat_769334560,female_or_no_sacs,6,not_sac,dried leaf tip
+inat_769334560,female_or_no_sacs,7,not_sac,seed in dried female calyx
+inat_769334560,female_or_no_sacs,8,not_sac,seed in dried female calyx
+inat_769334560,female_or_no_sacs,9,not_sac,curled dried leaf
+inat_769334560,female_or_no_sacs,10,not_sac,dried bract
+inat_769334560,female_or_no_sacs,11,not_sac,seed in dried female calyx
+inat_769334560,female_or_no_sacs,12,not_sac,dried bract
+inat_769302704,unclear,1,not_sac,"coverage=none; whole flowering plant from a distance, flowers only a few px; habit looks female (leafy clusters, no hanging bunches) but cannot be sure; yellow leaf"
+inat_769302704,unclear,2,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,3,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,4,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,5,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,6,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,7,not_sac,small bud of other plant
+inat_769302704,unclear,8,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,9,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,10,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,11,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,12,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,13,not_sac,leaf of other plant
+inat_769302704,unclear,14,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,15,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,16,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,17,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,18,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,19,not_sac,pale leaf tip near cannabis leaf
+inat_769302704,unclear,20,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,21,not_sac,cannabis leaf
+inat_769302704,unclear,22,unclear,"flower cluster on distant plant, too small to tell; looks female (leafy clusters)"
+inat_769302704,unclear,23,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,24,unclear,"flower cluster on distant plant, too small to tell; looks female (leafy clusters)"
+inat_769302704,unclear,25,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,26,unclear,"flower cluster on distant plant, too small to tell; looks female (leafy clusters)"
+inat_769302704,unclear,27,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,28,unclear,"flower cluster on distant plant, too small to tell; looks female (leafy clusters)"
+inat_769302704,unclear,29,not_sac,leaf
+inat_769302704,unclear,30,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,31,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,32,not_sac,bud of other plant
+inat_769302704,unclear,33,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,34,not_sac,yellowed leaf bit
+inat_769302704,unclear,35,not_sac,dry weed
+inat_769302704,unclear,36,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,37,not_sac,leaf / grass of surrounding weeds
+inat_769302704,unclear,38,unclear,"flower cluster on distant plant, too small to tell; looks female (leafy clusters)"
+inat_769302704,unclear,39,not_sac,leaf / grass of surrounding weeds
+inat_769281569,female_or_no_sacs,1,not_sac,"coverage=none; young vegetative plant, no flowers; young leaflet at node"
+inat_769281569,female_or_no_sacs,2,not_sac,young leaflet at node
+inat_769281569,female_or_no_sacs,3,not_sac,leaf shadow / leaf tip
+inat_769281569,female_or_no_sacs,4,not_sac,young leaflet at node
+inat_769281569,female_or_no_sacs,5,not_sac,young leaflet at node
+inat_769282146,female_or_no_sacs,,,"coverage=none; vegetative plant top, no flowers"
+inat_769017887,female_or_no_sacs,1,not_sac,"coverage=none; vegetative plant, no flowers; young leaflet"
+inat_769017887,female_or_no_sacs,2,not_sac,stipule / tiny shoot at node
+inat_768997797,female_or_no_sacs,1,not_sac,"coverage=none; vegetative young cannabis plus mugwort-like weed, no flowers; leaf lobe of other plant (not cannabis)"
+inat_768997797,female_or_no_sacs,2,not_sac,leaf lobe of other plant (not cannabis)
+inat_768997797,female_or_no_sacs,3,not_sac,shoot tip of other plant
+inat_768997797,female_or_no_sacs,4,not_sac,leaf lobe of other plant (not cannabis)
+inat_768997797,female_or_no_sacs,5,not_sac,leaf lobe of other plant (not cannabis)
+inat_768997797,female_or_no_sacs,6,not_sac,"cannabis growth tip, young leaves"
+inat_768997797,female_or_no_sacs,7,not_sac,leaf lobe of other plant (not cannabis)
+inat_768997797,female_or_no_sacs,8,not_sac,leaf lobe of other plant (not cannabis)
+inat_768997797,female_or_no_sacs,9,not_sac,centre of leaf whorl
+inat_768997797,female_or_no_sacs,10,not_sac,leaf lobe of other plant (not cannabis)
+inat_768997797,female_or_no_sacs,11,not_sac,"cannabis growth tip, young leaves"
+inat_768997797,female_or_no_sacs,12,not_sac,"cannabis growth tip, young leaves"

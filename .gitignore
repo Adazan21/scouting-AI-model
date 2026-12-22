@@ -28,5 +28,5 @@ desktop.ini
 *.cache.npy
 .venv-rocm/
 
-# Browser demo model (38 MB; published on the gh-pages branch, rebuild per README)
-demo/pollen.onnx
+# Trained models that are shared on purpose
+!models/*.pt

@@ -25,7 +25,7 @@ python -m server.server
 
 Environment variables can be used to customise the model:
 
-- `MODEL_PATH` - path to the YOLO11 `.pt` weights (default `models/pollen_yolo11s_1280.pt`, a copy of `runs/yolo11s_1280_v4/weights/best.pt`; not in git).
+- `MODEL_PATH` - path to the YOLO11 `.pt` weights (default `models/pollen_yolo11s_1280.pt`, included in this repository).
 - `IMAGE_SIZE` - tile size in pixels (default `1280`, what the model was trained at). Larger photos are checked in overlapping tiles of this size so small sacs keep their detail.
 - `DEVICE` - `0` for the GPU, `cpu` for the processor (default: GPU when available).
 - `CONF_THRESHOLD` - lowest confidence the server returns (default `0.2`; the page only shows boxes under 0.35 when they sit beside a confirmed cluster).
@@ -72,3 +72,23 @@ then open http://localhost:8766. To rebuild `pollen.onnx` after retraining:
 ```
 
 and move the resulting `.onnx` file to `demo/pollen.onnx`.
+
+## Trained models
+
+The trained models are in this repository for anyone to use:
+
+| File | What it is |
+|---|---|
+| `models/pollen_yolo11s_1280.pt` | Main model (YOLO11s, 1280 px tiles). Trained with look-alike plants as negatives, so it rarely fires on other plants. Used by the server and the demo. |
+| `models/pollen_yolo11s_1280_far.pt` | Earlier variant that finds more small / far-away sacs but raises many more false alarms on other plants. |
+| `demo/pollen.onnx` | The main model exported to ONNX for the browser demo. |
+
+Load a `.pt` file with Ultralytics:
+
+```python
+from ultralytics import YOLO
+model = YOLO("models/pollen_yolo11s_1280.pt")
+results = model.predict("photo.jpg", imgsz=1280, conf=0.35)
+```
+
+The models were trained with [Ultralytics YOLO](https://github.com/ultralytics/ultralytics), which is licensed AGPL-3.0; the training data comes from a Roboflow dataset licensed CC BY 4.0.

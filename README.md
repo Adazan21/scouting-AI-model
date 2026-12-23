@@ -50,7 +50,7 @@ The 62 labelled photos were shrunk in eight steps, and each sac is counted at it
 - **Duplicate removal is incomplete.** 354 validation and test photos were removed before scoring because an automatic check matched them to training photos (or, for test, to validation photos). The check misses some pairs: 45 of the 62 close-up photos with sacs have a training photo within two frames on the same camera roll, and some show the same sprig seconds apart. Treat the close-up results as same-session performance; the web photos are the independent test.
 - **The evaluation sets are small.** Only 62 close-up photos and 39 web photos contain sacs, so the intervals are wide.
 - **The 509 photos without sacs are mostly easy negatives.** 435 show field weeds. The look-alike plants and the flowering cannabis photos are the harder false-alarm tests.
-- **Tiling is not measured here.** Every scored photo is at most 1280 px on its long side, so each was checked as a single tile.
+- **Tiling is scored separately.** Every photo in the tables above is at most 1280 px on its long side, so each was checked as a single tile. On 26 held-out web photos with male sacs that are larger than 1280 px, full-resolution tiles flag 16 (62%, 95% interval 43 to 78) against 10 (38%, 22 to 57) when the photo is shrunk to 1280 px first. On close-ups enlarged three times, tiles alone do worse (37 of 62 against 48), and merging the whole-photo pass with the tile pass does best on both sets (16 of 26 and 50 of 62), with 2 false alarms on 418 cannabis photos without male sacs. The demo page's full-resolution option uses that merged check. See [docs/tiled_mode.md](docs/tiled_mode.md) (`scripts/tiling_score.py`).
 - **Scored in PyTorch.** The scorecard runs the `.pt` weights through the Python rules. Re-running the 62 close-up photos with sacs through the ONNX file, with the demo page's preprocessing reproduced in Python, gave 44 detected, 5 possible and 13 clear (PyTorch: 43, 5, 14); the 90 web photos gave 12, 0 and 78 (PyTorch: 11, 1, 78). The other sets were not re-run in ONNX. `tests/test_rules_parity.py` checks that the JavaScript and Python rules agree.
 - **Thresholds were not re-tuned.** The decision-rule thresholds were chosen on an earlier model's predictions (`docs/rule_tuning.md`).
 - **Labels.** One box can be a single sac or a whole bunch. Labels were corrected with model-assisted review, and the boxes on the web training photos started from this project's own model predictions.
@@ -86,7 +86,7 @@ Counts and label changes for everything except the Thai photos are in [`pollen d
 4. **Clusters** (`server/grouping.py`). Each box at confidence 0.35 or more is grown by its longer side in every direction, and boxes whose grown outlines intersect form one cluster. Boxes from 0.2 to 0.35 count only when they touch a cluster of two or more in the same way. Within a cluster, a box is dropped as a duplicate when more than half of the smaller box is covered by a more confident one.
 5. **Verdict.** A cluster left with a single box under 0.5 is dropped. A cluster with three or more sacs, or a best confidence of 0.6 or more, makes the photo *detected*. Any other remaining cluster makes it *possible*. Otherwise the photo is *clear*.
 
-The browser pages carry their own JavaScript version of the cluster rules, and `tests/test_rules_parity.py` checks that they agree with the Python code. By default the demo page checks the whole photo once at 1280 px on its long side, the scale every figure above was measured at; its full-resolution option tiles a larger photo at its own size (up to 16 megapixels) and is not scored. The server and the scanners always tile photos larger than 1280 px, which is likewise not scored.
+The browser pages carry their own JavaScript version of the cluster rules, and `tests/test_rules_parity.py` checks that they agree with the Python code. The demo page always checks the whole photo once at 1280 px. When its full-resolution box is ticked, which is the starting state on WebGPU, a larger photo is also checked in tiles at its own size (up to 16 megapixels) and the two sets of boxes are merged. The server and the scanners tile photos larger than 1280 px without the whole-photo pass. The modes are compared in [docs/tiled_mode.md](docs/tiled_mode.md).
 
 ## Repository layout
 
@@ -208,7 +208,7 @@ Replace `<server-ip>` with the address of the machine running the server.
 
 ## Browser demo (no server)
 
-`demo/` is a page that runs the detector inside the visitor's web browser with ONNX Runtime Web, which is loaded from a CDN. It uses WebGPU when available and WebAssembly otherwise. Photos never leave the device. The folder has to be served over http(s):
+`demo/` is a page that runs the detector inside the visitor's web browser with ONNX Runtime Web 1.31.1 (MIT), a copy of which is in `demo/vendor/`, so the page loads nothing from any other site. It uses WebGPU when available and WebAssembly otherwise. Photos never leave the device. The folder has to be served over http(s):
 
 ```bash
 python -m http.server 8766 --directory demo

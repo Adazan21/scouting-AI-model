@@ -5,6 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Detects male pollen sacs on cannabis plants. Runs entirely in the browser; photos never leave the device." />
   <meta name="color-scheme" content="light" />
+  <link rel="canonical" href="https://adazan21.github.io/scouting-AI-model/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Pollen Sac Detection" />
+  <meta property="og:title" content="Find male pollen sacs before they pollinate the crop" />
+  <meta property="og:description" content="An open detector for male pollen sacs on cannabis plants. Runs entirely in the browser; photos never leave the device." />
+  <meta property="og:url" content="https://adazan21.github.io/scouting-AI-model/" />
+  <meta property="og:image" content="https://adazan21.github.io/scouting-AI-model/social.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="A close-up of a cannabis stem with pollen sacs outlined by the detector, beside the page title." />
+  <meta name="twitter:card" content="summary_large_image" />
   <title>Pollen Sac Detection</title>
   <link rel="icon" href="data:," />
   <script>
@@ -273,6 +284,18 @@
     .term li::before { content: ""; flex: none; width: 6px; height: 6px; margin-top: 0.6em; border-radius: 50%; background: #9fe3c0; }
     .offer .btn { color: #0f3d27; background: rgba(255, 255, 255, 0.92); border-color: rgba(255, 255, 255, 0.6); }
 
+    .chart { margin: 16px 0; padding: 24px; border: 1px solid var(--line); border-radius: var(--r-m); background: var(--surface); }
+    .chart svg { display: block; width: 100%; max-width: 620px; height: auto; margin: 0 auto; overflow: visible; }
+    .chart text { font-size: 12px; fill: var(--muted); font-variant-numeric: tabular-nums; }
+    .chart .grid { stroke: var(--line); stroke-width: 1; }
+    .chart .line { fill: none; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+    .chart .a { stroke: var(--accent); } .chart .b { stroke: var(--ink); }
+    .chart .dot { stroke: var(--surface); stroke-width: 2; }
+    .chart .dot.a { fill: var(--accent); } .chart .dot.b { fill: var(--ink); }
+    .chart .name { font-weight: 600; stroke: none; } .chart .name.a { fill: var(--accent); } .chart .name.b { fill: var(--ink); }
+    .chart .tag { fill: var(--ink); font-weight: 600; }
+    .chart figcaption { margin-top: 16px; color: var(--muted); font-size: 0.85rem; }
+
     footer { border-top: 1px solid var(--line); padding: 48px 0 64px; color: var(--muted); font-size: 0.82rem; }
     footer .wrap { display: grid; gap: 8px; }
     footer #buildInfo { font-family: var(--mono); font-size: 0.78rem; }
@@ -374,7 +397,7 @@
         </div>
       </div>
 
-      <label class="option"><input type="checkbox" id="thorough" /><span>Check large photos in tiles at full resolution, up to 16 megapixels (slower; finds smaller sacs, raises more false alarms)</span></label>
+      <label class="option"><input type="checkbox" id="thorough" /><span>Also check large photos in tiles at full resolution, up to 16 megapixels (slower; finds more sacs on large photos)</span></label>
 
       <div id="verdict" role="status" aria-live="polite">Loading the detector...</div>
 
@@ -410,12 +433,14 @@
       <li><b>Model.</b> YOLO11s (9.4 M parameters), one class, trained at 1280 px. Exported to ONNX
         (opset 17, 32-bit floats, 38 MB) and run with ONNX Runtime Web on WebGPU, with a WebAssembly
         fallback on the processor.</li>
-      <li><b>Scale.</b> By default the whole picture is checked once at 1280 px on its long side, the
-        size the model was trained and scored at. With the full-resolution box ticked, a larger photo
-        is instead checked in 1280 px tiles with 20% overlap at its own size (up to 16 megapixels, a
-        browser canvas limit), and boxes from all tiles are merged with non-maximum suppression
-        (IoU 0.5). That finds smaller sacs but has not been scored, and in spot checks it raised more
-        false alarms on look-alike plants.</li>
+      <li><b>Scale.</b> Every photo is checked once as a whole at 1280 px on its long side, the size
+        the model was trained at. With the full-resolution box ticked, a photo larger than that is
+        then also checked in 1280 px tiles with 20% overlap at its own size (up to 16 megapixels, a
+        browser canvas limit). Boxes from the whole-photo pass and from all tiles are merged with
+        non-maximum suppression (IoU 0.5). The whole-photo pass is better on large close-up sacs and
+        the tiles on small distant ones; both together did best in the comparison below. The box
+        starts ticked when the detector runs on WebGPU and unticked on the slower WebAssembly
+        fallback. The live camera checks each frame once at 1280 px.</li>
       <li><b>Decision rule.</b> Each box at confidence 0.35 or more is grown by its longer side in
         every direction; boxes whose grown outlines overlap form a cluster. A cluster is reported as <i>detected</i> when it has three or more sacs or
         its best box is at 0.6 or more; a smaller cluster is reported as <i>possible</i>; a single box
@@ -442,9 +467,9 @@
     <div class="wrap">
       <div class="rail" data-reveal><h2>Measured performance</h2><p>Every figure, with its interval and its caveats.</p></div>
       <div class="body">    <p>All figures are for the weights in this page (<code>4a7d336893</code>), scored in PyTorch by
-      <code>scripts/evaluate.py</code> with the Python version of the same decision rule. Every scored
-      photo is 1280 px or smaller and was checked as one tile, which is this page's default; the
-      full-resolution tiled option is not measured. Brackets are 95%
+      <code>scripts/evaluate.py</code> with the Python version of the same decision rule. Every photo in
+      the first three tables is 1280 px or smaller and was checked as one tile; the full-resolution
+      option only changes larger photos and is scored in its own table below. Brackets are 95%
       Wilson intervals. The sets are small, so the intervals are wide. The full scorecard is in
       <a href="https://github.com/Adazan21/scouting-AI-model/blob/main/docs/scorecard_main_model.md">docs/scorecard_main_model.md</a>.</p>
 
@@ -470,6 +495,13 @@
     </table>
     </div>
 
+    <h3>Precision against recall</h3>
+    <p class="small">Each line follows the confidence threshold from 0.9 (left) down to 0.01 (right) on the same photos as the table above. A box is correct when it overlaps a labelled sac with IoU 0.5 or more. The dots mark this page's two thresholds: 0.35, where a box joins a cluster, and 0.6, where one box alone reports a detection. The splits hold only 145 and 108 labelled sacs, so the lines are rough. Written by <code>scripts/pr_curve.py</code>.</p>
+    <figure class="chart">
+      <svg viewBox="0 0 560 372" role="img" aria-label="Precision against recall for the validation and test photos as the confidence threshold changes."><line class="grid" x1="56.0" y1="16" x2="56.0" y2="316" /><line class="grid" x1="56" y1="316.0" x2="496" y2="316.0" /><text x="56.0" y="334" text-anchor="middle">0</text><text x="46" y="320.0" text-anchor="end">0</text><line class="grid" x1="166.0" y1="16" x2="166.0" y2="316" /><line class="grid" x1="56" y1="241.0" x2="496" y2="241.0" /><text x="166.0" y="334" text-anchor="middle">0.25</text><text x="46" y="245.0" text-anchor="end">0.25</text><line class="grid" x1="276.0" y1="16" x2="276.0" y2="316" /><line class="grid" x1="56" y1="166.0" x2="496" y2="166.0" /><text x="276.0" y="334" text-anchor="middle">0.5</text><text x="46" y="170.0" text-anchor="end">0.5</text><line class="grid" x1="386.0" y1="16" x2="386.0" y2="316" /><line class="grid" x1="56" y1="91.0" x2="496" y2="91.0" /><text x="386.0" y="334" text-anchor="middle">0.75</text><text x="46" y="95.0" text-anchor="end">0.75</text><line class="grid" x1="496.0" y1="16" x2="496.0" y2="316" /><line class="grid" x1="56" y1="16.0" x2="496" y2="16.0" /><text x="496.0" y="334" text-anchor="middle">1</text><text x="46" y="20.0" text-anchor="end">1</text><text x="276.0" y="358" text-anchor="middle">Recall (share of labelled sacs found)</text><text transform="translate(16 166.0) rotate(-90)" text-anchor="middle">Precision (share of boxes that are sacs)</text><path class="line a" d="M59.0 16.0 L74.2 58.9 L92.4 39.1 L107.6 47.6 L122.7 52.0 L131.9 74.1 L150.1 64.7 L153.1 92.7 L165.3 95.6 L177.4 97.8 L186.5 104.5 L198.6 105.5 L201.6 118.8 L216.8 114.7 L229.0 114.8 L232.0 124.8 L238.1 130.4 L247.2 132.5 L247.2 142.6 L250.2 149.1 L253.3 154.8 L265.4 153.0 L271.5 155.9 L274.5 160.6 L277.5 165.0 L289.6 163.0 L292.7 167.0 L292.7 172.5 L295.7 175.8 L295.7 180.6 L298.7 183.4 L301.8 186.0 L304.8 188.5 L310.9 189.4 L317.0 190.2 L320.0 192.3 L326.1 193.0 L332.1 193.6 L332.1 196.8 L332.1 199.8 L335.2 201.5 L338.2 203.0 L341.3 204.6 L341.3 207.1 L341.3 209.6 L341.3 211.9 L344.3 213.1 L347.3 214.2 L347.3 216.3 L347.3 218.4 L350.4 219.3 L350.4 221.2 L350.4 223.0 L353.4 223.8 L353.4 225.6 L353.4 227.2 L353.4 228.8 L356.4 229.4 L356.4 230.9 L356.4 232.3 L359.5 232.9 L362.5 233.4 L365.5 233.9 L365.5 235.3 L365.5 236.5 L368.5 237.0 L368.5 238.2 L368.5 239.3 L368.5 240.5 L368.5 241.5 L368.5 242.6 L368.5 243.6 L368.5 244.6 L368.5 245.6 L368.5 246.5 L368.5 247.5 L368.5 248.4 L368.5 249.2 L368.5 250.1 L368.5 251.0 L371.6 251.1 L371.6 251.9 L371.6 252.7 L371.6 253.5 L371.6 254.2 L371.6 254.9 L371.6 255.6 L371.6 256.3 L371.6 257.0 L371.6 257.7 L371.6 258.3 L374.6 258.4 L374.6 259.0 L374.6 259.7 L374.6 260.3 L374.6 260.8 L374.6 261.4 L377.6 261.5 L377.6 262.0 L377.6 262.5 L377.6 263.1 L380.7 263.1 L380.7 263.6 L380.7 264.1 L380.7 264.6 L380.7 265.1 L380.7 265.6 L380.7 266.1 L380.7 266.5 L380.7 267.0 L380.7 267.4 L383.7 267.4 L383.7 267.9 L386.7 267.9 L386.7 268.3 L386.7 268.7 L386.7 269.1 L389.8 269.1 L389.8 269.5 L392.8 269.4 L392.8 269.8 L392.8 270.2 L392.8 270.6 L392.8 270.9 L392.8 271.3 L392.8 271.7 L392.8 272.0 L392.8 272.4 L395.9 272.3 L395.9 272.7 L395.9 273.0 L395.9 273.3 L395.9 273.6 L395.9 273.9 L395.9 274.3 L395.9 274.6 L395.9 274.9 L395.9 275.2 L395.9 275.5 L398.9 275.4 L398.9 275.7 L398.9 276.0 L398.9 276.2 L398.9 276.6 L398.9 276.8 L398.9 277.1 L398.9 277.4 L398.9 277.6 L398.9 277.9 L398.9 278.1 L398.9 278.4 L398.9 278.6 L401.9 278.5 L401.9 278.8 L401.9 279.0 L405.0 279.0 L408.0 278.9 L408.0 279.1 L408.0 279.3 L408.0 279.6 L408.0 279.8 L408.0 280.0 L408.0 280.2 L408.0 280.4 L408.0 280.7 L408.0 280.9 L408.0 281.1 L408.0 281.3 L408.0 281.3" /><text class="name a" x="414.0" y="285.3">Validation</text><circle class="dot a" cx="259.3" cy="153.9" r="4.5" /><text class="tag" x="259.3" y="171.9" text-anchor="middle">0.35</text><circle class="dot a" cx="159.2" cy="94.3" r="4.5" /><text class="tag" x="159.2" y="112.3" text-anchor="middle">0.6</text><path class="line b" d="M60.1 16.0 L68.2 91.0 L80.5 58.9 L92.7 46.0 L104.9 39.1 L113.0 53.5 L125.3 47.6 L133.4 56.9 L145.6 52.0 L153.8 58.9 L166.0 54.7 L170.1 68.9 L178.2 72.8 L190.5 68.5 L202.7 64.8 L210.8 68.2 L223.0 65.0 L227.1 73.7 L239.3 70.5 L247.5 72.9 L247.5 84.9 L255.6 86.3 L259.7 92.1 L259.7 101.7 L263.8 106.4 L263.8 114.7 L263.8 122.3 L263.8 129.4 L267.9 132.5 L280.1 128.5 L280.1 134.7 L280.1 140.5 L284.1 142.8 L288.2 145.0 L288.2 150.0 L292.3 151.8 L296.4 153.6 L296.4 158.0 L300.5 159.5 L304.5 160.9 L304.5 164.8 L304.5 168.4 L312.7 167.2 L320.8 166.0 L320.8 169.4 L329.0 168.2 L329.0 171.4 L329.0 174.5 L329.0 177.4 L329.0 180.2 L333.0 180.9 L333.0 183.5 L333.0 186.1 L333.0 188.5 L333.0 190.8 L333.0 193.1 L337.1 193.5 L337.1 195.6 L337.1 197.7 L341.2 198.0 L341.2 200.0 L345.3 200.2 L349.3 200.5 L349.3 202.3 L353.4 202.5 L353.4 204.3 L357.5 204.4 L357.5 206.1 L357.5 207.7 L357.5 209.3 L357.5 210.8 L361.5 210.8 L361.5 212.3 L365.6 212.4 L365.6 213.8 L365.6 215.1 L365.6 216.4 L365.6 217.7 L369.7 217.7 L369.7 218.9 L369.7 220.2 L369.7 221.3 L369.7 222.5 L373.8 222.4 L373.8 223.5 L373.8 224.6 L373.8 225.6 L373.8 226.7 L373.8 227.7 L373.8 228.7 L377.9 228.6 L377.9 229.5 L377.9 230.4 L377.9 231.4 L377.9 232.2 L377.9 233.1 L377.9 234.0 L377.9 234.9 L377.9 235.7 L377.9 236.5 L377.9 237.2 L377.9 238.0 L377.9 238.8 L377.9 239.6 L377.9 240.3 L377.9 241.0 L377.9 241.7 L377.9 242.4 L377.9 243.1 L377.9 243.7 L377.9 244.4 L377.9 245.1 L377.9 245.7 L377.9 246.3 L377.9 246.9 L377.9 247.5 L377.9 248.1 L377.9 248.7 L377.9 249.2 L377.9 249.8 L377.9 250.4 L377.9 250.9 L377.9 251.4 L377.9 251.9 L377.9 252.5 L381.9 252.2 L381.9 252.7 L381.9 253.2 L381.9 253.7 L381.9 254.1 L386.0 253.8 L386.0 254.3 L386.0 254.8 L386.0 255.2 L386.0 255.7 L386.0 256.1 L386.0 256.6 L386.0 257.0 L386.0 257.4 L386.0 257.9 L386.0 258.3 L386.0 258.7 L386.0 259.1 L386.0 259.5 L390.1 259.2 L390.1 259.6 L390.1 260.0 L390.1 260.4 L390.1 260.7 L390.1 261.1 L390.1 261.5 L390.1 261.8 L390.1 262.2 L390.1 262.5 L390.1 262.9 L390.1 263.2 L390.1 263.6 L390.1 263.9 L390.1 264.2 L390.1 264.6 L390.1 264.9 L390.1 265.2 L390.1 265.5 L394.1 265.2 L394.1 265.5 L394.1 265.8 L394.1 266.1 L394.1 266.4 L394.1 266.4" /><text class="name b" x="400.1" y="270.4">Test</text><circle class="dot b" cx="263.8" cy="124.8" r="4.5" /><text class="tag" x="272.8" y="117.8" text-anchor="start">0.35</text><circle class="dot b" cx="194.5" cy="67.2" r="4.5" /><text class="tag" x="203.5" y="60.2" text-anchor="start">0.6</text></svg>
+      <figcaption>At 0.35: validation precision 0.54, recall 0.46; test 0.64, 0.47. At 0.6: validation 0.74, 0.23; test 0.83, 0.31.</figcaption>
+    </figure>
+
     <h3>Recall by sac size</h3>
     <p class="small">Labelled photos shrunk in steps; size is the sac's shorter side in pixels as the model sees it. A sac counts as found when a box at confidence 0.25 or more overlaps it with IoU 0.3 or more.</p>
     <div class="table-wrap">
@@ -478,6 +510,24 @@
       <tr><td>Sacs found</td><td class="n">5 / 765 (1%)</td><td class="n">34 / 199 (17%)</td><td class="n">98 / 287 (34%)</td><td class="n">168 / 323 (52%)</td><td class="n">170 / 288 (59%)</td><td class="n">110 / 162 (68%)</td></tr>
     </table>
     </div>
+
+    <h3>Larger photos: whole photo, tiles, and both</h3>
+    <p class="small">Photos larger than 1280 px, where the ways of checking differ. "Whole" shrinks the photo to 1280 px and checks it once (the full-resolution box unticked). "Tiles" checks it only in full-resolution tiles. "Both" merges the two and is what the full-resolution box does. The web photos are held out and up to 2,560 px. The close-ups are the validation and test photos from the first table enlarged three times, a stand-in for full-size phone originals, which the project does not have. Scored in PyTorch by <code>scripts/tiling_score.py</code>; details in <a href="https://github.com/Adazan21/scouting-AI-model/blob/main/docs/tiled_mode.md">docs/tiled_mode.md</a>.</p>
+    <div class="table-wrap">
+    <table>
+      <tr><th>Photos</th><th class="n">Count</th><th>Mode</th><th class="n">Detected</th><th class="n">Possible</th><th class="n">Clear</th><th>Reading</th></tr>
+      <tr><td rowspan="3">Web cannabis photos with labelled male sacs</td><td class="n" rowspan="3">26</td><td>Whole</td><td class="n">8</td><td class="n">2</td><td class="n">16</td><td>38% flagged [22, 57]</td></tr>
+      <tr><td>Tiles</td><td class="n">15</td><td class="n">1</td><td class="n">10</td><td>62% flagged [43, 78]</td></tr>
+      <tr><td><b>Both</b></td><td class="n">15</td><td class="n">1</td><td class="n">10</td><td>62% flagged [43, 78]</td></tr>
+      <tr><td rowspan="3">Close-ups with sacs, enlarged 3x</td><td class="n" rowspan="3">62</td><td>Whole</td><td class="n">43</td><td class="n">5</td><td class="n">14</td><td>77% flagged [66, 86]</td></tr>
+      <tr><td>Tiles</td><td class="n">30</td><td class="n">7</td><td class="n">25</td><td>60% flagged [47, 71]</td></tr>
+      <tr><td><b>Both</b></td><td class="n">46</td><td class="n">4</td><td class="n">12</td><td>81% flagged [69, 89]</td></tr>
+      <tr><td rowspan="2">Cannabis without male sacs, two web sources</td><td class="n" rowspan="2">418</td><td>Whole</td><td class="n">0</td><td class="n">0</td><td class="n">418</td><td>0% false alarms [0, 0.9]</td></tr>
+      <tr><td>Tiles, Both</td><td class="n">1</td><td class="n">1</td><td class="n">416</td><td>0.5% false alarms [0.1, 1.7]</td></tr>
+      <tr><td>Photos without sacs from the close-up set, every third, enlarged 3x</td><td class="n">170</td><td>All three</td><td class="n">0</td><td class="n">0</td><td class="n">170</td><td>0% false alarms [0, 2.2]</td></tr>
+    </table>
+    </div>
+    <p class="small">On the 26 web photos with sacs, both passes together find 182 of the 834 labelled sacs (22%), tiles alone 165 (20%) and the whole-photo check 66 (8%). The labels on 16 of those photos are partial, so read these as a comparison between modes. The web photos used for training were also cut into tiles. These sets have not been used to choose a model or a threshold, but the choice to merge both passes was made on them.</p>
 
     <h3>How to read these numbers</h3>
     <ul>
@@ -528,7 +578,8 @@
         camera is only practical with WebGPU.</li>
     </ul>
     <p>The "This result is wrong" button saves the checked picture and the boxes the detector kept as two files
-      on your device, so a wrong result can be sent back and added to the evaluation set.</p>
+      on your device, so a wrong result can be sent back and added to the evaluation set. The picture is
+      redrawn and saved as a new file first, which removes any location, time and camera details stored in the original.</p>
       </div>
     </div>
   </section>
@@ -654,10 +705,11 @@
     })();
   </script>
 
-  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/ort.webgpu.min.js"
-          integrity="sha384-vdDj+w5K0qlH8UgWJk1y/VQKvheIizpzLGonwCzeCc+ch0GiyjYbnJQvPvRKkbxn" crossorigin="anonymous"></script>
+  <!-- ONNX Runtime Web 1.31.1 (MIT), copied from the npm package so the page needs no other site. -->
+  <script src="vendor/ort.webgpu.min.js"
+          integrity="sha384-vdDj+w5K0qlH8UgWJk1y/VQKvheIizpzLGonwCzeCc+ch0GiyjYbnJQvPvRKkbxn"></script>
   <script>
-    const PAGE_VERSION = "demo-2026-12-23";   // written into "This result is wrong" reports
+    const PAGE_VERSION = "demo-2026-12-23b";   // written into "This result is wrong" reports
     const MODEL_ID = "YOLO11s 1280, weights 4a7d336893";
     const MODEL_URL = "pollen.onnx?v=4a7d336893";   // the query changes with the weights, so an old copy is never reused
     const MODEL_BYTES = 38432432;                    // size of that file, for the loading percentage
@@ -788,8 +840,8 @@
 
     async function loadDetector() {
       try {
-        if (typeof ort === "undefined") throw new Error("the ONNX Runtime library could not be loaded from cdn.jsdelivr.net");
-        ort.env.wasm.wasmPaths = "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/";
+        if (typeof ort === "undefined") throw new Error("the ONNX Runtime library (vendor/ort.webgpu.min.js) could not be loaded");
+        ort.env.wasm.wasmPaths = new URL("vendor/", document.baseURI).href;
         modelBytes = await fetchModel();
         setVerdict("Starting the detector...");
         // Use the device's graphics chip when the browser allows it; otherwise the slower built-in path.
@@ -804,6 +856,7 @@
             if (!outputIsFinite(out)) throw new Error("WebGPU returned non-finite output");
             session = gpu;
             engine = WEBGPU;
+            thorough.checked = true;   // fast enough here to check large photos at full resolution
           } catch (e) { console.warn("WebGPU not usable, falling back", e); }
         }
         if (!session) await startOnProcessor();
@@ -1111,23 +1164,22 @@
       setTimeout(() => URL.revokeObjectURL(link.href), 60000);
     }
 
-    // The checked picture as a JPEG: a JPEG file is kept exactly as it is, anything else is converted.
+    // The checked picture, always redrawn and saved again as a new JPEG, so nothing hidden in the
+    // original file (where and when it was taken, the camera) is carried into the report. A picture
+    // over the canvas limit is saved smaller; the report records the saved size.
     async function reportImage(image) {
-      if (image instanceof Blob && image.type === "image/jpeg") return image;
-      let canvas = image;
-      if (image instanceof Blob) {
-        const bitmap = await createImageBitmap(image);
-        canvas = document.createElement("canvas");
-        canvas.width = bitmap.width;
-        canvas.height = bitmap.height;
-        canvas.getContext("2d").drawImage(bitmap, 0, 0);
-      }
+      const source = image instanceof Blob ? await createImageBitmap(image) : image;
+      const k = Math.min(1, Math.sqrt(MAX_CANVAS_PIXELS / (source.width * source.height)));
+      const canvas = document.createElement("canvas");
+      canvas.width = Math.max(1, Math.round(source.width * k));
+      canvas.height = Math.max(1, Math.round(source.height * k));
+      canvas.getContext("2d").drawImage(source, 0, 0, canvas.width, canvas.height);
       const blob = await new Promise(done => canvas.toBlob(done, "image/jpeg", 0.92));
       if (!blob) throw new Error("the picture could not be saved");
-      return blob;
+      return { blob, width: canvas.width, height: canvas.height };
     }
 
-    function reportDetails(r, when, imageName) {
+    function reportDetails(r, when, imageName, saved) {
       const n = v => Math.round(v * 10) / 10;
       const box = d => ({ xmin: n(d.xmin), ymin: n(d.ymin), xmax: n(d.xmax), ymax: n(d.ymax) });
       const sac = d => ({ ...box(d), confidence: Math.round(d.confidence * 1000) / 1000 });
@@ -1142,7 +1194,7 @@
         thresholds: { kept: CONF, cluster: CORE_CONF, merge_iou: MERGE_IOU },
         date: when.toISOString(),
         mode: r.live ? "live camera" : "photo",
-        image: { file: imageName, width: r.width, height: r.height },
+        image: { file: imageName, width: r.width, height: r.height, saved_width: saved.width, saved_height: saved.height },
         verdict: { level: r.level, text: r.text },
         boxes: r.detections.map(sac),            // every box kept after the confidence cut and merging
         groups: r.groups.map(group),             // how this picture's boxes were grouped
@@ -1160,13 +1212,14 @@
         const two = v => String(v).padStart(2, "0");
         const base = `pollen-report-${when.getFullYear()}${two(when.getMonth() + 1)}${two(when.getDate())}` +
                      `-${two(when.getHours())}${two(when.getMinutes())}${two(when.getSeconds())}`;
-        const details = reportDetails(r, when, base + ".jpg");
-        saveFile(await reportImage(r.image), base + ".jpg");
+        const saved = await reportImage(r.image);
+        const details = reportDetails(r, when, base + ".jpg", saved);
+        saveFile(saved.blob, base + ".jpg");
         await new Promise(done => setTimeout(done, 500));   // browsers can drop two downloads at once
         saveFile(new Blob([JSON.stringify(details, null, 2)], { type: "application/json" }), base + ".json");
         reportNote.textContent = `Saved two files on this device: ${base}.jpg and ${base}.json. ` +
-          "Please send both to whoever gave you this link. A JPEG photo is saved unchanged, " +
-          "so it can include the place it was taken if your camera records that.";
+          "Please send both to whoever gave you this link. The picture was saved again as a new file, " +
+          "so it carries no location or camera details.";
       } catch (err) {
         console.error(err);
         reportNote.textContent = "Could not save the report: " + err.message;
@@ -1341,9 +1394,18 @@
         await photo.decode();
         opened = true;
         const w = photo.naturalWidth, h = photo.naturalHeight;
-        const detections = await detect(photo, w, h, thorough.checked ? 0 : PHOTO_MAX_SIDE, (done, total) => {
-          if (total > 1) setVerdict(`Checking the photo... part ${done} of ${total}`);
-        });
+        // Always one look at the whole photo at 1280 px. With the full-resolution box ticked, a larger
+        // photo is then also checked in tiles at its own size, and the two sets of boxes are merged:
+        // the whole-photo pass is better on large close-up sacs, the tiles on small distant ones.
+        let detections = await detect(photo, w, h, PHOTO_MAX_SIDE);
+        if (thorough.checked && Math.max(w, h) > PHOTO_MAX_SIDE) {
+          const wholeTiles = lastTiles;
+          const fine = await detect(photo, w, h, 0, (done, total) => {
+            setVerdict(`Checking the photo... part ${done + wholeTiles} of ${total + wholeTiles}`);
+          });
+          detections = mergeBoxes(detections.concat(fine));
+          lastTiles += wholeTiles;
+        }
         report(detections, w, h, performance.now() - started, false, blob);
       } catch (err) {
         console.error(err);

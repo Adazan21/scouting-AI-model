@@ -545,7 +545,7 @@ def main():
             if os.sep + "images" + os.sep not in str(img) or not img.exists() or not lab.exists():
                 bad += 1
                 continue
-            rel = "./" + img.relative_to(V6).as_posix() if img.is_relative_to(V6) else img.as_posix()
+            rel = "./" + (img.relative_to(V6).as_posix() if img.is_relative_to(V6) else Path(os.path.relpath(img, V6)).as_posix())
             train.append((source, rel, img, lab))
             n += 1
         if bad:

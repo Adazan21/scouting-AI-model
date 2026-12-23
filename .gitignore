@@ -63,4 +63,5 @@ yolov5/
 
 # example photos for the browser demo are tracked
 !demo/samples/*.jpg
+!demo/social.png
 pollen detection v3/_roboflow_runtime.json

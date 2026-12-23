@@ -5,7 +5,7 @@ Reads   web_cannabis/verdicts/batch_XXX_{a,b}.csv   (photo_id,photo_verdict,box_
         web_cannabis/sources.csv                    (licence, observation id)
 Writes  web_cannabis/final/images/<photo>.jpg + final/labels/<photo>.txt   training copy (Ultralytics layout)
         web_cannabis/labels_final/<photo>.txt       same labels again (older layout, kept for convenience)
-        web_cannabis/train_list.txt                 absolute paths of final/images/*.jpg (held-out excluded)
+        web_cannabis/train_list.txt                 paths (relative to the list file) of final/images/*.jpg (held-out excluded)
         web_cannabis/held_out/{images,labels}/, held_out/ignore_regions.csv, web_cannabis/held_out.txt
         web_cannabis/final_report.md, web_cannabis/final_preview/*.jpg
 
@@ -634,7 +634,7 @@ def main():
             how["held-out " + place(src, dst)] += 1
             (HELD / "labels").mkdir(parents=True, exist_ok=True)
             (HELD / "labels" / f"{pid}.txt").write_text(lab)
-            held_list.append(dst.as_posix())
+            held_list.append("./" + Path(os.path.relpath(dst, OUTDIR)).as_posix())   # relative to the list file
             for g in d["grey"]:
                 ignore_rows.append([pid, d["coverage"] or ""] + [round(x) for x in g])
             counts[f"held out {kind}"] += 1
@@ -657,7 +657,7 @@ def main():
         for sub in (FINAL / "labels", LABELS_FINAL):
             sub.mkdir(parents=True, exist_ok=True)
             (sub / f"{pid}.txt").write_text(lab)
-        train_list.append(dst.as_posix())
+        train_list.append("./" + Path(os.path.relpath(dst, OUTDIR)).as_posix())
         counts[f"train {kind}"] += 1
         tier_tab[tier]["train " + kind] += 1
         file_tab[rec["file"]]["train " + kind] += 1

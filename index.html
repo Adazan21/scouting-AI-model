@@ -3,108 +3,677 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Pollen Sac Detection - Demo</title>
+  <meta name="description" content="Detects male pollen sacs on cannabis plants. Runs entirely in the browser; photos never leave the device." />
+  <meta name="color-scheme" content="light" />
+  <title>Pollen Sac Detection</title>
+  <link rel="icon" href="data:," />
+  <script>
+    // Scroll-in animation is switched on only where it can also be switched off again.
+    if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("anim");
+  </script>
   <style>
+    /* Layout: sticky bar, a two-column opening (claim left, measured figures right), the detector
+       in one raised panel, then reference sections with the heading in a left rail. */
+    :root {
+      --bg: #f5f7f5;
+      --surface: #ffffff;
+      --soft: #eaf0ec;
+      --ink: #14201a;
+      --muted: #5a6a61;
+      --line: #dce3de;
+      --accent: #1c7449;
+      --accent-ink: #ffffff;
+      --box-red: #ff3b30;
+      --box-amber: #ffb020;
+      --shadow: 0 1px 2px rgba(20, 32, 26, 0.05), 0 16px 40px -16px rgba(20, 32, 26, 0.16);
+      --glass: rgba(255, 255, 255, 0.62);
+      --glass-edge: rgba(20, 32, 26, 0.10);
+      --glass-shine: rgba(255, 255, 255, 0.85);
+      --aura-a: rgba(28, 116, 73, 0.20);
+      --aura-b: rgba(120, 190, 150, 0.22);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --r-s: 12px; --r-m: 16px; --r-l: 24px;
+      --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --mono: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, Menlo, monospace;
+      color-scheme: light;
+    }
+
     * { box-sizing: border-box; }
-
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    ::selection { background: var(--accent); color: var(--accent-ink); }
     body {
-      background-color: #121212;
-      color: #f0f0f0;
-      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.55;
       margin: 0;
-      padding: 1em;
-      text-align: center;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-underline-offset: 0.18em; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    .hidden { display: none !important; }
+
+    /* Top bar: a floating glass pill */
+    .bar { position: sticky; top: 12px; z-index: 10; padding: 0 16px; margin-top: 12px; }
+    .bar .wrap {
+      display: flex; align-items: center; gap: 24px; height: 56px; padding: 0 12px 0 24px;
+      background: var(--glass);
+      backdrop-filter: blur(18px) saturate(1.6);
+      -webkit-backdrop-filter: blur(18px) saturate(1.6);
+      border: 1px solid var(--glass-edge);
+      border-radius: 999px;
+      box-shadow: inset 0 1px 0 var(--glass-shine), var(--shadow);
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 650; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; white-space: nowrap; }
+    .brand i { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--soft); }
+    .bar nav { display: flex; align-items: center; gap: 4px; margin-left: auto; overflow-x: auto; white-space: nowrap; font-size: 0.9rem; scrollbar-width: none; }
+    .bar nav a { color: var(--muted); text-decoration: none; padding: 8px 14px; border-radius: 999px; transition: color 0.25s var(--ease), background-color 0.25s var(--ease); }
+    .bar nav a:hover { color: var(--ink); background: var(--soft); }
+    .bar nav { position: relative; }
+    .bar nav a { position: relative; z-index: 1; }
+    .bar nav a.on { color: var(--ink); }
+    .bar nav .ind { position: absolute; z-index: 0; left: 0; top: 50%; height: 36px; margin-top: -18px; width: 0; border-radius: 999px; background: var(--soft); opacity: 0; pointer-events: none;
+      transition: transform 0.6s var(--ease), width 0.6s var(--ease), opacity 0.4s var(--ease); }
+    .progress { display: none; }
+    @supports (animation-timeline: scroll()) {
+      .progress { display: block; position: fixed; inset: 0 0 auto 0; height: 2px; z-index: 20; background: var(--accent); transform-origin: 0 50%; transform: scaleX(0); animation: grow linear both; animation-timeline: scroll(root); }
+      @keyframes grow { to { transform: scaleX(1); } }
+    }
+    .bar nav a.out { color: var(--accent-ink); background: var(--accent); font-weight: 600; margin-left: 8px; }
+    .bar nav a.out:hover { filter: brightness(1.08); }
+
+    /* Soft moving light behind the opening */
+    main { position: relative; isolation: isolate; }
+    .aura { position: absolute; inset: -80px 0 auto 0; height: 760px; z-index: -1; overflow: hidden; pointer-events: none;
+      -webkit-mask-image: linear-gradient(#000 55%, transparent); mask-image: linear-gradient(#000 55%, transparent); }
+    .aura i { position: absolute; width: 620px; height: 620px; border-radius: 50%; filter: blur(90px); will-change: transform; }
+    .aura i:first-child { background: var(--aura-a); top: -180px; left: 4%; animation: drift 22s ease-in-out infinite alternate; }
+    .aura i:last-child { background: var(--aura-b); top: 40px; right: 2%; animation: drift 28s ease-in-out infinite alternate-reverse; }
+    @keyframes drift { from { transform: translate3d(-40px, -20px, 0) scale(1); } to { transform: translate3d(60px, 40px, 0) scale(1.15); } }
+
+    /* Entrances. Content is only hidden when the script that reveals it is known to run. */
+    @keyframes rise { from { opacity: 0; transform: translate3d(0, 18px, 0); } to { opacity: 1; transform: none; } }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes focus { from { opacity: 0; filter: blur(12px); transform: translate3d(0, 24px, 0) scale(0.98); } to { opacity: 1; filter: none; transform: none; } }
+    @keyframes pop { from { transform: scale(0.985); filter: brightness(1.25); } to { transform: none; filter: none; } }
+    @keyframes drop { from { opacity: 0; transform: translate3d(0, -16px, 0); } to { opacity: 1; transform: none; } }
+    .bar { animation: drop 0.9s var(--ease) both; }
+    .hero h1 { animation-name: focus; animation-duration: 1.2s; }
+    .hero > div > *, .stat { animation: rise 0.9s var(--ease) both; animation-delay: calc(var(--i, 0) * 80ms); }
+    .anim [data-reveal] { opacity: 0; transform: translate3d(0, 24px, 0); transition: opacity 0.9s var(--ease) var(--d, 0ms), transform 0.9s var(--ease) var(--d, 0ms); }
+    .anim [data-reveal].in { opacity: 1; transform: none; }
+    @media print { .anim [data-reveal] { opacity: 1; transform: none; } .bar, .aura, .progress { display: none; } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
     }
 
-    h1 { font-size: 1.4em; margin: 0.2em 0 0.1em; }
-    .sub { color: #9a9a9a; margin: 0 auto 1em; font-size: 0.9em; max-width: 640px; }
+    /* Opening */
+    .hero { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 64px; align-items: center; padding-top: 96px; padding-bottom: 96px; }
+    .eyebrow { display: inline-block; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); background: var(--soft); padding: 6px 12px; border-radius: 999px; margin-bottom: 24px; }
+    h1 { font-size: clamp(2.1rem, 4.6vw, 3.4rem); line-height: 1.06; letter-spacing: -0.03em; font-weight: 680; margin: 0 0 24px; text-wrap: balance; }
+    h1 em { font-style: normal; background: linear-gradient(100deg, var(--accent), color-mix(in srgb, var(--accent) 55%, var(--ink))); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .sub { color: var(--muted); font-size: 1.12rem; max-width: 34em; margin: 0 0 32px; }
+    .cta { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 32px; }
+    .facts { display: flex; flex-wrap: wrap; gap: 8px 24px; list-style: none; padding: 0; margin: 0; color: var(--muted); font-size: 0.9rem; }
+    .facts li { display: flex; align-items: center; gap: 8px; }
+    .facts li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
 
-    .controls { display: flex; gap: 0.6em; justify-content: center; flex-wrap: wrap; margin-bottom: 0.6em; }
+    .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r-l); overflow: hidden; box-shadow: var(--shadow); }
+    .stat { background: var(--surface); padding: 24px; transition: background-color 0.4s var(--ease); }
+    /* A soft light follows the pointer across the figures and the detector panel */
+    .stat, .panel { position: relative; }
+    .stat::before, .panel::before {
+      content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0;
+      background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--accent) 14%, transparent), transparent 65%);
+      transition: opacity 0.6s var(--ease);
+    }
+    .stat:hover::before, .panel:hover::before { opacity: 1; }
+    .panel > * { position: relative; }
+    .stat b { display: block; font-size: 2.1rem; line-height: 1.1; letter-spacing: -0.03em; font-weight: 680; font-variant-numeric: tabular-nums; }
+    .stat span { display: block; margin-top: 8px; font-size: 0.92rem; }
+    .stat small { display: block; margin-top: 4px; color: var(--muted); font-size: 0.8rem; }
+    .stats-note { margin: 16px 4px 0; color: var(--muted); font-size: 0.82rem; }
 
-    button, .file-btn {
-      padding: 0.7em 1.2em;
-      font-size: 1em;
-      background-color: #2a2a2a;
-      color: #fff;
-      border: 1px solid #555;
-      border-radius: 8px;
+    /* Buttons: glass pills with a top highlight and a sheen that crosses on hover */
+    button, .file-btn, .btn {
+      position: relative; overflow: hidden; isolation: isolate;
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 0.72em 1.4em;
+      font: inherit; font-weight: 600; font-size: 0.95rem;
+      color: var(--ink);
+      background: var(--glass);
+      backdrop-filter: blur(14px) saturate(1.6);
+      -webkit-backdrop-filter: blur(14px) saturate(1.6);
+      border: 1px solid var(--glass-edge);
+      border-radius: 999px;
+      box-shadow: inset 0 1px 0 var(--glass-shine), inset 0 -1px 0 rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.06), 0 10px 24px -14px rgba(0, 0, 0, 0.35);
       cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), border-color 0.35s var(--ease), filter 0.35s var(--ease), color 0.35s var(--ease);
     }
-    button.active { background-color: #1b5e20; border-color: #2e7d32; }
+    button::after, .file-btn::after, .btn::after {
+      content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+      background: linear-gradient(105deg, transparent 35%, var(--glass-shine) 50%, transparent 65%);
+      transform: translateX(-120%); opacity: 0.7;
+      transition: transform 0.9s var(--ease);
+    }
+    button:hover:not(:disabled)::after, .file-btn:hover:not(.disabled)::after, .btn:hover::after { transform: translateX(120%); }
+    button:hover:not(:disabled), .file-btn:hover:not(.disabled), .btn:hover {
+      transform: translateY(-1px);
+      box-shadow: inset 0 1px 0 var(--glass-shine), inset 0 -1px 0 rgba(0, 0, 0, 0.04), 0 2px 4px rgba(0, 0, 0, 0.06), 0 16px 28px -14px rgba(0, 0, 0, 0.4);
+    }
+    button:active:not(:disabled), .file-btn:active:not(.disabled), .btn:active { transform: translateY(0) scale(0.98); transition-duration: 0.1s; }
+    button:focus-visible, .file-btn:focus-within, .btn:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .file-btn.primary, .btn.primary, button.active {
+      color: var(--accent-ink);
+      border-color: color-mix(in srgb, var(--accent) 70%, #000);
+      background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 82%, #fff), var(--accent));
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), inset 0 -1px 0 rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.1), 0 12px 24px -12px var(--accent);
+    }
+    .file-btn.primary::after, .btn.primary::after, button.active::after { background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.45) 50%, transparent 65%); }
     button:disabled, .file-btn.disabled { opacity: 0.45; cursor: default; }
-    .file-btn input { display: none; }
+    .file-btn input { position: absolute; width: 1px; height: 1px; opacity: 0; }
 
-    .option { color: #bdbdbd; font-size: 0.9em; margin-bottom: 1em; display: block; }
+    /* Detector panel */
+    .demo { padding-bottom: 96px; scroll-margin-top: 96px; }
+    .panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-l); box-shadow: var(--shadow); padding: 32px; }
+    .panel-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px 32px; flex-wrap: wrap; margin-bottom: 24px; }
+    .panel-head h2 { font-size: 1.35rem; letter-spacing: -0.02em; margin: 0 0 2px; }
+    .panel-head p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+    .controls { display: flex; gap: 10px; flex-wrap: wrap; }
+    .option { display: flex; gap: 8px; align-items: flex-start; color: var(--muted); font-size: 0.88rem; margin: 0 0 24px; }
+    .option input { margin-top: 0.3em; accent-color: var(--accent); }
+
+    .samples { margin: 0 0 24px; }
+    .samples-title { color: var(--muted); font-size: 0.85rem; margin-bottom: 12px; }
+    .sample-row { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
+    .sample { display: block; padding: 0; overflow: hidden; font-size: 0.78rem; font-weight: 500; color: var(--muted); background: var(--bg); text-align: center; border-radius: var(--r-m); backdrop-filter: none; -webkit-backdrop-filter: none; }
+    .sample::after { display: none; }
+    .sample:hover:not(:disabled) { transform: translateY(-3px); color: var(--ink); }
+    .sample img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform 0.7s var(--ease); }
+    .sample:hover:not(:disabled) img { transform: scale(1.07); }
+    .sample span { display: block; padding: 8px 4px; position: relative; background: var(--bg); }
 
     #verdict {
-      max-width: 1100px;
-      margin: 0 auto 0.8em;
-      padding: 0.8em 1em;
-      border-radius: 8px;
-      font-size: 1.25em;
-      font-weight: 600;
-      background: #1e1e1e;
-      color: #bdbdbd;
+      margin: 0 0 16px;
+      padding: 16px 24px;
+      border-radius: var(--r-m);
+      transition: background-color 0.5s var(--ease), border-color 0.5s var(--ease), color 0.5s var(--ease);
+      font-size: 1.1rem;
+      font-weight: 650;
+      letter-spacing: -0.01em;
+      background: var(--soft);
+      border: 1px solid var(--line);
+      color: var(--ink);
     }
-    #verdict.found { background: #7f1d1d; color: #fff; }
-    #verdict.clear { background: #14532d; color: #fff; }
-    #verdict.error { background: #78350f; color: #fff; }
+    #verdict.found, #verdict.clear, #verdict.error { animation: pop 0.6s var(--ease); }
+    #verdict.found { background: #b42318; border-color: #b42318; color: #fff; }
+    #verdict.clear { background: #17663f; border-color: #17663f; color: #fff; }
+    #verdict.error { background: #93500b; border-color: #93500b; color: #fff; }
 
-    .stage {
-      position: relative;
-      width: 100%;
-      max-width: 1100px;
-      margin: 0 auto;
-      background: #000;
-      border-radius: 8px;
-      overflow: hidden;
-      min-height: 200px;
+    .stage { position: relative; width: 100%; background: #0a0d0b; border: 1px solid var(--line); border-radius: var(--r-m); overflow: hidden; min-height: 220px; transition: border-color 0.3s var(--ease), box-shadow 0.3s var(--ease); }
+    .stage.drop { border-color: var(--accent); box-shadow: 0 0 0 3px var(--soft); }
+    /* The frame shrinks to the picture as displayed, so the overlay canvas always sits exactly on it. */
+    .frame { position: relative; display: block; width: fit-content; max-width: 100%; margin: 0 auto; line-height: 0; }
+    .frame video, .frame img { display: block; max-width: 100%; max-height: 80vh; width: auto; height: auto; animation: fade 0.6s var(--ease); }
+    .frame canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; }
+    #placeholder { color: #8a968f; padding: 5.5em 1em; text-align: center; font-size: 0.95rem; }
+
+    .under { display: flex; justify-content: space-between; gap: 8px 24px; flex-wrap: wrap; margin-top: 16px; color: var(--muted); font-size: 0.84rem; }
+    #status { min-height: 1.3em; font-variant-numeric: tabular-nums; }
+    .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+    .legend span { display: inline-flex; align-items: center; gap: 6px; }
+    .legend i { width: 0.9em; height: 0.9em; border: 2px solid; border-radius: 2px; }
+    #reportRow { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line); display: flex; align-items: center; gap: 8px 16px; flex-wrap: wrap; }
+    #wrongBtn { font-size: 0.88rem; font-weight: 500; }
+    #reportNote { color: var(--muted); font-size: 0.85rem; overflow-wrap: anywhere; }
+
+    /* Reference sections: heading in a left rail */
+    .ref { border-top: 1px solid var(--line); padding: 96px 0; scroll-margin-top: 72px; }
+    .ref .wrap { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 24px 64px; }
+    .rail { position: sticky; top: 104px; align-self: start; }
+    .rail h2 { font-size: 1.5rem; line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 8px; text-wrap: balance; }
+    .rail p { color: var(--muted); font-size: 0.9rem; margin: 0; }
+    .body > :first-child { margin-top: 0; }
+    .body h3 { font-size: 1rem; letter-spacing: -0.01em; margin: 2.2em 0 0.4em; }
+    .body p, .body li { font-size: 0.95rem; }
+    .body p { max-width: 68ch; }
+    .body ul { list-style: none; padding: 0; margin: 0; max-width: 72ch; }
+    .body li { padding: 16px 0; border-bottom: 1px solid var(--line); }
+    .body li:last-child { border-bottom: 0; }
+    .body ul:first-child li:first-child { padding-top: 0; }
+    .table-wrap { overflow-x: auto; margin: 16px 0; border: 1px solid var(--line); border-radius: var(--r-m); background: var(--surface); }
+    table { border-collapse: collapse; width: 100%; min-width: 640px; font-size: 0.88rem; }
+    tr { transition: background-color 0.25s var(--ease); }
+    tr:hover td { background: color-mix(in srgb, var(--soft) 50%, transparent); }
+    th, td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    tr:last-child td { border-bottom: 0; }
+    th { color: var(--muted); font-weight: 600; font-size: 0.8rem; background: var(--soft); }
+    td.n, th.n { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .small { color: var(--muted); font-size: 0.85rem !important; }
+    code { font-family: var(--mono); background: var(--soft); padding: 0.1em 0.35em; border-radius: 5px; font-size: 0.88em; }
+
+    /* Work with us */
+    .partner { padding: 0 0 96px; scroll-margin-top: 96px; }
+    .offer { position: relative; overflow: hidden; border-radius: var(--r-l); padding: 64px; color: #fff;
+      background: radial-gradient(900px circle at 85% -10%, #2f9a66, transparent 60%), linear-gradient(160deg, #1c7449, #0f3d27);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), var(--shadow); }
+    .offer h2 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); line-height: 1.1; letter-spacing: -0.03em; margin: 0 0 16px; text-wrap: balance; }
+    .offer > p { max-width: 38em; margin: 0 0 32px; color: rgba(255, 255, 255, 0.82); font-size: 1.05rem; }
+    .terms { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 32px; }
+    .term { padding: 24px; border-radius: var(--r-m); background: rgba(255, 255, 255, 0.10); border: 1px solid rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+      transition: transform 0.5s var(--ease), background-color 0.5s var(--ease); }
+    .term:hover { transform: translateY(-3px); background: rgba(255, 255, 255, 0.15); }
+    .term h3 { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 12px; color: rgba(255, 255, 255, 0.7); }
+    .term ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; font-size: 0.95rem; }
+    .term li { display: flex; gap: 10px; }
+    .term li::before { content: ""; flex: none; width: 6px; height: 6px; margin-top: 0.6em; border-radius: 50%; background: #9fe3c0; }
+    .offer .btn { color: #0f3d27; background: rgba(255, 255, 255, 0.92); border-color: rgba(255, 255, 255, 0.6); }
+
+    footer { border-top: 1px solid var(--line); padding: 48px 0 64px; color: var(--muted); font-size: 0.82rem; }
+    footer .wrap { display: grid; gap: 8px; }
+    footer #buildInfo { font-family: var(--mono); font-size: 0.78rem; }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; gap: 48px; padding-top: 64px; padding-bottom: 64px; }
+      .demo { padding-bottom: 64px; }
+      .ref { padding: 64px 0; }
+      .ref .wrap { grid-template-columns: 1fr; }
+      .rail { position: static; }
+      .offer { padding: 40px 24px; }
+      .terms { grid-template-columns: 1fr; }
+      .partner { padding-bottom: 64px; }
+      .sample-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
-    .stage video, .stage img { display: block; width: 100%; height: auto; }
-    .stage canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; }
-    .hidden { display: none !important; }
-    #placeholder { color: #777; padding: 5em 1em; }
-
-    #status { color: #9a9a9a; font-size: 0.85em; margin-top: 0.7em; min-height: 1.2em; }
-    .note { color: #777; font-size: 0.8em; max-width: 640px; margin: 1.5em auto 0; }
+    @media (max-width: 520px) {
+      .wrap { padding: 0 16px; }
+      .bar { padding: 0 8px; }
+      .bar .wrap { padding: 0 8px 0 16px; gap: 8px; }
+      .bar nav a { padding: 8px 12px; }
+      .bar nav a:not(.out):not(.keep) { display: none; }
+      .panel { padding: 24px 16px; }
+      .stat { padding: 16px; }
+      .stat b { font-size: 1.7rem; }
+      .controls { width: 100%; }
+      .controls > * { flex: 1 1 auto; }
+    }
   </style>
 </head>
 <body>
-  <h1>Pollen Sac Detection</h1>
-  <p class="sub">Finds male pollen sacs on cannabis plants. Works best within about a metre of the plant.
-    Photos are checked on this device and are never uploaded.</p>
-
-  <div class="controls">
-    <button id="liveBtn" disabled>Start live camera</button>
-    <label class="file-btn disabled" id="fileLabel">Check a photo
-      <input id="fileInput" type="file" accept="image/*" disabled />
-    </label>
-  </div>
-  <label class="option"><input type="checkbox" id="thorough" /> Thorough check of large photos (slower)</label>
-
-  <div id="verdict">Loading the detector...</div>
-
-  <div class="stage">
-    <div id="placeholder">Nothing to show yet</div>
-    <video id="video" class="hidden" autoplay playsinline muted></video>
-    <img id="photo" class="hidden" alt="Photo being checked" />
-    <canvas id="overlay"></canvas>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="bar">
+    <div class="wrap">
+      <a class="brand" href="#top"><i></i>Pollen Sac Detection</a>
+      <nav aria-label="Sections">
+        <a class="keep" href="#demo">Demo</a>
+        <a href="#how">How it works</a>
+        <a href="#measured">Performance</a>
+        <a href="#limits">Limitations</a>
+        <a href="#partner">Work with us</a>
+        <a class="out" href="https://github.com/Adazan21/scouting-AI-model">GitHub</a>
+      </nav>
+    </div>
   </div>
 
-  <div id="status"></div>
-  <p class="note">Early test version. It can miss sacs that are small or far away, and can occasionally mark
-    something that is not a pollen sac. Check the plant yourself before acting on a result.</p>
+<main id="top">
+  <div class="aura" aria-hidden="true"><i></i><i></i></div>
+  <header class="wrap hero">
+    <div>
+      <span class="eyebrow" style="--i:0">Research prototype</span>
+      <h1 style="--i:1">Find <em>male pollen sacs</em> before they pollinate the crop.</h1>
+      <p class="sub" style="--i:2">An open detector for male pollen sacs on cannabis plants in close-up photos, so male
+        plants can be removed in time. It runs entirely in this browser tab: photos are never uploaded.</p>
+      <div class="cta" style="--i:3">
+        <a class="btn primary" href="#demo">Try the detector</a>
+        <a class="btn" href="https://github.com/Adazan21/scouting-AI-model">Source and weights</a>
+      </div>
+      <ul class="facts" style="--i:4">
+        <li>Runs on your device</li>
+        <li>No account, no upload</li>
+        <li>AGPL-3.0 code and weights</li>
+      </ul>
+    </div>
+    <div>
+      <div class="stats">
+        <div class="stat" style="--i:3"><b data-to="77" data-after="%">77%</b><span>of 62 close-up photos with sacs flagged</span><small>95% interval 66 to 86. Same sessions as training.</small></div>
+        <div class="stat" style="--i:4"><b data-to="509" data-before="0 of ">0 of 509</b><span>photos without sacs flagged</span><small>95% interval 0 to 0.75%. Mostly field weeds.</small></div>
+        <div class="stat" style="--i:5"><b data-to="0.7" data-dec="1" data-after="%">0.7%</b><span>of 1,135 web photos of other species flagged</span><small>95% interval 0.4 to 1.4.</small></div>
+        <div class="stat" style="--i:6"><b data-to="31" data-after="%">31%</b><span>of 39 whole-plant web photos with sacs flagged</span><small>95% interval 19 to 46. Other cameras; the independent test.</small></div>
+      </div>
+      <p class="stats-note" style="--i:7">Measured on the weights in this page. <a href="#measured">All results and how to read them</a></p>
+    </div>
+  </header>
 
-  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/ort.webgpu.min.js"></script>
+  <div class="wrap demo" id="demo">
+    <div class="panel" data-reveal>
+      <div class="panel-head">
+        <div>
+          <h2>Try it</h2>
+          <p>Choose a photo, drop one onto the picture area, or paste one from the clipboard.</p>
+        </div>
+        <div class="controls">
+          <label class="file-btn primary disabled" id="fileLabel">Check a photo
+            <input id="fileInput" type="file" accept="image/*" disabled />
+          </label>
+          <button id="liveBtn" disabled>Start live camera</button>
+        </div>
+      </div>
+
+      <div class="samples">
+        <div class="samples-title">Or try an example. These photos are from the validation split: not trained on, but other photos from the same sessions were.</div>
+        <div class="sample-row" id="sampleRow">
+          <button class="sample" data-src="samples/male-1.jpg" disabled><img src="samples/male-1.jpg" alt="" loading="lazy" /><span>Sacs, close-up</span></button>
+          <button class="sample" data-src="samples/male-2.jpg" disabled><img src="samples/male-2.jpg" alt="" loading="lazy" /><span>Sacs, bunches</span></button>
+          <button class="sample" data-src="samples/male-3.jpg" disabled><img src="samples/male-3.jpg" alt="" loading="lazy" /><span>Small sacs</span></button>
+          <button class="sample" data-src="samples/female-1.jpg" disabled><img src="samples/female-1.jpg" alt="" loading="lazy" /><span>Female, no sacs</span></button>
+          <button class="sample" data-src="samples/female-2.jpg" disabled><img src="samples/female-2.jpg" alt="" loading="lazy" /><span>Female, no sacs</span></button>
+          <button class="sample" data-src="samples/miss-1.jpg" disabled><img src="samples/miss-1.jpg" alt="" loading="lazy" /><span>Known miss</span></button>
+        </div>
+      </div>
+
+      <label class="option"><input type="checkbox" id="thorough" /><span>Check large photos in tiles at full resolution, up to 16 megapixels (slower; finds smaller sacs, raises more false alarms)</span></label>
+
+      <div id="verdict" role="status" aria-live="polite">Loading the detector...</div>
+
+      <div class="stage" id="stage">
+        <div id="placeholder">Nothing to show yet</div>
+        <div class="frame">
+          <video id="video" class="hidden" autoplay playsinline muted></video>
+          <img id="photo" class="hidden" alt="Photo being checked" />
+          <canvas id="overlay"></canvas>
+        </div>
+      </div>
+
+      <div class="under">
+        <div id="status"></div>
+        <div class="legend">
+          <span><i style="border-color: var(--box-red)"></i>detected cluster</span>
+          <span><i style="border-color: var(--box-amber)"></i>possible, look closer</span>
+          <span><i style="border-color: var(--muted); border-width: 1px"></i>individual box</span>
+        </div>
+      </div>
+
+      <div id="reportRow" class="hidden">
+        <button id="wrongBtn">This result is wrong</button>
+        <div id="reportNote"></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="ref" id="how">
+    <div class="wrap">
+      <div class="rail" data-reveal><h2>How it works</h2><p>Model, scale, decision rule and training data.</p></div>
+      <div class="body">    <ul>
+      <li><b>Model.</b> YOLO11s (9.4 M parameters), one class, trained at 1280 px. Exported to ONNX
+        (opset 17, 32-bit floats, 38 MB) and run with ONNX Runtime Web on WebGPU, with a WebAssembly
+        fallback on the processor.</li>
+      <li><b>Scale.</b> By default the whole picture is checked once at 1280 px on its long side, the
+        size the model was trained and scored at. With the full-resolution box ticked, a larger photo
+        is instead checked in 1280 px tiles with 20% overlap at its own size (up to 16 megapixels, a
+        browser canvas limit), and boxes from all tiles are merged with non-maximum suppression
+        (IoU 0.5). That finds smaller sacs but has not been scored, and in spot checks it raised more
+        false alarms on look-alike plants.</li>
+      <li><b>Decision rule.</b> Each box at confidence 0.35 or more is grown by its longer side in
+        every direction; boxes whose grown outlines overlap form a cluster. A cluster is reported as <i>detected</i> when it has three or more sacs or
+        its best box is at 0.6 or more; a smaller cluster is reported as <i>possible</i>; a single box
+        under 0.5 is dropped. Boxes from 0.2 to 0.35 only count when they sit beside a cluster of two
+        or more.</li>
+      <li><b>Counts.</b> The number shown is the number of boxes. The training labels outline single
+        sacs where they stand apart and whole bunches where they are packed together, so one box can
+        hold several sacs. Treat the count as a rough number, usually too low in dense bunches. When
+        two boxes in a cluster overlap by more than half of the smaller one, only the more confident
+        is counted.</li>
+      <li><b>Live camera.</b> A strong cluster is shown as <i>possible</i> at first, and announced as
+        <i>detected</i> once it has appeared in two of the last three frames.</li>
+      <li><b>Training data.</b> 1,451 photos from the original labelled set (449 close-up phone
+        photos with sacs; 1,002 without, mostly field weeds); 1,853 synthetic composites made from
+        them (sacs shrunk, or pasted onto other backgrounds); 1,024 reviewed web photos of cannabis
+        (327 with male sacs, cut into 1280 px tiles); 2,491 further negatives (look-alike plants of
+        other species, and 300 cannabis photos without male sacs).</li>
+    </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="ref" id="measured">
+    <div class="wrap">
+      <div class="rail" data-reveal><h2>Measured performance</h2><p>Every figure, with its interval and its caveats.</p></div>
+      <div class="body">    <p>All figures are for the weights in this page (<code>4a7d336893</code>), scored in PyTorch by
+      <code>scripts/evaluate.py</code> with the Python version of the same decision rule. Every scored
+      photo is 1280 px or smaller and was checked as one tile, which is this page's default; the
+      full-resolution tiled option is not measured. Brackets are 95%
+      Wilson intervals. The sets are small, so the intervals are wide. The full scorecard is in
+      <a href="https://github.com/Adazan21/scouting-AI-model/blob/main/docs/scorecard_main_model.md">docs/scorecard_main_model.md</a>.</p>
+
+    <h3>Photo-level verdict</h3>
+    <div class="table-wrap">
+    <table>
+      <tr><th>Photos</th><th class="n">Count</th><th class="n">Detected</th><th class="n">Possible</th><th class="n">Clear</th><th>Reading</th></tr>
+      <tr><td>Close-up photos with labelled sacs (same sessions as training, see notes)</td><td class="n">62</td><td class="n">43</td><td class="n">5</td><td class="n">14</td><td>69% detected [57, 79]; 77% flagged [66, 86]</td></tr>
+      <tr><td>Photos without sacs from the same set (435 field weeds, 74 cannabis; held out)</td><td class="n">509</td><td class="n">0</td><td class="n">0</td><td class="n">509</td><td>0% false alarms [0, 0.75]</td></tr>
+      <tr><td>Web photos of other species: look-alikes, crops, trees, and 81 of insects, fungi and similar (held out)</td><td class="n">1,135</td><td class="n">6</td><td class="n">2</td><td class="n">1,127</td><td>0.7% flagged [0.4, 1.4]</td></tr>
+      <tr><td>Web photos of plants with male sacs, other cameras, mostly whole plants (held out)</td><td class="n">39</td><td class="n">11</td><td class="n">1</td><td class="n">27</td><td>31% flagged [19, 46]</td></tr>
+      <tr><td>Web photos of flowering cannabis without male sacs (held out)</td><td class="n">32</td><td class="n">0</td><td class="n">0</td><td class="n">32</td><td>0% false alarms [0, 11]</td></tr>
+    </table>
+    </div>
+
+    <h3>Box-level, original labelled set</h3>
+    <p class="small">Ultralytics <code>val</code> at 1280 px. Precision and recall are at the confidence with the best F1, not at this page's thresholds.</p>
+    <div class="table-wrap">
+    <table>
+      <tr><th>Split</th><th class="n">Photos</th><th class="n">With sacs</th><th class="n">Precision</th><th class="n">Recall</th><th class="n">mAP@0.5</th><th class="n">mAP@0.5:0.95</th></tr>
+      <tr><td>Validation</td><td class="n">380</td><td class="n">42</td><td class="n">0.580</td><td class="n">0.448</td><td class="n">0.478</td><td class="n">0.264</td></tr>
+      <tr><td>Test</td><td class="n">191</td><td class="n">20</td><td class="n">0.611</td><td class="n">0.537</td><td class="n">0.545</td><td class="n">0.282</td></tr>
+    </table>
+    </div>
+
+    <h3>Recall by sac size</h3>
+    <p class="small">Labelled photos shrunk in steps; size is the sac's shorter side in pixels as the model sees it. A sac counts as found when a box at confidence 0.25 or more overlaps it with IoU 0.3 or more.</p>
+    <div class="table-wrap">
+    <table>
+      <tr><th>Sac size</th><th class="n">under 12 px</th><th class="n">12-16 px</th><th class="n">16-24 px</th><th class="n">24-40 px</th><th class="n">40-80 px</th><th class="n">80+ px</th></tr>
+      <tr><td>Sacs found</td><td class="n">5 / 765 (1%)</td><td class="n">34 / 199 (17%)</td><td class="n">98 / 287 (34%)</td><td class="n">168 / 323 (52%)</td><td class="n">170 / 288 (59%)</td><td class="n">110 / 162 (68%)</td></tr>
+    </table>
+    </div>
+
+    <h3>How to read these numbers</h3>
+    <ul>
+      <li>354 validation and test photos were removed before scoring because an automatic check matched
+        them to training photos (or, for test, to validation photos). The check is not complete: 45 of
+        the 62 close-up photos with sacs have a training photo within two frames on the same camera
+        roll, and some show the same sprig seconds apart. Treat the close-up results as same-session
+        performance. The web photos are the independent test.</li>
+      <li>The page runs the ONNX export in JavaScript. Re-running the 62 photos with sacs through the
+        ONNX file, with this page's preprocessing reproduced in Python, gave 44 detected, 5 possible, 13 clear (PyTorch:
+        43, 5, 14).</li>
+      <li>The "no sacs" rows are easy: most of those photos are other plants. The two rows on photos
+        with sacs are the ones to judge the detector by.</li>
+      <li>On the 39 web photos of male plants, 83 of the 566 labelled clusters (15%) are found.</li>
+      <li>The validation split chose the training checkpoint, and several model versions were compared on
+        all of these sets. They are development-set numbers; there is no untouched test set yet.</li>
+      <li>One labelled box can be a single sac or a whole bunch, and sacs that are partly hidden or out
+        of focus are not labelled consistently. Both add noise to the box-level figures.</li>
+      <li>The web set has 90 photos. Reviewers could not decide on 19 of them, which are left out of
+        the table; the page calls all 19 clear.</li>
+      <li>The thresholds in the decision rule were chosen on an earlier model's predictions and were
+        not re-tuned for this one.</li>
+      <li>Labels were corrected with model-assisted review, and the boxes on the web training photos
+        started from this project's own model predictions.</li>
+      <li>The photos are not in the repository (only labels and file lists), so these scores cannot be
+        reproduced from a clone alone.</li>
+    </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="ref" id="limits">
+    <div class="wrap">
+      <div class="rail" data-reveal><h2>Known limitations</h2><p>Where the detector fails today.</p></div>
+      <div class="body">    <ul>
+      <li><b>Distance.</b> A sac needs about 25 px or more on its shorter side to be found half the time,
+        and is essentially invisible under 12 px. On whole-plant web photos from other cameras the page
+        flags about one photo in three.</li>
+      <li><b>Single sacs.</b> On the close-up set, 55% of clusters made of one sac are missed, against
+        about 20% of clusters of two or more. Early-stage males with one or two sacs are the hard case.</li>
+      <li><b>Domain.</b> Most positive training photos appear to come from one grower's phones. Other cultivars,
+        lighting and cameras are under-represented.</li>
+      <li><b>Not covered.</b> No aerial imagery has been tested. Hermaphrodite plants are not a separate
+        class, and some of the labelled photos appear to come from hermaphrodite plants, so a
+        detection means pollen sacs, not a male plant.</li>
+      <li><b>Speed.</b> The time and the number of tiles are shown under each result. On the development machine (Radeon RX 9060 XT, Ryzen 5 9600X, Chromium) a 1280 px tile took
+        about 0.1 s with WebGPU and about 2 s on the single-threaded WebAssembly fallback, so the live
+        camera is only practical with WebGPU.</li>
+    </ul>
+    <p>The "This result is wrong" button saves the checked picture and the boxes the detector kept as two files
+      on your device, so a wrong result can be sent back and added to the evaluation set.</p>
+      </div>
+    </div>
+  </section>
+  <section class="wrap partner" id="partner">
+    <div class="offer" data-reveal>
+      <h2>Work with us</h2>
+      <p>The detector improves with photos from more farms, cultivars and cameras. Growers and
+        researchers who share photos get full access to the tool in return.</p>
+      <div class="terms">
+        <div class="term">
+          <h3>You get</h3>
+          <ul>
+            <li>Full access to the tool: this page, the desktop scanner and the local server</li>
+            <li>Each new model as it is trained</li>
+            <li>Results on your own photos, so you can see how it does on your crop</li>
+          </ul>
+        </div>
+        <div class="term">
+          <h3>We ask</h3>
+          <ul>
+            <li>Permission to use the photos you send to train and test the detector</li>
+            <li>Images only: no names, addresses or field locations</li>
+            <li>Nothing is collected automatically. This page never uploads a photo; you choose what to send</li>
+          </ul>
+        </div>
+      </div>
+      <a class="btn" href="mailto:addisonwightman@gmail.com?subject=Work%20with%20us%3A%20pollen%20sac%20detection">Contact us</a>
+    </div>
+  </section>
+</main>
+
+  <footer>
+    <div class="wrap">
+      <span id="buildInfo"></span>
+      <span>Research prototype. Check the plant yourself before acting on a result.</span>
+      <span>Base dataset: male-cannabis-detection on Roboflow Universe (CC BY 4.0). Web photos: mainly iNaturalist contributors, under Creative Commons licences listed in the repository.</span>
+    </div>
+  </footer>
+
   <script>
-    const MODEL_URL = "pollen.onnx";
-    const MODEL_CACHE = "pollen-model-v2";
+    // Page motion. Purely visual: nothing in the detector below depends on it, and every element
+    // already shows its final content before this runs.
+    (function () {
+      const animate = document.documentElement.classList.contains("anim");
+
+      // The pointer light on the figures and the detector panel.
+      document.querySelectorAll(".stat, .panel").forEach((el) => {
+        el.addEventListener("pointermove", (e) => {
+          const r = el.getBoundingClientRect();
+          el.style.setProperty("--mx", (e.clientX - r.left) + "px");
+          el.style.setProperty("--my", (e.clientY - r.top) + "px");
+        });
+      });
+
+      // The marker in the top bar slides to the section being read.
+      const nav = document.querySelector(".bar nav");
+      const ind = document.createElement("span");
+      ind.className = "ind";
+      nav.prepend(ind);
+      const links = [...nav.querySelectorAll('a[href^="#"]')];
+      const targets = links.map((a) => document.querySelector(a.getAttribute("href")));
+      let current = null;
+      function mark() {
+        const line = window.innerHeight * 0.35;
+        let now = null;
+        targets.forEach((t, i) => { if (t.getBoundingClientRect().top <= line) now = links[i]; });
+        if (now !== current) {
+          current = now;
+          links.forEach((a) => a.classList.toggle("on", a === now));
+        }
+        if (now && now.offsetWidth) {
+          ind.style.width = now.offsetWidth + "px";
+          ind.style.transform = `translateX(${now.offsetLeft}px)`;
+          ind.style.opacity = 1;
+        } else {
+          ind.style.opacity = 0;
+        }
+      }
+      let queued = false;
+      function onScroll() {
+        if (queued) return;
+        queued = true;
+        requestAnimationFrame(() => { queued = false; mark(); });
+      }
+      addEventListener("scroll", onScroll, { passive: true });
+      addEventListener("resize", onScroll);
+      mark();
+
+      if (!animate) return;
+
+      // The opening figures count up to the values already written in the page.
+      document.querySelectorAll(".stat b[data-to]").forEach((el, i) => {
+        const to = Number(el.dataset.to), dec = Number(el.dataset.dec || 0);
+        const before = el.dataset.before || "", after = el.dataset.after || "";
+        const final = el.textContent, start = performance.now() + 350 + i * 80, length = 1600;
+        function step(t) {
+          const k = Math.min(1, Math.max(0, (t - start) / length));
+          const eased = 1 - Math.pow(1 - k, 4);
+          el.textContent = k < 1 ? before + (to * eased).toFixed(dec) + after : final;
+          if (k < 1) requestAnimationFrame(step);
+        }
+        el.textContent = before + (0).toFixed(dec) + after;
+        requestAnimationFrame(step);
+      });
+
+      // Sections rise into place as they scroll into view, one piece after another.
+      document.querySelectorAll(".body").forEach((body) => {
+        for (const child of body.children) {
+          if (child.tagName === "UL") for (const li of child.children) li.setAttribute("data-reveal", "");
+          else child.setAttribute("data-reveal", "");
+        }
+      });
+      const seen = new IntersectionObserver((entries) => {
+        let n = 0;
+        for (const e of entries) {
+          if (!e.isIntersecting) continue;
+          e.target.style.setProperty("--d", Math.min(n++, 8) * 70 + "ms");
+          e.target.classList.add("in");
+          seen.unobserve(e.target);
+        }
+      }, { rootMargin: "0px 0px -6% 0px" });
+      document.querySelectorAll("[data-reveal]").forEach((el) => seen.observe(el));
+    })();
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/ort.webgpu.min.js"
+          integrity="sha384-vdDj+w5K0qlH8UgWJk1y/VQKvheIizpzLGonwCzeCc+ch0GiyjYbnJQvPvRKkbxn" crossorigin="anonymous"></script>
+  <script>
+    const PAGE_VERSION = "demo-2026-12-23";   // written into "This result is wrong" reports
+    const MODEL_ID = "YOLO11s 1280, weights 4a7d336893";
+    const MODEL_URL = "pollen.onnx?v=4a7d336893";   // the query changes with the weights, so an old copy is never reused
+    const MODEL_BYTES = 38432432;                    // size of that file, for the loading percentage
+    const MODEL_CACHE = "pollen-model-v3";
     const TILE = 1280;          // the model looks at 1280 x 1280 pieces
     const OVERLAP = 0.2;
     const CONF = 0.2;     // lowest confidence kept; boxes under 0.35 only count beside a confirmed cluster
     const MERGE_IOU = 0.5;
-    const PHOTO_MAX_SIDE = 2560; // larger photos are shrunk to this unless "Thorough" is ticked
-    const LIVE_MAX_SIDE = 1920;
+    // By default a picture is checked whole at 1280 px, which is how every published figure was
+    // measured. Ticking the full-resolution box checks a photo in tiles at its own size instead.
+    const PHOTO_MAX_SIDE = 1280;
+    const LIVE_MAX_SIDE = 1280;
+    const MAX_CANDIDATES = 3000; // most boxes kept per picture before merging; a healthy run gives far fewer
+    // Some browsers (notably Safari on iPhone) silently return a blank canvas above about
+    // 16.7 million pixels, so the working copy of a photo is never made larger than this.
+    const MAX_CANVAS_PIXELS = 16000000;
 
     const video = document.getElementById("video");
     const photo = document.getElementById("photo");
@@ -115,8 +684,14 @@
     const statusBox = document.getElementById("status");
     const liveBtn = document.getElementById("liveBtn");
     const fileInput = document.getElementById("fileInput");
+    const reportRow = document.getElementById("reportRow");
+    const wrongBtn = document.getElementById("wrongBtn");
+    const reportNote = document.getElementById("reportNote");
     const fileLabel = document.getElementById("fileLabel");
     const thorough = document.getElementById("thorough");
+    const stage = document.getElementById("stage");
+    const sampleButtons = [...document.querySelectorAll(".sample")];
+    document.getElementById("buildInfo").textContent = `Page ${PAGE_VERSION} · model ${MODEL_ID}`;
 
     const scaled = document.createElement("canvas");  // the image at working size
     const tileCanvas = document.createElement("canvas");
@@ -124,9 +699,16 @@
     const tctx = tileCanvas.getContext("2d", { willReadFrequently: true });
 
     let session = null;
+    let modelBytes = null;   // kept so the detector can be restarted on the processor if the graphics chip fails
     let engine = "";
+    let lastTiles = 0;       // how many tiles the last check used
+    let lastWorkSize = "";   // the size the picture was checked at, when that differs from its own size
     let streaming = false;
     let busy = false;
+    // Live frames are copied here before checking, so the exact picture that was judged can be
+    // saved by "This result is wrong". Two take turns: one is being checked, one was last reported.
+    const frames = [document.createElement("canvas"), document.createElement("canvas")];
+    let frameTurn = 0;
 
     function show(el) {
       for (const e of [placeholder, video, photo]) e.classList.toggle("hidden", e !== el);
@@ -140,24 +722,30 @@
     // ---------- Loading the detector ----------
     async function fetchModel() {
       let cache = null;
-      try { cache = await caches.open(MODEL_CACHE); } catch (e) { /* private browsing: just download */ }
+      try {
+        cache = await caches.open(MODEL_CACHE);
+        // Copies kept by earlier versions of this page are no longer needed.
+        for (const name of await caches.keys()) {
+          if (name.startsWith("pollen-model-") && name !== MODEL_CACHE) await caches.delete(name);
+        }
+      } catch (e) { cache = null; /* private browsing: just download */ }
       if (cache) {
         const hit = await cache.match(MODEL_URL);
         if (hit) return await hit.arrayBuffer();
       }
       const reply = await fetch(MODEL_URL);
       if (!reply.ok) throw new Error("the detector file could not be downloaded (" + reply.status + ")");
-      const total = Number(reply.headers.get("Content-Length")) || 0;
       const reader = reply.body.getReader();
       const parts = [];
-      let got = 0;
+      let got = 0, shown = -1;
       for (;;) {
         const { done, value } = await reader.read();
         if (done) break;
         parts.push(value);
         got += value.length;
-        setVerdict(total ? `Loading the detector... ${Math.round(100 * got / total)}%`
-                         : `Loading the detector... ${(got / 1e6).toFixed(0)} MB`);
+        // Content-Length is the compressed size on some hosts, so the known file size is used instead.
+        const percent = Math.min(100, Math.floor(100 * got / MODEL_BYTES));
+        if (percent !== shown) { shown = percent; setVerdict(`Loading the detector... ${percent}%`); }
       }
       const bytes = new Uint8Array(got);
       let at = 0;
@@ -169,31 +757,81 @@
       return bytes.buffer;
     }
 
+    // A stored copy that will not start is thrown away, so the next visit downloads a fresh one.
+    async function forgetStoredModel() {
+      try { await (await caches.open(MODEL_CACHE)).delete(MODEL_URL); } catch (e) { /* nothing stored */ }
+    }
+
+    // Photo controls are off while the detector loads and while a photo is being checked.
+    function setPhotoControls(on) {
+      fileInput.disabled = !on;
+      fileLabel.classList.toggle("disabled", !on);
+      for (const b of sampleButtons) b.disabled = !on;
+    }
+
+    const blankInput = () => new ort.Tensor("float32", new Float32Array(3 * TILE * TILE), [1, 3, TILE, TILE]);
+
+    const WEBGPU = "WebGPU", WASM = "WebAssembly (CPU)";
+
+    async function startOnProcessor() {
+      session = await ort.InferenceSession.create(modelBytes.slice(0), { executionProviders: ["wasm"] });
+      engine = WASM;
+    }
+
+    // True when every number in a model output is finite. A broken graphics driver can return
+    // NaN or infinity, which would otherwise be read as "nothing found".
+    function outputIsFinite(out) {
+      const d = out.data;
+      for (let i = 0; i < d.length; i++) if (!Number.isFinite(d[i])) return false;
+      return true;
+    }
+
     async function loadDetector() {
       try {
+        if (typeof ort === "undefined") throw new Error("the ONNX Runtime library could not be loaded from cdn.jsdelivr.net");
         ort.env.wasm.wasmPaths = "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/";
-        const bytes = await fetchModel();
+        modelBytes = await fetchModel();
         setVerdict("Starting the detector...");
         // Use the device's graphics chip when the browser allows it; otherwise the slower built-in path.
         if (navigator.gpu) {
           try {
-            session = await ort.InferenceSession.create(bytes.slice(0), { executionProviders: ["webgpu"] });
-            engine = "graphics chip";
+            const gpu = await ort.InferenceSession.create(modelBytes.slice(0), { executionProviders: ["webgpu"] });
+            // One blank run: checks that this graphics chip runs the model and returns ordinary
+            // numbers, and gets the one-off start-up cost out of the way before the first photo.
+            const feeds = {};
+            feeds[gpu.inputNames[0]] = blankInput();
+            const out = (await gpu.run(feeds))[gpu.outputNames[0]];
+            if (!outputIsFinite(out)) throw new Error("WebGPU returned non-finite output");
+            session = gpu;
+            engine = WEBGPU;
           } catch (e) { console.warn("WebGPU not usable, falling back", e); }
         }
-        if (!session) {
-          session = await ort.InferenceSession.create(bytes, { executionProviders: ["wasm"] });
-          engine = "processor";
-        }
+        if (!session) await startOnProcessor();
         liveBtn.disabled = false;
-        fileInput.disabled = false;
-        fileLabel.classList.remove("disabled");
-        setVerdict("Ready. Start the camera or choose a photo.");
-        statusBox.textContent = "Detector running on this device's " + engine;
+        setPhotoControls(true);
+        setVerdict("Ready. Choose a photo, try an example or start the camera.");
+        statusBox.textContent = "Detector running on this device with " + engine;
       } catch (err) {
         console.error(err);
+        if (modelBytes) await forgetStoredModel();
         setVerdict("The detector could not start: " + err.message, "error");
       }
+    }
+
+    // Runs one tile. If the graphics chip fails part-way (lost device, out of memory), the
+    // detector is restarted on the processor and the tile is run again.
+    async function runTile(feeds) {
+      let out = null;
+      try {
+        out = (await session.run(feeds))[session.outputNames[0]];
+        if (engine === WEBGPU && !outputIsFinite(out)) throw new Error("WebGPU returned non-finite output");
+      } catch (err) {
+        if (engine !== WEBGPU) throw err;
+        console.warn("WebGPU run failed, restarting on the processor", err);
+        await startOnProcessor();
+        out = (await session.run(feeds))[session.outputNames[0]];
+      }
+      return out;
     }
 
     // ---------- Detection ----------
@@ -228,7 +866,9 @@
       const long = Math.max(srcW, srcH);
       let target = maxSide ? Math.min(long, maxSide) : long;
       target = Math.max(target, TILE);   // small pictures are enlarged, as during training
-      const scale = target / long;
+      let scale = target / long;
+      const tooBig = Math.sqrt(MAX_CANVAS_PIXELS / (srcW * scale * srcH * scale));
+      if (tooBig < 1) scale *= tooBig;
       const W = Math.round(srcW * scale), H = Math.round(srcH * scale);
       scaled.width = W;
       scaled.height = H;
@@ -254,35 +894,47 @@
           }
           const feeds = {};
           feeds[session.inputNames[0]] = new ort.Tensor("float32", input, [1, 3, TILE, TILE]);
-          const out = (await session.run(feeds))[session.outputNames[0]];
+          const out = await runTile(feeds);
           // Output is [1, 4 + classes, N]: centre x, centre y, width, height, then one score per class.
           const rows = out.dims[1], n = out.dims[2], d = out.data;
           for (let i = 0; i < n; i++) {
             let score = 0;
             for (let c = 4; c < rows; c++) score = Math.max(score, d[c * n + i]);
-            if (score < CONF) continue;
+            if (!(score >= CONF)) continue;   // also skips NaN
             const cx = d[i], cy = d[n + i], w = d[2 * n + i], h = d[3 * n + i];
+            // Back to the photo's own pixels, kept inside the photo. A box that lies wholly in the
+            // grey padding has nothing left after that and is skipped.
+            const bx0 = Math.max(0, (cx - w / 2 + x) / scale), bx1 = Math.min(srcW, (cx + w / 2 + x) / scale);
+            const by0 = Math.max(0, (cy - h / 2 + y) / scale), by1 = Math.min(srcH, (cy + h / 2 + y) / scale);
+            if (bx1 <= bx0 || by1 <= by0) continue;
             found.push({
-              xmin: (cx - w / 2 + x) / scale, ymin: (cy - h / 2 + y) / scale,
-              xmax: (cx + w / 2 + x) / scale, ymax: (cy + h / 2 + y) / scale,
+              xmin: bx0, ymin: by0, xmax: bx1, ymax: by1,
               confidence: score,
             });
           }
           done++;
           if (onProgress) onProgress(done, total);
+          await new Promise(r => setTimeout(r, 0));   // let the page repaint between tiles
         }
       }
+      if (found.length > MAX_CANDIDATES) {
+        found.sort((a, b) => b.confidence - a.confidence);
+        found.length = MAX_CANDIDATES;
+      }
+      lastTiles = total;
+      lastWorkSize = (W === srcW && H === srcH) ? "" : ` at ${W} x ${H}`;
       return mergeBoxes(found);
     }
 
-    const STATUS_SUFFIX = () => ` on this device's ${engine}`;
+    const STATUS_SUFFIX = () => ` with ${engine}`;
+    const ENGINE_NAME = () => "in the browser, " + engine;
 
-    // Nearby boxes are merged into one group. Measured on the test photos: groups of two or more
-    // boxes were real 96-100% of the time, a lone low-confidence box only about half the time.
+    // Nearby boxes are merged into one group. A group of several boxes is far more often real
+    // than a lone low-confidence box (the measurements are in docs/rule_tuning.md).
     const CORE_CONF = 0.35;   // a detection this confident can start or form a cluster
     function groupDetections(all) {
       const detections = all.filter(d => d.confidence >= CORE_CONF);
-      const weak = all.filter(d => d.confidence < CORE_CONF);
+      const weak = all.filter(d => d.confidence < CORE_CONF && d.confidence >= 0.2);   // same floor as the server and scoring tools
       const n = detections.length;
       const parent = detections.map((_, i) => i);
       const find = i => { while (parent[i] !== i) { parent[i] = parent[parent[i]]; i = parent[i]; } return i; };
@@ -342,22 +994,186 @@
       return groups;
     }
 
-    function report(detections, width, height, ms) {
-      const groups = groupDetections(detections);
-      drawGroups(groups, width, height);
+    // ---------- Live camera: confirm over several frames ----------
+    // One frame on its own can be a false alarm, so in live mode a strong cluster only counts as
+    // "Pollen detected" once it has been seen in about the same place in LIVE_NEEDED of the last
+    // LIVE_WINDOW frames. Once confirmed it stays until LIVE_GRACE frames in a row miss it, so the
+    // banner does not flicker.
+    const LIVE_WINDOW = 3, LIVE_NEEDED = 2, LIVE_GRACE = 2;
+    const newLiveState = () => ({ tracks: [] });
+
+    // Pure: takes the previous state and this frame's groups (from groupDetections) and returns
+    //   state  - the new state, to pass in with the next frame
+    //   level  - "found" (a confirmed cluster), "confirming" (a strong cluster not yet confirmed),
+    //            "possible" (only weak spots) or "clear"
+    //   groups - what to draw: confirmed clusters as strong, everything else as "possible"
+    // longSide is the longer side of the frame in pixels. Nothing passed in is changed.
+    function trackLive(prev, groups, longSide) {
+      // The camera moves between frames, so boxes are grown generously before comparing them:
+      // by half the cluster's size, and never less than 5% of the frame.
+      const grow = g => {
+        const m = Math.max(0.5 * Math.max(g.xmax - g.xmin, g.ymax - g.ymin), 0.05 * longSide);
+        return [g.xmin - m, g.ymin - m, g.xmax + m, g.ymax + m];
+      };
+      const touches = (a, b) => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3];
       const strong = groups.filter(g => g.strong);
+      const used = new Set();
+      const tracks = [];
+      // Clusters already being followed: seen again in this frame, or missed?
+      for (const t of prev.tracks) {
+        const box = grow(t.group);
+        const i = strong.findIndex((g, k) => !used.has(k) && touches(box, grow(g)));
+        if (i >= 0) used.add(i);
+        const seen = i >= 0;
+        const hits = [...t.hits, seen].slice(-LIVE_WINDOW);
+        const misses = seen ? 0 : t.misses + 1;
+        if (misses >= LIVE_GRACE) continue;                  // gone: stop following it
+        tracks.push({
+          group: seen ? strong[i] : t.group,                 // a missed cluster keeps its last position
+          hits, misses,
+          confirmed: t.confirmed || hits.filter(Boolean).length >= LIVE_NEEDED,
+        });
+      }
+      // Strong clusters that match nothing followed so far start a new, unconfirmed track.
+      strong.forEach((g, k) => {
+        if (!used.has(k)) tracks.push({ group: g, hits: [true], misses: 0, confirmed: false });
+      });
+
+      const confirmed = tracks.filter(t => t.confirmed);
+      const pending = tracks.filter(t => !t.confirmed && t.misses === 0);
+      const held = confirmed.filter(t => t.misses > 0).map(t => grow(t.group));
+      // Weak spots are shown as they are, except where a confirmed cluster is being held over.
+      const weak = groups.filter(g => !g.strong && !held.some(h => touches(h, grow(g))));
+      const shown = [
+        ...confirmed.map(t => ({ ...t.group, strong: true })),
+        ...pending.map(t => ({ ...t.group, strong: false })),
+        ...weak,
+      ];
+      const level = confirmed.length ? "found" : pending.length ? "confirming" : weak.length ? "possible" : "clear";
+      return { state: { tracks }, level, groups: shown };
+    }
+
+    let liveState = newLiveState();
+    let lastResult = null;   // what the page last told the user, kept for "This result is wrong"
+
+    // live: true for camera frames. image: the picture that was checked (a file, blob or canvas).
+    function report(detections, width, height, ms, live, image) {
+      const groups = groupDetections(detections);
+      let shown = groups;
+      let level = groups.some(g => g.strong) ? "found" : groups.length ? "possible" : "clear";
+      if (live) {
+        const tracked = trackLive(liveState, groups, Math.max(width, height));
+        liveState = tracked.state;
+        shown = tracked.groups;
+        level = tracked.level;
+      }
+      // The overlay is drawn at the photo's size, but never above the canvas limit.
+      const k = Math.min(1, Math.sqrt(MAX_CANVAS_PIXELS / (width * height)));
+      const fit = b => ({ ...b, xmin: b.xmin * k, ymin: b.ymin * k, xmax: b.xmax * k, ymax: b.ymax * k });
+      drawGroups(k < 1 ? shown.map(g => ({ ...fit(g), members: g.members.map(fit) })) : shown,
+                 Math.round(width * k), Math.round(height * k));
+      const strong = shown.filter(g => g.strong);
       const sacs = list => list.reduce((s, g) => s + g.count, 0);
       const plural = (k, word) => `${k} ${word}${k === 1 ? "" : "s"}`;
-      if (strong.length) {
+      if (level === "found") {
         const top = Math.max(...strong.map(g => g.top));
         setVerdict(`Pollen detected: ${plural(sacs(strong), "sac")} in ${plural(strong.length, "cluster")} (most confident ${Math.round(top * 100)}%)`, "found");
-      } else if (groups.length) {
-        setVerdict(`Possible pollen, look closer: ${plural(groups.length, "spot")} marked`, "error");
+      } else if (level === "confirming") {
+        setVerdict("Possible pollen, hold steady...", "error");
+      } else if (level === "possible") {
+        setVerdict(`Possible pollen, look closer: ${plural(shown.length, "spot")} marked`, "error");
       } else {
         setVerdict("No pollen sacs found", "clear");
       }
-      statusBox.textContent = `Checked a ${width} x ${height} image in ${(ms / 1000).toFixed(1)} s` + STATUS_SUFFIX();
+      statusBox.textContent = `Checked a ${width} x ${height} image${lastWorkSize} in ${(ms / 1000).toFixed(1)} s` +
+        ` (${lastTiles} tile${lastTiles === 1 ? "" : "s"})` + STATUS_SUFFIX();
+      lastResult = { live: !!live, width, height, detections, groups, shown, level, text: verdict.textContent, image,
+                     work: lastWorkSize.replace(" at ", "") || `${width} x ${height}`, tiles: lastTiles,
+                     fullResolution: !live && thorough.checked };
+      reportRow.classList.remove("hidden");
     }
+
+    // ---------- "This result is wrong": save the picture and the result on this device ----------
+    function hideReport() {
+      lastResult = null;
+      reportRow.classList.add("hidden");
+      reportNote.textContent = "";
+    }
+
+    // An ordinary browser download. Nothing is sent anywhere.
+    function saveFile(blob, name) {
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(blob);
+      link.download = name;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(link.href), 60000);
+    }
+
+    // The checked picture as a JPEG: a JPEG file is kept exactly as it is, anything else is converted.
+    async function reportImage(image) {
+      if (image instanceof Blob && image.type === "image/jpeg") return image;
+      let canvas = image;
+      if (image instanceof Blob) {
+        const bitmap = await createImageBitmap(image);
+        canvas = document.createElement("canvas");
+        canvas.width = bitmap.width;
+        canvas.height = bitmap.height;
+        canvas.getContext("2d").drawImage(bitmap, 0, 0);
+      }
+      const blob = await new Promise(done => canvas.toBlob(done, "image/jpeg", 0.92));
+      if (!blob) throw new Error("the picture could not be saved");
+      return blob;
+    }
+
+    function reportDetails(r, when, imageName) {
+      const n = v => Math.round(v * 10) / 10;
+      const box = d => ({ xmin: n(d.xmin), ymin: n(d.ymin), xmax: n(d.xmax), ymax: n(d.ymax) });
+      const sac = d => ({ ...box(d), confidence: Math.round(d.confidence * 1000) / 1000 });
+      const group = g => ({ ...box(g), sacs: g.count, top_confidence: Math.round(g.top * 1000) / 1000, strong: g.strong, members: g.members.map(sac) });
+      return {
+        page_version: PAGE_VERSION,
+        model: MODEL_ID,
+        engine: ENGINE_NAME(),
+        checked_at: r.work,                       // the size the picture was checked at
+        tiles: r.tiles,
+        full_resolution: r.fullResolution,
+        thresholds: { kept: CONF, cluster: CORE_CONF, merge_iou: MERGE_IOU },
+        date: when.toISOString(),
+        mode: r.live ? "live camera" : "photo",
+        image: { file: imageName, width: r.width, height: r.height },
+        verdict: { level: r.level, text: r.text },
+        boxes: r.detections.map(sac),            // every box kept after the confidence cut and merging
+        groups: r.groups.map(group),             // how this picture's boxes were grouped
+        shown: r.shown.map(group),               // what was drawn (live mode: after confirming over frames)
+        browser: navigator.userAgent,
+      };
+    }
+
+    async function saveReport() {
+      const r = lastResult;
+      if (!r) return;
+      wrongBtn.disabled = true;
+      try {
+        const when = new Date();
+        const two = v => String(v).padStart(2, "0");
+        const base = `pollen-report-${when.getFullYear()}${two(when.getMonth() + 1)}${two(when.getDate())}` +
+                     `-${two(when.getHours())}${two(when.getMinutes())}${two(when.getSeconds())}`;
+        const details = reportDetails(r, when, base + ".jpg");
+        saveFile(await reportImage(r.image), base + ".jpg");
+        await new Promise(done => setTimeout(done, 500));   // browsers can drop two downloads at once
+        saveFile(new Blob([JSON.stringify(details, null, 2)], { type: "application/json" }), base + ".json");
+        reportNote.textContent = `Saved two files on this device: ${base}.jpg and ${base}.json. ` +
+          "Please send both to whoever gave you this link. A JPEG photo is saved unchanged, " +
+          "so it can include the place it was taken if your camera records that.";
+      } catch (err) {
+        console.error(err);
+        reportNote.textContent = "Could not save the report: " + err.message;
+      }
+      wrongBtn.disabled = false;
+    }
+    wrongBtn.addEventListener("click", saveReport);
 
     function drawGroups(groups, width, height) {
       overlay.width = width;
@@ -401,47 +1217,74 @@
       try {
         return await navigator.mediaDevices.getUserMedia({ video: { facingMode: { exact: "environment" }, ...size } });
       } catch (err) {
-        // No rear camera (laptop or desktop): use whatever camera there is.
+        // No rear camera (laptop or desktop): use whatever camera there is. A refusal is not retried.
+        if (err.name !== "OverconstrainedError" && err.name !== "NotFoundError") throw err;
         return await navigator.mediaDevices.getUserMedia({ video: size });
       }
     }
+
+    // Each start, stop or photo check takes the next number. Anything still running from an
+    // earlier number (a camera request, a frame being checked) sees the change and stops quietly.
+    let liveRun = 0;
 
     async function startLive() {
       if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
         setVerdict("This browser will not share the camera here. Use Check a photo instead.", "error");
         return;
       }
+      const run = ++liveRun;
+      liveBtn.disabled = true;
       let stream;
       try {
         stream = await getCamera();
       } catch (err) {
         console.error(err);
-        setVerdict("Could not open the camera. Allow camera access, or use Check a photo.", "error");
+        if (run === liveRun) {
+          setVerdict("Could not open the camera. Allow camera access, or use Check a photo.", "error");
+          liveBtn.disabled = false;
+        }
         return;
       }
+      if (run !== liveRun) {            // a photo was chosen while the camera question was open
+        stream.getTracks().forEach(track => track.stop());
+        return;
+      }
+      liveBtn.disabled = false;
       clearOverlay();
+      hideReport();
+      liveState = newLiveState();
       video.srcObject = stream;
       show(video);
       streaming = true;
       liveBtn.textContent = "Stop live camera";
       liveBtn.classList.add("active");
       setVerdict("Looking...");
-      liveLoop();
+      liveLoop(run);
     }
 
-    async function liveLoop() {
-      while (streaming) {
+    async function liveLoop(run) {
+      while (run === liveRun) {
         if (!video.videoWidth || busy) { await new Promise(r => setTimeout(r, 200)); continue; }
         busy = true;
         const started = performance.now();
         try {
           const w = video.videoWidth, h = video.videoHeight;
-          const detections = await detect(video, w, h, LIVE_MAX_SIDE);
-          if (streaming) report(detections, w, h, performance.now() - started);
+          const frame = frames[frameTurn ^= 1];
+          frame.width = w;
+          frame.height = h;
+          frame.getContext("2d").drawImage(video, 0, 0, w, h);
+          const detections = await detect(frame, w, h, LIVE_MAX_SIDE);
+          if (run === liveRun) report(detections, w, h, performance.now() - started, true, frame);
         } catch (err) {
           console.error(err);
-          setVerdict("The detector stopped: " + err.message, "error");
-          stopLive();
+          if (run === liveRun) {
+            stopLive();
+            clearOverlay();
+            hideReport();
+            show(placeholder);
+            statusBox.textContent = "";
+            setVerdict("The detector stopped: " + err.message, "error");
+          }
         }
         busy = false;
         await new Promise(r => setTimeout(r, 100));
@@ -449,6 +1292,7 @@
     }
 
     function stopLive() {
+      liveRun++;
       streaming = false;
       if (video.srcObject) video.srcObject.getTracks().forEach(track => track.stop());
       video.srcObject = null;
@@ -460,8 +1304,9 @@
       if (streaming) {
         stopLive();
         clearOverlay();
+        hideReport();
         show(placeholder);
-        setVerdict("Ready. Start the camera or choose a photo.");
+        setVerdict("Ready. Choose a photo, try an example or start the camera.");
         statusBox.textContent = "";
       } else {
         startLive();
@@ -469,31 +1314,94 @@
     });
 
     // ---------- Single photo ----------
-    fileInput.addEventListener("change", async () => {
-      const file = fileInput.files[0];
-      fileInput.value = "";
-      if (!file) return;
-      if (streaming) stopLive();
+    let photoUrl = "";
+    let checking = false;
+
+    // blob: an image file from the file picker, a drop, the clipboard or one of the examples.
+    async function checkPhoto(blob) {
+      if (!session || checking) return;
+      checking = true;
+      setPhotoControls(false);
+      thorough.disabled = true;
+      liveBtn.disabled = true;
+      stopLive();   // also cancels a camera request that is still waiting for permission
       while (busy) await new Promise(r => setTimeout(r, 100));
       busy = true;
       clearOverlay();
-      photo.src = URL.createObjectURL(file);
+      hideReport();
+      if (photoUrl) URL.revokeObjectURL(photoUrl);
+      photoUrl = URL.createObjectURL(blob);
+      photo.src = photoUrl;
       show(photo);
       setVerdict("Checking the photo...");
       statusBox.textContent = "";
       const started = performance.now();
+      let opened = false;
       try {
         await photo.decode();
+        opened = true;
         const w = photo.naturalWidth, h = photo.naturalHeight;
         const detections = await detect(photo, w, h, thorough.checked ? 0 : PHOTO_MAX_SIDE, (done, total) => {
           if (total > 1) setVerdict(`Checking the photo... part ${done} of ${total}`);
         });
-        report(detections, w, h, performance.now() - started);
+        report(detections, w, h, performance.now() - started, false, blob);
       } catch (err) {
         console.error(err);
-        setVerdict("Could not check that photo: " + err.message, "error");
+        if (opened) {
+          setVerdict("Could not check that photo: " + err.message, "error");
+        } else {
+          show(placeholder);
+          setVerdict("This browser could not open that file. Please use a JPEG or PNG photo.", "error");
+        }
       }
       busy = false;
+      checking = false;
+      setPhotoControls(true);
+      thorough.disabled = false;
+      liveBtn.disabled = false;
+    }
+
+    fileInput.addEventListener("change", () => {
+      const file = fileInput.files[0];
+      fileInput.value = "";
+      if (file) checkPhoto(file);
+    });
+
+    // The examples are ordinary files next to this page; they are fetched and checked like any photo.
+    for (const button of sampleButtons) {
+      button.addEventListener("click", async () => {
+        if (!session || checking) return;
+        try {
+          const reply = await fetch(button.dataset.src);
+          if (!reply.ok) throw new Error("status " + reply.status);
+          checkPhoto(await reply.blob());
+        } catch (err) {
+          console.error(err);
+          setVerdict("The example photo could not be loaded.", "error");
+        }
+      });
+    }
+
+    // Drop a photo anywhere on the page, or paste one from the clipboard.
+    const draggedFiles = e => !!e.dataTransfer && [...e.dataTransfer.types].includes("Files");
+    document.addEventListener("dragover", e => {
+      if (!draggedFiles(e)) return;
+      e.preventDefault();
+      stage.classList.add("drop");
+    });
+    document.addEventListener("dragleave", () => stage.classList.remove("drop"));
+    document.addEventListener("drop", e => {
+      if (!draggedFiles(e)) return;
+      e.preventDefault();
+      stage.classList.remove("drop");
+      const file = [...e.dataTransfer.files].find(f => f.type.startsWith("image/"));
+      if (file) checkPhoto(file);
+      else setVerdict("That is not a picture file. Please use a JPEG or PNG photo.", "error");
+    });
+    document.addEventListener("paste", e => {
+      const item = [...(e.clipboardData ? e.clipboardData.items : [])].find(i => i.type.startsWith("image/"));
+      const file = item && item.getAsFile();
+      if (file) { e.preventDefault(); checkPhoto(file); }
     });
 
     loadDetector();

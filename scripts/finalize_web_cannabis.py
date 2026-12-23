@@ -51,6 +51,7 @@ REPO = Path(__file__).resolve().parent.parent
 WEBC = REPO / "web_cannabis"
 VERD, FINAL, HELD = WEBC / "verdicts", WEBC / "final", WEBC / "held_out"
 LABELS_FINAL, PREVIEW = WEBC / "labels_final", WEBC / "final_preview"
+OUTDIR = WEBC              # --out: where final/, held_out/, train_list.txt, the report ... are written
 GREY = (114, 114, 114)
 MAX_SIDE = 2560
 JPEG_Q = 92
@@ -378,13 +379,121 @@ def held_out_group(key):
     return int(hashlib.sha1(("webc-holdout:" + key).encode()).hexdigest()[:8], 16) / 0xFFFFFFFF < HOLD_FRAC
 
 
+def holdout_key(pid, src_row):
+    """The key held_out_group() is called with (all photos of one observation share it)."""
+    src_row = src_row or {}
+    return f"{src_row.get('source', '')}:{src_row.get('obs_id') or pid}"
+
+
+# ---------------------------------------------------------------------------------------------- round 2
+# web_cannabis/round2/combined.json is written by scripts/web_cannabis_round2_finalize.py: per photo the merged
+# round-1 + round-2 labels and grey regions (ORIGINAL-photo pixels). Read only with --round2.
+ROUND2_FILE = WEBC / "round2" / "combined.json"
+ROUND2 = None                      # {photo_id: entry} when --round2 is given
+
+
+def decide_round2(entry, man):
+    """Decision for a male photo re-reviewed in round 2 (same dict shape as decide()).
+    entry: {"kept": [[x1,y1,x2,y2]..], "grey": [[..]..] (already padded / final), "status": "full" | "partial",
+            "grey_src": {origin: count}, "n_cluster", "n_merged", "n_container"}.
+    status full    -> FULL positive: kept boxes, grey regions filled (skipped when grey > MAX_GREY).
+    status partial -> the unfinished tiles are already inside entry["grey"]; when that makes the grey share exceed
+                      MAX_GREY the photo falls back to islands (a padded window round each kept box)."""
+    w, h = man["w"], man["h"]
+    d = {"decision": "skip", "reason": "", "kept": [tuple(b) for b in entry.get("kept", [])],
+         "grey": [tuple(b) for b in entry.get("grey", [])], "grey_frac": 0.0, "coverage": "round2-" + entry.get("status", "?"),
+         "n_cluster": entry.get("n_cluster", 0), "n_merged": entry.get("n_merged", 0),
+         "n_container": entry.get("n_container", 0), "n_inner": 0, "grey_src": Counter(entry.get("grey_src", {})),
+         "windows": None}
+    if not d["kept"]:
+        d["reason"] = "round 2: no label left"
+        return d
+    d["grey_frac"] = float(grey_mask(w, h, d["grey"], d["kept"]).mean()) if d["grey"] else 0.0
+    if d["grey_frac"] <= MAX_GREY:
+        d["decision"] = "positive"
+        return d
+    if entry.get("status") == "full":
+        d["reason"] = f"round 2: greyed area {d['grey_frac']:.0%} of the image (> {MAX_GREY:.0%})"
+        return d
+    d["coverage"] = "round2-islands"
+    d["windows"] = []
+    for b in d["kept"]:
+        p = max(ISLAND_MIN_PAD, ISLAND_PAD * max(b[2] - b[0], b[3] - b[1]))
+        d["windows"].append((max(0, b[0] - p), max(0, b[1] - p), min(w, b[2] + p), min(h, b[3] + p)))
+    d["grey_frac"] = float(grey_mask(w, h, d["grey"], d["kept"], d["windows"]).mean())
+    if 1 - d["grey_frac"] < ISLAND_MIN_VISIBLE:
+        d["reason"] = f"round 2 islands: visible area {1 - d['grey_frac']:.2%} of the image (< {ISLAND_MIN_VISIBLE:.1%})"
+        return d
+    d["decision"] = "positive"
+    return d
+
+
+def load_round2(path=None):
+    path = Path(path or ROUND2_FILE)
+    if not path.exists():
+        raise SystemExit(f"--round2: {path} not found (run scripts/web_cannabis_round2_finalize.py first)")
+    return json.loads(path.read_text(encoding="utf-8"))["photos"]
+
+
+def load_inputs():
+    """-> sources {pid: row}, manifest {pid: {"id","w","h","scale","boxes": {n: xyxy}}} (round-1 review manifest)."""
+    sources = {r["photo_id"]: r for r in read_csv(WEBC / "sources.csv")}
+    manifest = {}
+    for r in read_csv(WEBC / "review" / "manifest.csv"):
+        manifest[r["photo_id"]] = {
+            "id": r["photo_id"], "w": int(r["orig_width"]), "h": int(r["orig_height"]), "scale": float(r["review_scale"]),
+            "boxes": {int(b["n"]): tuple(float(x) for x in b["xyxy"]) for b in json.loads(r["boxes"] or "[]")}}
+    return sources, manifest
+
+
+def photo_categories(partial="islands", cluster="keep"):
+    """Per-photo outcome of the round-1 finalize, WITHOUT writing anything (used by the round-2 tools).
+    -> (sources, manifest, photos, {pid: {"category", "decision", "reason", "held_out_group", "d"}})
+    category: train full positive | train island positive | train negative | held-out positive | held-out negative |
+              skipped. held_out_group is computed for every photo (also skipped ones), so a photo that becomes
+              usable later lands in the same split as the rest of its observation."""
+    global CLUSTER_MODE, PARTIAL_MODE
+    old = CLUSTER_MODE, PARTIAL_MODE
+    CLUSTER_MODE, PARTIAL_MODE = cluster, partial
+    try:
+        sources, manifest = load_inputs()
+        problems = []
+        photos, _ = parse_verdicts(manifest, problems)
+        out = {}
+        for pid in sorted(photos):
+            rec, man, src_row = photos[pid], manifest[pid], sources.get(pid)
+            d = decide(pid, rec, man, problems)
+            held = held_out_group(holdout_key(pid, src_row))
+            if src_row is None:
+                d["decision"], d["reason"] = "skip", "not in sources.csv (licence unknown)"
+            elif d["decision"] != "skip" and not (WEBC / "images" / src_row["file"]).exists():
+                d["decision"], d["reason"] = "skip", "image file missing"
+            if d["decision"] == "skip":
+                c = "skipped"
+            elif held:
+                c = "held-out " + d["decision"]
+            else:
+                lic = src_row.get("license", "")
+                modify = bool(d["grey"]) or d["windows"] is not None or max(man["w"], man["h"]) > MAX_SIDE
+                if modify and (is_nd(lic) or not KNOWN_LIC.match(lic.strip())):
+                    c, d["reason"] = "skipped", "licence"
+                elif d["decision"] == "negative":
+                    c = "train negative"
+                else:
+                    c = "train island positive" if d["windows"] is not None else "train full positive"
+            out[pid] = {"category": c, "decision": d["decision"], "reason": d["reason"], "held_out_group": held, "d": d}
+        return sources, manifest, photos, out
+    finally:
+        CLUSTER_MODE, PARTIAL_MODE = old
+
+
 # ---------------------------------------------------------------------------------------------- output
 def clean():
-    for d in (FINAL, HELD, LABELS_FINAL, PREVIEW, WEBC / "train_images"):
+    for d in (FINAL, HELD, LABELS_FINAL, PREVIEW, OUTDIR / "train_images"):
         if d.is_dir():
             shutil.rmtree(d)
     for f in ("train_list.txt", "held_out.txt"):
-        (WEBC / f).unlink(missing_ok=True)
+        (OUTDIR / f).unlink(missing_ok=True)
 
 
 def place(src, dst):
@@ -458,16 +567,22 @@ def main():
                          "grey everything except a padded window round each kept box; skip = drop partial photos and "
                          "treat most-without-missed as ordinary positives (the old behaviour)")
     ap.add_argument("--island-previews", type=int, default=8)
+    ap.add_argument("--round2", nargs="?", const=str(ROUND2_FILE), default=None, metavar="COMBINED_JSON",
+                    help="also use the round-2 review (web_cannabis/round2/combined.json from "
+                         "scripts/web_cannabis_round2_finalize.py): a male photo listed there is decided from its "
+                         "merged round-1 + round-2 labels instead (see decide_round2). Default off.")
+    ap.add_argument("--out", default=None, metavar="DIR",
+                    help="write final/, held_out/, labels_final/, final_preview/, train_list.txt, held_out.txt and "
+                         "final_report.md under DIR instead of web_cannabis/ (for trial runs)")
     args = ap.parse_args()
-    global CLUSTER_MODE, PARTIAL_MODE
+    global CLUSTER_MODE, PARTIAL_MODE, ROUND2, OUTDIR, FINAL, HELD, LABELS_FINAL, PREVIEW
     CLUSTER_MODE, PARTIAL_MODE = args.cluster, args.partial
+    if args.out:
+        OUTDIR = Path(args.out).resolve()
+        FINAL, HELD, LABELS_FINAL, PREVIEW = OUTDIR / "final", OUTDIR / "held_out", OUTDIR / "labels_final", OUTDIR / "final_preview"
+    ROUND2 = load_round2(args.round2) if args.round2 else None
 
-    sources = {r["photo_id"]: r for r in read_csv(WEBC / "sources.csv")}
-    manifest = {}
-    for r in read_csv(WEBC / "review" / "manifest.csv"):
-        manifest[r["photo_id"]] = {
-            "id": r["photo_id"], "w": int(r["orig_width"]), "h": int(r["orig_height"]), "scale": float(r["review_scale"]),
-            "boxes": {int(b["n"]): tuple(float(x) for x in b["xyxy"]) for b in json.loads(r["boxes"] or "[]")}}
+    sources, manifest = load_inputs()
 
     problems = []
     photos, files = parse_verdicts(manifest, problems)
@@ -489,6 +604,10 @@ def main():
         rec, man, src_row = photos[pid], manifest[pid], sources.get(pid)
         counts["photo verdict: " + rec["verdict"]] += 1
         d = decide(pid, rec, man, problems)
+        if ROUND2 is not None and pid in ROUND2 and rec["verdict"] == "male_sacs_visible":
+            d = decide_round2(ROUND2[pid], man)
+            counts["round2 " + ROUND2[pid].get("status", "?")] += 1
+            counts["round2 -> " + ("islands" if d["decision"] == "positive" and d["windows"] is not None else d["decision"])] += 1
         tier = (src_row or {}).get("tier", "?")
         if src_row is None:
             d["decision"], d["reason"] = "skip", "not in sources.csv (licence unknown)"
@@ -502,8 +621,7 @@ def main():
             file_tab[rec["file"]]["skipped"] += 1
             continue
         w, h = man["w"], man["h"]
-        key = src_row.get("obs_id") or pid
-        key = f"{src_row.get('source', '')}:{key}"
+        key = holdout_key(pid, src_row)
         lab = label_text(d["kept"], w, h)
         kind = d["decision"]
         island = d["windows"] is not None
@@ -558,8 +676,8 @@ def main():
             for x1, y1, x2, y2 in d["kept"]:
                 sizes.append(max(x2 - x1, y2 - y1) * scale)
 
-    (WEBC / "train_list.txt").write_text("".join(p + "\n" for p in train_list), encoding="utf-8")
-    (WEBC / "held_out.txt").write_text("".join(p + "\n" for p in held_list), encoding="utf-8")
+    (OUTDIR / "train_list.txt").write_text("".join(p + "\n" for p in train_list), encoding="utf-8")
+    (OUTDIR / "held_out.txt").write_text("".join(p + "\n" for p in held_list), encoding="utf-8")
     HELD.mkdir(parents=True, exist_ok=True)
     with open(HELD / "ignore_regions.csv", "w", newline="", encoding="utf-8") as f:
         wr = csv.writer(f)
@@ -585,7 +703,10 @@ def main():
     R = []
     R += ["# Web cannabis: verdicts -> training data", "",
           f"Verdict files read: {len(files)} of {len(EXPECTED)} expected; photos with a usable verdict: {len(photos)} of {len(manifest)}.", ""]
-    R += [f"Options: --cluster {CLUSTER_MODE} --partial {PARTIAL_MODE}.", ""]
+    R += [f"Options: --cluster {CLUSTER_MODE} --partial {PARTIAL_MODE}" + (" --round2" if ROUND2 is not None else "") + ".", ""]
+    if ROUND2 is not None:
+        R += [f"Round 2 ({len(ROUND2)} photos in combined.json): " + ", ".join(
+            f"{k[7:]} {v}" for k, v in sorted(counts.items()) if k.startswith("round2 ")) + ".", ""]
     R += ["## Categories", "", "| category | photos | boxes |", "|---|---|---|"]
     for k in ("train full positives", "train island positives", "train negatives", "held-out positives, complete truth",
               "held-out positives, partial truth", "held-out negatives"):
@@ -652,9 +773,11 @@ def main():
         c = file_tab[fn]
         R.append(f"| {fn} | {c['train positive']} | {c['train negative']} | {c['held out positive']} | {c['held out negative']} | {c['skipped']} |")
     R += ["", "Previews of this run (kept boxes in magenta, grey = neutralised): " + ", ".join(sorted(sample)), ""]
-    (WEBC / "final_report.md").write_text("\n".join(R), encoding="utf-8")
+    (OUTDIR / "final_report.md").write_text("\n".join(R), encoding="utf-8")
 
     print(f"verdict files {len(files)}/{len(EXPECTED)}  photos judged {len(photos)}")
+    if ROUND2 is not None:
+        print("  round 2:", {k[7:]: v for k, v in sorted(counts.items()) if k.startswith("round2 ")})
     for k in ("train positive", "train negative", "held out positive", "held out negative", "skipped"):
         print(f"  {k:20s} {counts[k]}")
     print(f"  boxes kept: train {n_boxes['train']}, held out {n_boxes['held out']}; parse problems {len(problems)}")

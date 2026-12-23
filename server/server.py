@@ -67,7 +67,7 @@ def load_model():
     if DEVICE is None:
         DEVICE = 0 if torch.cuda.is_available() else "cpu"
 
-    print(f"🔧 Loading YOLO model from: {MODEL_PATH} (device: {DEVICE})")
+    print(f"Loading YOLO model from: {MODEL_PATH} (device: {DEVICE})")
     model = YOLO(MODEL_PATH)
 
     # The first detection is slow while the GPU warms up; do it now so the first real photo is fast.
@@ -87,8 +87,8 @@ def load_model():
         ]
 
     set_detector(yolo_detect)
-    print(f"✅ Model loaded with {len(model.names)} class(es): {', '.join(model.names.values())}")
-    print(f"🔍 Minimum confidence for detections: {CONF_THRESHOLD:.2f}, image size: {IMAGE_SIZE}")
+    print(f"Model loaded with {len(model.names)} class(es): {', '.join(model.names.values())}")
+    print(f"Minimum confidence for detections: {CONF_THRESHOLD:.2f}, image size: {IMAGE_SIZE}")
 
 
 def detect(image: np.ndarray):

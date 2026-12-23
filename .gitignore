@@ -59,8 +59,6 @@ pollen detection v6/zoom/
 
 # private or local-only material
 processed_images/
-docs/partner/
-docs/data_request_email.md
 yolov5/
 
 # example photos for the browser demo are tracked

@@ -1,5 +1,7 @@
 # Rules parity findings
 
+> Note: Finding 1 has been fixed. Both pages now ignore boxes under 0.2, as `server/grouping.py` does. The text below describes the code before the fix.
+
 From `tests/test_rules_parity.py` (run: `python tests/test_rules_parity.py`), which runs
 `groupDetections` from `demo/index.html` and `server/index.html` in Node.js against
 `server/grouping.py` on the same detection sets.

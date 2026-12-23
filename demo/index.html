@@ -6,6 +6,7 @@
   <meta name="description" content="Detects male pollen sacs on cannabis plants. Runs entirely in the browser; photos never leave the device." />
   <meta name="color-scheme" content="dark" />
   <title>Pollen Sac Detection - Demo</title>
+  <link rel="icon" href="data:," />
   <style>
     * { box-sizing: border-box; }
 
@@ -153,7 +154,7 @@
   <label class="option"><input type="checkbox" id="thorough" /> Check large photos in tiles at full resolution, up to 16 megapixels (slower; finds smaller sacs, raises more false alarms)</label>
 
   <div class="samples">
-    <div class="samples-title">Or try an example. These exact photos were not used for training, but other photos from the same sessions were.</div>
+    <div class="samples-title">Or try an example. These photos are from the validation split: not trained on, but other photos from the same sessions were.</div>
     <div class="sample-row" id="sampleRow">
       <button class="sample" data-src="samples/male-1.jpg" disabled><img src="samples/male-1.jpg" alt="" loading="lazy" /><span>Sacs, close-up</span></button>
       <button class="sample" data-src="samples/male-2.jpg" disabled><img src="samples/male-2.jpg" alt="" loading="lazy" /><span>Sacs, bunches</span></button>
@@ -206,9 +207,11 @@
         or more.</li>
       <li><b>Counts.</b> The number shown is the number of boxes. The training labels outline single
         sacs where they stand apart and whole bunches where they are packed together, so one box can
-        hold several sacs. Treat the count as a rough number, usually too low in dense bunches. A box
-        more than half covered by a more confident one is dropped before counting.</li>
-      <li><b>Live camera.</b> A cluster must appear in two of the last three frames before it is announced.</li>
+        hold several sacs. Treat the count as a rough number, usually too low in dense bunches. When
+        two boxes in a cluster overlap by more than half of the smaller one, only the more confident
+        is counted.</li>
+      <li><b>Live camera.</b> A strong cluster is shown as <i>possible</i> at first, and announced as
+        <i>detected</i> once it has appeared in two of the last three frames.</li>
       <li><b>Training data.</b> 1,451 photos from the original labelled set (449 close-up phone
         photos with sacs; 1,002 without, mostly field weeds); 1,853 synthetic composites made from
         them (sacs shrunk, or pasted onto other backgrounds); 1,024 reviewed web photos of cannabis
@@ -231,7 +234,7 @@
     <table>
       <tr><th>Photos</th><th class="n">Count</th><th class="n">Detected</th><th class="n">Possible</th><th class="n">Clear</th><th>Reading</th></tr>
       <tr><td>Close-up photos with labelled sacs (same sessions as training, see notes)</td><td class="n">62</td><td class="n">43</td><td class="n">5</td><td class="n">14</td><td>69% detected [57, 79]; 77% flagged [66, 86]</td></tr>
-      <tr><td>Photos without sacs from the same set (435 field weeds, 74 cannabis; held out)</td><td class="n">509</td><td class="n">0</td><td class="n">0</td><td class="n">509</td><td>0% false alarms [0, 0.8]</td></tr>
+      <tr><td>Photos without sacs from the same set (435 field weeds, 74 cannabis; held out)</td><td class="n">509</td><td class="n">0</td><td class="n">0</td><td class="n">509</td><td>0% false alarms [0, 0.75]</td></tr>
       <tr><td>Web photos of other species: look-alikes, crops, trees, and 81 of insects, fungi and similar (held out)</td><td class="n">1,135</td><td class="n">6</td><td class="n">2</td><td class="n">1,127</td><td>0.7% flagged [0.4, 1.4]</td></tr>
       <tr><td>Web photos of plants with male sacs, other cameras, mostly whole plants (held out)</td><td class="n">39</td><td class="n">11</td><td class="n">1</td><td class="n">27</td><td>31% flagged [19, 46]</td></tr>
       <tr><td>Web photos of flowering cannabis without male sacs (held out)</td><td class="n">32</td><td class="n">0</td><td class="n">0</td><td class="n">32</td><td>0% false alarms [0, 11]</td></tr>
@@ -447,6 +450,7 @@
 
     async function loadDetector() {
       try {
+        if (typeof ort === "undefined") throw new Error("the ONNX Runtime library could not be loaded from cdn.jsdelivr.net");
         ort.env.wasm.wasmPaths = "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/";
         modelBytes = await fetchModel();
         setVerdict("Starting the detector...");
@@ -560,10 +564,13 @@
             for (let c = 4; c < rows; c++) score = Math.max(score, d[c * n + i]);
             if (!(score >= CONF)) continue;   // also skips NaN
             const cx = d[i], cy = d[n + i], w = d[2 * n + i], h = d[3 * n + i];
-            // Back to the photo's own pixels, kept inside the photo.
+            // Back to the photo's own pixels, kept inside the photo. A box that lies wholly in the
+            // grey padding has nothing left after that and is skipped.
+            const bx0 = Math.max(0, (cx - w / 2 + x) / scale), bx1 = Math.min(srcW, (cx + w / 2 + x) / scale);
+            const by0 = Math.max(0, (cy - h / 2 + y) / scale), by1 = Math.min(srcH, (cy + h / 2 + y) / scale);
+            if (bx1 <= bx0 || by1 <= by0) continue;
             found.push({
-              xmin: Math.max(0, (cx - w / 2 + x) / scale), ymin: Math.max(0, (cy - h / 2 + y) / scale),
-              xmax: Math.min(srcW, (cx + w / 2 + x) / scale), ymax: Math.min(srcH, (cy + h / 2 + y) / scale),
+              xmin: bx0, ymin: by0, xmax: bx1, ymax: by1,
               confidence: score,
             });
           }
@@ -820,7 +827,7 @@
         await new Promise(done => setTimeout(done, 500));   // browsers can drop two downloads at once
         saveFile(new Blob([JSON.stringify(details, null, 2)], { type: "application/json" }), base + ".json");
         reportNote.textContent = `Saved two files on this device: ${base}.jpg and ${base}.json. ` +
-          "Please send both to whoever gave you this link. The picture is saved exactly as it was, " +
+          "Please send both to whoever gave you this link. A JPEG photo is saved unchanged, " +
           "so it can include the place it was taken if your camera records that.";
       } catch (err) {
         console.error(err);
@@ -933,9 +940,12 @@
         } catch (err) {
           console.error(err);
           if (run === liveRun) {
-            setVerdict("The detector stopped: " + err.message, "error");
             stopLive();
+            clearOverlay();
             hideReport();
+            show(placeholder);
+            statusBox.textContent = "";
+            setVerdict("The detector stopped: " + err.message, "error");
           }
         }
         busy = false;
@@ -974,6 +984,7 @@
       if (!session || checking) return;
       checking = true;
       setPhotoControls(false);
+      thorough.disabled = true;
       liveBtn.disabled = true;
       stopLive();   // also cancels a camera request that is still waiting for permission
       while (busy) await new Promise(r => setTimeout(r, 100));
@@ -1008,6 +1019,7 @@
       busy = false;
       checking = false;
       setPhotoControls(true);
+      thorough.disabled = false;
       liveBtn.disabled = false;
     }
 

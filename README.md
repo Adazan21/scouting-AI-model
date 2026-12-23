@@ -1,6 +1,6 @@
 # Scouting AI Model
 
-This project detects male cannabis pollen sacs in photos, so that male plants can be found and removed before they pollinate a crop. The detector is a single-class YOLO11s model trained at 1280 px with [Ultralytics](https://github.com/ultralytics/ultralytics). Large photos are checked in overlapping tiles, and a small set of rules turns the boxes into clusters and a photo-level verdict: detected, possible or clear. The repository holds the trained weights, a page that runs the model in the browser, a FastAPI server, scanners for photo folders and video, and the scripts used to build the datasets, train and evaluate. It is a research prototype: it works best on sharp close-ups and misses most sacs that are small in the picture.
+This project detects male cannabis pollen sacs in photos, so that male plants can be found and removed before they pollinate a crop. The detector is a single-class YOLO11s model trained at 1280 px with [Ultralytics](https://github.com/ultralytics/ultralytics). The server and the scanners check large photos in overlapping tiles, and a small set of rules turns the boxes into clusters and a photo-level verdict: detected, possible or clear. The repository holds the trained weights, a page that runs the model in the browser, a FastAPI server, scanners for photo folders and video, and the scripts used to build the datasets, train and evaluate. It is a research prototype: it works best on sharp close-ups and misses most sacs that are small in the picture.
 
 **Live demo:** https://adazan21.github.io/scouting-AI-model/ (runs in the browser; photos are not uploaded; the first visit downloads a 38 MB model)
 
@@ -15,8 +15,8 @@ This is the verdict a user sees, after the cluster rules in `server/grouping.py`
 | Photos | Count | Detected | Possible | Clear | Rate |
 |---|---:|---:|---:|---:|---|
 | Held-out close-up photos with labelled sacs, mostly phone photos | 62 | 43 | 5 | 14 | 69% detected (57 to 79) |
-| Held-out photos without sacs, from the same dataset: 435 of field weeds, 74 of cannabis | 509 | 0 | 0 | 509 | 0% flagged (0 to 0.7) |
-| Held-out look-alike plants from the web | 1,135 | 6 | 2 | 1,127 | 0.7% flagged (0.4 to 1.4) |
+| Held-out photos without sacs, from the same dataset: 435 of field weeds, 74 of cannabis | 509 | 0 | 0 | 509 | 0% flagged (0 to 0.75) |
+| Held-out web photos of other species: look-alikes, crops, trees, and 81 of insects, fungi and similar | 1,135 | 6 | 2 | 1,127 | 0.7% flagged (0.4 to 1.4) |
 | Held-out web photos of male plants from other cameras, mostly whole plants | 39 | 11 | 1 | 27 | 31% flagged (19 to 46) |
 | Held-out web photos of flowering cannabis without male sacs | 32 | 0 | 0 | 32 | 0% flagged (0 to 11) |
 
@@ -51,7 +51,7 @@ The 62 labelled photos were shrunk in eight steps, and each sac is counted at it
 - **The evaluation sets are small.** Only 62 close-up photos and 39 web photos contain sacs, so the intervals are wide.
 - **The 509 photos without sacs are mostly easy negatives.** 435 show field weeds. The look-alike plants and the flowering cannabis photos are the harder false-alarm tests.
 - **Tiling is not measured here.** Every scored photo is at most 1280 px on its long side, so each was checked as a single tile.
-- **Scored in PyTorch.** The scorecard runs the `.pt` weights through the Python rules; the ONNX export and the browser code are checked for agreement with them by spot checks and `tests/test_rules_parity.py`, not by a full re-score.
+- **Scored in PyTorch.** The scorecard runs the `.pt` weights through the Python rules. Re-running the 62 close-up photos with sacs through the ONNX file, with the demo page's preprocessing reproduced in Python, gave 44 detected, 5 possible and 13 clear (PyTorch: 43, 5, 14); the 90 web photos gave 12, 0 and 78 (PyTorch: 11, 1, 78). The other sets were not re-run in ONNX. `tests/test_rules_parity.py` checks that the JavaScript and Python rules agree.
 - **Thresholds were not re-tuned.** The decision-rule thresholds were chosen on an earlier model's predictions (`docs/rule_tuning.md`).
 - **Labels.** One box can be a single sac or a whole bunch. Labels were corrected with model-assisted review, and the boxes on the web training photos started from this project's own model predictions.
 - **The scores cannot be reproduced from a clone alone.** The photos are not in the repository, only their labels, file lists and source lists.
@@ -80,7 +80,7 @@ Counts and label changes for everything except the Thai photos are in [`pollen d
 
 ## How it works
 
-1. **Tiling** (`server/tiling.py`). A photo larger than 1280 px is cut into 1280 px tiles with 20% overlap, at full resolution, so small sacs keep their pixels.
+1. **Tiling** (`server/tiling.py`). In the server and the scanners, a photo larger than 1280 px is cut into 1280 px tiles with 20% overlap, at full resolution, so small sacs keep their pixels.
 2. **Detection.** YOLO11s runs on each tile. Boxes at confidence 0.2 or more are kept.
 3. **Merging.** Boxes from all tiles are merged with non-maximum suppression at IoU 0.5.
 4. **Clusters** (`server/grouping.py`). Each box at confidence 0.35 or more is grown by its longer side in every direction, and boxes whose grown outlines intersect form one cluster. Boxes from 0.2 to 0.35 count only when they touch a cluster of two or more in the same way. Within a cluster, a box is dropped as a duplicate when more than half of the smaller box is covered by a more confident one.
@@ -103,14 +103,14 @@ The browser pages carry their own JavaScript version of the cluster rules, and `
 | `web_cannabis/`, `web_test_images/` | Sources, review verdicts and labels for the web cannabis photos (training and evaluation) |
 | `negatives_web/`, `negatives_web2/`, `negatives_thai/`, `backgrounds_web/` | Source and licence lists for the photos without sacs and for backgrounds |
 
-The main scripts, each with a description at the top of the file or under `--help`:
+The main scripts, each described at the top of its file:
 
 - `scripts/train.py` trains a model with Ultralytics.
 - `scripts/evaluate.py` writes the scorecard behind the results above, and `scripts/compare_scorecards.py` compares two of them.
 - `scripts/build_v6.py` assembles the current training set; `scripts/tile_web_positives.py` cuts its web positives into tiles.
 - `scripts/find_split_duplicates.py` finds photos shared between splits.
 - `scripts/scan_folder.py` checks a folder of photos and writes a report with a map; `scripts/scan_video.py` does the same for a video, without a map.
-- `scripts/scan_gui.py` is a small Windows window for the two scanners and the server, started with `Pollen Scanner.bat`. See [the user guide](docs/using_the_scanner.md).
+- `scripts/scan_gui.py` is a small Windows window for the two scanners and the server: `python scripts/scan_gui.py`. (`Pollen Scanner.bat` starts the same window, but expects a virtual environment in `.venv-rocm`.) See [the user guide](docs/using_the_scanner.md).
 
 ## Installing dependencies
 
@@ -220,7 +220,7 @@ Then open http://localhost:8766. To rebuild the ONNX file after retraining (need
 python -c "from ultralytics import YOLO; YOLO('models/pollen_yolo11s_1280.pt').export(format='onnx', imgsz=1280, opset=17, device='cpu')"
 ```
 
-and move the resulting `.onnx` file to `demo/pollen.onnx`.
+and move the resulting `.onnx` file to `demo/pollen.onnx`. Then update `MODEL_URL` (its `?v=` value), `MODEL_BYTES` and `MODEL_ID` in `demo/index.html`, so returning visitors do not keep the old cached model.
 
 ## Trained models
 

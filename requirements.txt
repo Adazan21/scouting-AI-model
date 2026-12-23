@@ -2,7 +2,7 @@
 # PyTorch: install the build for your hardware first (CUDA, ROCm or CPU), see https://pytorch.org.
 ultralytics>=8.3      # YOLO11 training and inference (pulls in torch, torchvision, opencv, numpy, pillow)
 fastapi               # server/server.py
-uvicorn               # server/server.py
+uvicorn[standard]     # server/server.py (the "standard" extra includes WebSocket support for /ws)
 python-multipart      # photo upload endpoint
 opencv-python         # cv2
 pillow                # photo reading and EXIF

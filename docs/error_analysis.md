@@ -1,5 +1,7 @@
 # Error analysis: why the model misses photos with labelled sacs
 
+> Note: this analysis was made with the first main model, now `models/pollen_yolo11s_1280_v1.pt`. Wherever it says `models/pollen_yolo11s_1280.pt`, read that file. Current results are in [scorecard_main_model.md](scorecard_main_model.md).
+
 Model `models/pollen_yolo11s_1280.pt` (scorecard `neg`), dataset `pollen detection v5`, valid + test.
 Of the 181 photos with labelled sacs the page says **detected** on 110, **possible** on 16 and
 **clear** (missed) on 55. All 71 non-detected photos were rendered and looked at one by one.

@@ -135,8 +135,8 @@
     const STATUS_SUFFIX = () => "";
     const ENGINE_NAME = () => "detection server at " + location.host;
 
-    // Nearby boxes are merged into one group. Measured on the test photos: groups of two or more
-    // boxes were real 96-100% of the time, a lone low-confidence box only about half the time.
+    // Nearby boxes are merged into one group. A group of several boxes is far more often real
+    // than a lone low-confidence box (the measurements are in docs/rule_tuning.md).
     const CORE_CONF = 0.35;   // a detection this confident can start or form a cluster
     function groupDetections(all) {
       const detections = all.filter(d => d.confidence >= CORE_CONF);

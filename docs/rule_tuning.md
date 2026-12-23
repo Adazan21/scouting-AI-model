@@ -1,5 +1,7 @@
 # Tuning the photo-verdict rules
 
+> Note: this analysis was made with the first main model, now `models/pollen_yolo11s_1280_v1.pt`. Wherever it says `models/pollen_yolo11s_1280.pt`, read that file. Current results are in [scorecard_main_model.md](scorecard_main_model.md).
+
 Written by `scripts/tune_rules.py` on 2026-12-22 01:55. No model was run: the script uses the cached predictions of `models/pollen_yolo11s_1280.pt` (`runs/scorecards/cache/pollen_yolo11s_1280_c1b5deb4c5`). Nothing in the web pages or in `server/grouping.py` was changed; this page only recommends.
 
 ## Recommendation

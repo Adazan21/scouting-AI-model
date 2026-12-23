@@ -56,3 +56,12 @@ web_cannabis/round2/
 # regenerable training crops (scripts/tile_web_positives.py, scripts/make_zoom_crops.py)
 pollen detection v6/web_tiles/
 pollen detection v6/zoom/
+
+# private or local-only material
+processed_images/
+docs/partner/
+docs/data_request_email.md
+yolov5/
+
+# example photos for the browser demo are tracked
+!demo/samples/*.jpg

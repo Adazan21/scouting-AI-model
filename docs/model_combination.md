@@ -1,5 +1,7 @@
 # Can the `far` and `neg` models be combined?
 
+> Note: this analysis was made with the first main model, now `models/pollen_yolo11s_1280_v1.pt`. Wherever it says `models/pollen_yolo11s_1280.pt`, read that file. Current results are in [scorecard_main_model.md](scorecard_main_model.md).
+
 Short answer: **no, not usefully.** Every combination that keeps false alarms near `neg`'s level
 also keeps `neg`'s finding power on real-world photos (14-15 of 39 male web photos, against 12 for
 `neg` and 25 for `far`). The reason is structural, not a matter of tuning: on 24 of the 39 male

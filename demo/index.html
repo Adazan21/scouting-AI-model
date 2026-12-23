@@ -3,117 +3,336 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Detects male pollen sacs on cannabis plants. Runs entirely in the browser; photos never leave the device." />
+  <meta name="color-scheme" content="dark" />
   <title>Pollen Sac Detection - Demo</title>
   <style>
     * { box-sizing: border-box; }
 
-    body {
-      background-color: #121212;
-      color: #f0f0f0;
-      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-      margin: 0;
-      padding: 1em;
-      text-align: center;
+    :root {
+      --bg: #0f1113;
+      --panel: #181b1f;
+      --line: #2c3238;
+      --text: #eceff1;
+      --muted: #9aa3ab;
+      --accent: #3ddc84;
+      --red: #ff3b30;
+      --amber: #ffb020;
     }
 
-    h1 { font-size: 1.4em; margin: 0.2em 0 0.1em; }
-    .sub { color: #9a9a9a; margin: 0 auto 1em; font-size: 0.9em; max-width: 640px; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.45;
+      margin: 0;
+      padding: 1.2em 1em 3em;
+    }
+    main { max-width: 1100px; margin: 0 auto; }
+    a { color: var(--accent); }
 
-    .controls { display: flex; gap: 0.6em; justify-content: center; flex-wrap: wrap; margin-bottom: 0.6em; }
+    header { text-align: center; margin-bottom: 1.2em; }
+    h1 { font-size: 1.6em; margin: 0 0 0.2em; letter-spacing: -0.01em; }
+    .sub { color: var(--muted); margin: 0 auto; max-width: 680px; }
+    .links { margin-top: 0.5em; font-size: 0.9em; }
+    .links a { margin: 0 0.5em; }
 
+    .controls { display: flex; gap: 0.6em; justify-content: center; flex-wrap: wrap; margin-bottom: 0.5em; }
     button, .file-btn {
       padding: 0.7em 1.2em;
-      font-size: 1em;
-      background-color: #2a2a2a;
+      font: inherit;
+      background: #23282d;
       color: #fff;
-      border: 1px solid #555;
+      border: 1px solid #4a525a;
       border-radius: 8px;
       cursor: pointer;
     }
-    button.active { background-color: #1b5e20; border-color: #2e7d32; }
+    button:hover:not(:disabled), .file-btn:hover:not(.disabled) { border-color: #7b858e; }
+    button:focus-visible, .file-btn:focus-within, .sample:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .file-btn.primary { background: #1b5e20; border-color: #2e7d32; }
+    button.active { background: #1b5e20; border-color: #2e7d32; }
     button:disabled, .file-btn.disabled { opacity: 0.45; cursor: default; }
-    .file-btn input { display: none; }
+    .file-btn input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+    .file-btn { position: relative; }
 
-    .option { color: #bdbdbd; font-size: 0.9em; margin-bottom: 1em; display: block; }
+    .hint { color: var(--muted); font-size: 0.85em; text-align: center; margin: 0 0 0.4em; }
+    .option { color: var(--muted); font-size: 0.9em; margin: 0 0 1em; display: block; text-align: center; }
+
+    .samples { margin: 0 auto 1em; text-align: center; }
+    .samples-title { color: var(--muted); font-size: 0.85em; margin-bottom: 0.4em; }
+    .sample-row { display: flex; gap: 0.5em; justify-content: center; flex-wrap: wrap; }
+    .sample {
+      padding: 0;
+      width: 104px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      font-size: 0.75em;
+      color: var(--muted);
+    }
+    .sample img { display: block; width: 100%; height: 78px; object-fit: cover; }
+    .sample span { display: block; padding: 0.35em 0.2em; }
 
     #verdict {
-      max-width: 1100px;
       margin: 0 auto 0.8em;
       padding: 0.8em 1em;
       border-radius: 8px;
-      font-size: 1.25em;
+      font-size: 1.2em;
       font-weight: 600;
-      background: #1e1e1e;
-      color: #bdbdbd;
+      text-align: center;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      color: #c5ccd2;
     }
-    #verdict.found { background: #7f1d1d; color: #fff; }
-    #verdict.clear { background: #14532d; color: #fff; }
-    #verdict.error { background: #78350f; color: #fff; }
+    #verdict.found { background: #7f1d1d; border-color: #7f1d1d; color: #fff; }
+    #verdict.clear { background: #14532d; border-color: #14532d; color: #fff; }
+    #verdict.error { background: #78350f; border-color: #78350f; color: #fff; }
 
     .stage {
       position: relative;
       width: 100%;
-      max-width: 1100px;
       margin: 0 auto;
       background: #000;
+      border: 1px solid var(--line);
       border-radius: 8px;
       overflow: hidden;
       min-height: 200px;
     }
-    .stage video, .stage img { display: block; width: 100%; height: auto; }
-    .stage canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; }
+    .stage.drop { border-color: var(--accent); }
+    /* The frame shrinks to the picture as displayed, so the overlay canvas always sits exactly on it. */
+    .frame { position: relative; display: block; width: fit-content; max-width: 100%; margin: 0 auto; line-height: 0; }
+    .frame video, .frame img { display: block; max-width: 100%; max-height: 80vh; width: auto; height: auto; }
+    .frame canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; }
     .hidden { display: none !important; }
-    #placeholder { color: #777; padding: 5em 1em; }
+    #placeholder { color: #6f7880; padding: 5em 1em; text-align: center; }
 
-    #status { color: #9a9a9a; font-size: 0.85em; margin-top: 0.7em; min-height: 1.2em; }
-    #reportRow { max-width: 640px; margin: 0.8em auto 0; }
-    #wrongBtn { font-size: 0.9em; padding: 0.8em 1.1em; color: #ddd; }
-    #reportNote { color: #bdbdbd; font-size: 0.85em; margin-top: 0.5em; min-height: 1.2em; overflow-wrap: anywhere; }
-    .note { color: #777; font-size: 0.8em; max-width: 640px; margin: 1.5em auto 0; }
+    #status { color: var(--muted); font-size: 0.85em; margin-top: 0.7em; min-height: 1.2em; text-align: center; }
+    .legend { color: var(--muted); font-size: 0.8em; text-align: center; margin-top: 0.4em; }
+    .legend i { display: inline-block; width: 0.9em; height: 0.9em; border: 2px solid; border-radius: 2px; vertical-align: -0.1em; margin: 0 0.3em 0 0.9em; }
+    #reportRow { max-width: 680px; margin: 0.8em auto 0; text-align: center; }
+    #wrongBtn { font-size: 0.9em; padding: 0.6em 1em; color: #ddd; }
+    #reportNote { color: var(--muted); font-size: 0.85em; margin-top: 0.5em; min-height: 1.2em; overflow-wrap: anywhere; }
+
+    section { margin-top: 2.2em; }
+    h2 { font-size: 1.15em; margin: 0 0 0.5em; padding-bottom: 0.3em; border-bottom: 1px solid var(--line); }
+    h3 { font-size: 1em; margin: 1.2em 0 0.4em; }
+    section p, section li { color: #cfd5da; font-size: 0.93em; }
+    section ul { padding-left: 1.2em; margin: 0.4em 0; }
+    .table-wrap { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: 0.88em; margin: 0.5em 0; }
+    th, td { text-align: left; padding: 0.45em 0.6em; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; }
+    td.n, th.n { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .small { color: var(--muted); font-size: 0.83em; }
+    code { background: #23282d; padding: 0.05em 0.3em; border-radius: 4px; font-size: 0.92em; }
+    footer { margin-top: 2.5em; color: var(--muted); font-size: 0.8em; text-align: center; }
   </style>
 </head>
 <body>
-  <h1>Pollen Sac Detection</h1>
-  <p class="sub">Finds male pollen sacs on cannabis plants. Works best within about a metre of the plant.
-    Photos are checked on this device and are never uploaded.</p>
+<main>
+  <header>
+    <h1>Pollen Sac Detection</h1>
+    <p class="sub">Finds male pollen sacs on cannabis plants in close-up photos, so male plants can be
+      removed before they pollinate a crop. The detector runs entirely in this browser tab: photos are
+      never uploaded.</p>
+    <div class="links">
+      <a href="#measured">Measured performance</a>
+      <a href="#limits">Known limitations</a>
+      <a href="https://github.com/Adazan21/scouting-AI-model">Source and weights (AGPL-3.0)</a>
+    </div>
+  </header>
 
   <div class="controls">
-    <button id="liveBtn" disabled>Start live camera</button>
-    <label class="file-btn disabled" id="fileLabel">Check a photo
+    <label class="file-btn primary disabled" id="fileLabel">Check a photo
       <input id="fileInput" type="file" accept="image/*" disabled />
     </label>
+    <button id="liveBtn" disabled>Start live camera</button>
   </div>
-  <label class="option"><input type="checkbox" id="thorough" /> Thorough check of large photos (slower)</label>
+  <p class="hint">You can also drop a photo onto the picture area or paste one from the clipboard.</p>
+  <label class="option"><input type="checkbox" id="thorough" /> Check large photos in tiles at full resolution, up to 16 megapixels (slower; finds smaller sacs, raises more false alarms)</label>
 
-  <div id="verdict">Loading the detector...</div>
+  <div class="samples">
+    <div class="samples-title">Or try an example. These exact photos were not used for training, but other photos from the same sessions were.</div>
+    <div class="sample-row" id="sampleRow">
+      <button class="sample" data-src="samples/male-1.jpg" disabled><img src="samples/male-1.jpg" alt="" loading="lazy" /><span>Sacs, close-up</span></button>
+      <button class="sample" data-src="samples/male-2.jpg" disabled><img src="samples/male-2.jpg" alt="" loading="lazy" /><span>Sacs, bunches</span></button>
+      <button class="sample" data-src="samples/male-3.jpg" disabled><img src="samples/male-3.jpg" alt="" loading="lazy" /><span>Small sacs</span></button>
+      <button class="sample" data-src="samples/female-1.jpg" disabled><img src="samples/female-1.jpg" alt="" loading="lazy" /><span>Female, no sacs</span></button>
+      <button class="sample" data-src="samples/female-2.jpg" disabled><img src="samples/female-2.jpg" alt="" loading="lazy" /><span>Female, no sacs</span></button>
+      <button class="sample" data-src="samples/miss-1.jpg" disabled><img src="samples/miss-1.jpg" alt="" loading="lazy" /><span>Known miss</span></button>
+    </div>
+  </div>
 
-  <div class="stage">
+  <div id="verdict" role="status" aria-live="polite">Loading the detector...</div>
+
+  <div class="stage" id="stage">
     <div id="placeholder">Nothing to show yet</div>
-    <video id="video" class="hidden" autoplay playsinline muted></video>
-    <img id="photo" class="hidden" alt="Photo being checked" />
-    <canvas id="overlay"></canvas>
+    <div class="frame">
+      <video id="video" class="hidden" autoplay playsinline muted></video>
+      <img id="photo" class="hidden" alt="Photo being checked" />
+      <canvas id="overlay"></canvas>
+    </div>
   </div>
 
   <div id="status"></div>
+  <div class="legend">
+    <i style="border-color: var(--red)"></i>detected cluster
+    <i style="border-color: var(--amber)"></i>possible, look closer
+    <i style="border-color: rgba(255,255,255,0.55); border-width: 1px"></i>individual box
+  </div>
 
   <div id="reportRow" class="hidden">
     <button id="wrongBtn">This result is wrong</button>
     <div id="reportNote"></div>
   </div>
-  <p class="note">Early test version. It can miss sacs that are small or far away, and can occasionally mark
-    something that is not a pollen sac. Check the plant yourself before acting on a result.</p>
 
-  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/ort.webgpu.min.js"></script>
+  <section id="how">
+    <h2>How it works</h2>
+    <ul>
+      <li><b>Model.</b> YOLO11s (9.4 M parameters), one class, trained at 1280 px. Exported to ONNX
+        (opset 17, 32-bit floats, 38 MB) and run with ONNX Runtime Web on WebGPU, with a WebAssembly
+        fallback on the processor.</li>
+      <li><b>Scale.</b> By default the whole picture is checked once at 1280 px on its long side, the
+        size the model was trained and scored at. With the full-resolution box ticked, a larger photo
+        is instead checked in 1280 px tiles with 20% overlap at its own size (up to 16 megapixels, a
+        browser canvas limit), and boxes from all tiles are merged with non-maximum suppression
+        (IoU 0.5). That finds smaller sacs but has not been scored, and in spot checks it raised more
+        false alarms on look-alike plants.</li>
+      <li><b>Decision rule.</b> Each box at confidence 0.35 or more is grown by its longer side in
+        every direction; boxes whose grown outlines overlap form a cluster. A cluster is reported as <i>detected</i> when it has three or more sacs or
+        its best box is at 0.6 or more; a smaller cluster is reported as <i>possible</i>; a single box
+        under 0.5 is dropped. Boxes from 0.2 to 0.35 only count when they sit beside a cluster of two
+        or more.</li>
+      <li><b>Counts.</b> The number shown is the number of boxes. The training labels outline single
+        sacs where they stand apart and whole bunches where they are packed together, so one box can
+        hold several sacs. Treat the count as a rough number, usually too low in dense bunches. A box
+        more than half covered by a more confident one is dropped before counting.</li>
+      <li><b>Live camera.</b> A cluster must appear in two of the last three frames before it is announced.</li>
+      <li><b>Training data.</b> 1,451 photos from the original labelled set (449 close-up phone
+        photos with sacs; 1,002 without, mostly field weeds); 1,853 synthetic composites made from
+        them (sacs shrunk, or pasted onto other backgrounds); 1,024 reviewed web photos of cannabis
+        (327 with male sacs, cut into 1280 px tiles); 2,491 further negatives (look-alike plants of
+        other species, and 300 cannabis photos without male sacs).</li>
+    </ul>
+  </section>
+
+  <section id="measured">
+    <h2>Measured performance</h2>
+    <p>All figures are for the weights in this page (<code>4a7d336893</code>), scored in PyTorch by
+      <code>scripts/evaluate.py</code> with the Python version of the same decision rule. Every scored
+      photo is 1280 px or smaller and was checked as one tile, which is this page's default; the
+      full-resolution tiled option is not measured. Brackets are 95%
+      Wilson intervals. The sets are small, so the intervals are wide. The full scorecard is in
+      <a href="https://github.com/Adazan21/scouting-AI-model/blob/main/docs/scorecard_main_model.md">docs/scorecard_main_model.md</a>.</p>
+
+    <h3>Photo-level verdict</h3>
+    <div class="table-wrap">
+    <table>
+      <tr><th>Photos</th><th class="n">Count</th><th class="n">Detected</th><th class="n">Possible</th><th class="n">Clear</th><th>Reading</th></tr>
+      <tr><td>Close-up photos with labelled sacs (same sessions as training, see notes)</td><td class="n">62</td><td class="n">43</td><td class="n">5</td><td class="n">14</td><td>69% detected [57, 79]; 77% flagged [66, 86]</td></tr>
+      <tr><td>Photos without sacs from the same set (435 field weeds, 74 cannabis; held out)</td><td class="n">509</td><td class="n">0</td><td class="n">0</td><td class="n">509</td><td>0% false alarms [0, 0.8]</td></tr>
+      <tr><td>Web photos of other species: look-alikes, crops, trees, and 81 of insects, fungi and similar (held out)</td><td class="n">1,135</td><td class="n">6</td><td class="n">2</td><td class="n">1,127</td><td>0.7% flagged [0.4, 1.4]</td></tr>
+      <tr><td>Web photos of plants with male sacs, other cameras, mostly whole plants (held out)</td><td class="n">39</td><td class="n">11</td><td class="n">1</td><td class="n">27</td><td>31% flagged [19, 46]</td></tr>
+      <tr><td>Web photos of flowering cannabis without male sacs (held out)</td><td class="n">32</td><td class="n">0</td><td class="n">0</td><td class="n">32</td><td>0% false alarms [0, 11]</td></tr>
+    </table>
+    </div>
+
+    <h3>Box-level, original labelled set</h3>
+    <p class="small">Ultralytics <code>val</code> at 1280 px. Precision and recall are at the confidence with the best F1, not at this page's thresholds.</p>
+    <div class="table-wrap">
+    <table>
+      <tr><th>Split</th><th class="n">Photos</th><th class="n">With sacs</th><th class="n">Precision</th><th class="n">Recall</th><th class="n">mAP@0.5</th><th class="n">mAP@0.5:0.95</th></tr>
+      <tr><td>Validation</td><td class="n">380</td><td class="n">42</td><td class="n">0.580</td><td class="n">0.448</td><td class="n">0.478</td><td class="n">0.264</td></tr>
+      <tr><td>Test</td><td class="n">191</td><td class="n">20</td><td class="n">0.611</td><td class="n">0.537</td><td class="n">0.545</td><td class="n">0.282</td></tr>
+    </table>
+    </div>
+
+    <h3>Recall by sac size</h3>
+    <p class="small">Labelled photos shrunk in steps; size is the sac's shorter side in pixels as the model sees it. A sac counts as found when a box at confidence 0.25 or more overlaps it with IoU 0.3 or more.</p>
+    <div class="table-wrap">
+    <table>
+      <tr><th>Sac size</th><th class="n">under 12 px</th><th class="n">12-16 px</th><th class="n">16-24 px</th><th class="n">24-40 px</th><th class="n">40-80 px</th><th class="n">80+ px</th></tr>
+      <tr><td>Sacs found</td><td class="n">5 / 765 (1%)</td><td class="n">34 / 199 (17%)</td><td class="n">98 / 287 (34%)</td><td class="n">168 / 323 (52%)</td><td class="n">170 / 288 (59%)</td><td class="n">110 / 162 (68%)</td></tr>
+    </table>
+    </div>
+
+    <h3>How to read these numbers</h3>
+    <ul>
+      <li>354 validation and test photos were removed before scoring because an automatic check matched
+        them to training photos (or, for test, to validation photos). The check is not complete: 45 of
+        the 62 close-up photos with sacs have a training photo within two frames on the same camera
+        roll, and some show the same sprig seconds apart. Treat the close-up results as same-session
+        performance. The web photos are the independent test.</li>
+      <li>The page runs the ONNX export in JavaScript. Re-running the 62 photos with sacs through the
+        ONNX file, with this page's preprocessing reproduced in Python, gave 44 detected, 5 possible, 13 clear (PyTorch:
+        43, 5, 14).</li>
+      <li>The "no sacs" rows are easy: most of those photos are other plants. The two rows on photos
+        with sacs are the ones to judge the detector by.</li>
+      <li>On the 39 web photos of male plants, 83 of the 566 labelled clusters (15%) are found.</li>
+      <li>The validation split chose the training checkpoint, and several model versions were compared on
+        all of these sets. They are development-set numbers; there is no untouched test set yet.</li>
+      <li>One labelled box can be a single sac or a whole bunch, and sacs that are partly hidden or out
+        of focus are not labelled consistently. Both add noise to the box-level figures.</li>
+      <li>The web set has 90 photos. Reviewers could not decide on 19 of them, which are left out of
+        the table; the page calls all 19 clear.</li>
+      <li>The thresholds in the decision rule were chosen on an earlier model's predictions and were
+        not re-tuned for this one.</li>
+      <li>Labels were corrected with model-assisted review, and the boxes on the web training photos
+        started from this project's own model predictions.</li>
+      <li>The photos are not in the repository (only labels and file lists), so these scores cannot be
+        reproduced from a clone alone.</li>
+    </ul>
+  </section>
+
+  <section id="limits">
+    <h2>Known limitations</h2>
+    <ul>
+      <li><b>Distance.</b> A sac needs about 25 px or more on its shorter side to be found half the time,
+        and is essentially invisible under 12 px. On whole-plant web photos from other cameras the page
+        flags about one photo in three.</li>
+      <li><b>Single sacs.</b> On the close-up set, 55% of clusters made of one sac are missed, against
+        about 20% of clusters of two or more. Early-stage males with one or two sacs are the hard case.</li>
+      <li><b>Domain.</b> Most positive training photos appear to come from one grower's phones. Other cultivars,
+        lighting and cameras are under-represented.</li>
+      <li><b>Not covered.</b> No aerial imagery has been tested. Hermaphrodite plants are not a separate
+        class, and some of the labelled photos appear to come from hermaphrodite plants, so a
+        detection means pollen sacs, not a male plant.</li>
+      <li><b>Speed.</b> The time and the number of tiles are shown under each result. On the development machine (Radeon RX 9060 XT, Ryzen 5 9600X, Chromium) a 1280 px tile took
+        about 0.1 s with WebGPU and about 2 s on the single-threaded WebAssembly fallback, so the live
+        camera is only practical with WebGPU.</li>
+    </ul>
+    <p>The "This result is wrong" button saves the checked picture and the boxes the detector kept as two files
+      on your device, so a wrong result can be sent back and added to the evaluation set.</p>
+  </section>
+
+  <footer>
+    <span id="buildInfo"></span><br />
+    Research prototype. Check the plant yourself before acting on a result.<br />
+    Base dataset: male-cannabis-detection on Roboflow Universe (CC BY 4.0). Web photos: mainly iNaturalist contributors, under Creative Commons licences listed in the repository.
+  </footer>
+</main>
+
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/ort.webgpu.min.js"
+          integrity="sha384-vdDj+w5K0qlH8UgWJk1y/VQKvheIizpzLGonwCzeCc+ch0GiyjYbnJQvPvRKkbxn" crossorigin="anonymous"></script>
   <script>
-    const PAGE_VERSION = "demo-2026-12-22";   // written into "This result is wrong" reports
-    const MODEL_URL = "pollen.onnx";
+    const PAGE_VERSION = "demo-2026-12-23";   // written into "This result is wrong" reports
+    const MODEL_ID = "YOLO11s 1280, weights 4a7d336893";
+    const MODEL_URL = "pollen.onnx?v=4a7d336893";   // the query changes with the weights, so an old copy is never reused
+    const MODEL_BYTES = 38432432;                    // size of that file, for the loading percentage
     const MODEL_CACHE = "pollen-model-v3";
     const TILE = 1280;          // the model looks at 1280 x 1280 pieces
     const OVERLAP = 0.2;
     const CONF = 0.2;     // lowest confidence kept; boxes under 0.35 only count beside a confirmed cluster
     const MERGE_IOU = 0.5;
-    const PHOTO_MAX_SIDE = 2560; // larger photos are shrunk to this unless "Thorough" is ticked
-    const LIVE_MAX_SIDE = 1920;
+    // By default a picture is checked whole at 1280 px, which is how every published figure was
+    // measured. Ticking the full-resolution box checks a photo in tiles at its own size instead.
+    const PHOTO_MAX_SIDE = 1280;
+    const LIVE_MAX_SIDE = 1280;
+    const MAX_CANDIDATES = 3000; // most boxes kept per picture before merging; a healthy run gives far fewer
+    // Some browsers (notably Safari on iPhone) silently return a blank canvas above about
+    // 16.7 million pixels, so the working copy of a photo is never made larger than this.
+    const MAX_CANVAS_PIXELS = 16000000;
 
     const video = document.getElementById("video");
     const photo = document.getElementById("photo");
@@ -129,6 +348,9 @@
     const reportNote = document.getElementById("reportNote");
     const fileLabel = document.getElementById("fileLabel");
     const thorough = document.getElementById("thorough");
+    const stage = document.getElementById("stage");
+    const sampleButtons = [...document.querySelectorAll(".sample")];
+    document.getElementById("buildInfo").textContent = `Page ${PAGE_VERSION} · model ${MODEL_ID}`;
 
     const scaled = document.createElement("canvas");  // the image at working size
     const tileCanvas = document.createElement("canvas");
@@ -136,7 +358,10 @@
     const tctx = tileCanvas.getContext("2d", { willReadFrequently: true });
 
     let session = null;
+    let modelBytes = null;   // kept so the detector can be restarted on the processor if the graphics chip fails
     let engine = "";
+    let lastTiles = 0;       // how many tiles the last check used
+    let lastWorkSize = "";   // the size the picture was checked at, when that differs from its own size
     let streaming = false;
     let busy = false;
     // Live frames are copied here before checking, so the exact picture that was judged can be
@@ -156,24 +381,30 @@
     // ---------- Loading the detector ----------
     async function fetchModel() {
       let cache = null;
-      try { cache = await caches.open(MODEL_CACHE); } catch (e) { /* private browsing: just download */ }
+      try {
+        cache = await caches.open(MODEL_CACHE);
+        // Copies kept by earlier versions of this page are no longer needed.
+        for (const name of await caches.keys()) {
+          if (name.startsWith("pollen-model-") && name !== MODEL_CACHE) await caches.delete(name);
+        }
+      } catch (e) { cache = null; /* private browsing: just download */ }
       if (cache) {
         const hit = await cache.match(MODEL_URL);
         if (hit) return await hit.arrayBuffer();
       }
       const reply = await fetch(MODEL_URL);
       if (!reply.ok) throw new Error("the detector file could not be downloaded (" + reply.status + ")");
-      const total = Number(reply.headers.get("Content-Length")) || 0;
       const reader = reply.body.getReader();
       const parts = [];
-      let got = 0;
+      let got = 0, shown = -1;
       for (;;) {
         const { done, value } = await reader.read();
         if (done) break;
         parts.push(value);
         got += value.length;
-        setVerdict(total ? `Loading the detector... ${Math.round(100 * got / total)}%`
-                         : `Loading the detector... ${(got / 1e6).toFixed(0)} MB`);
+        // Content-Length is the compressed size on some hosts, so the known file size is used instead.
+        const percent = Math.min(100, Math.floor(100 * got / MODEL_BYTES));
+        if (percent !== shown) { shown = percent; setVerdict(`Loading the detector... ${percent}%`); }
       }
       const bytes = new Uint8Array(got);
       let at = 0;
@@ -185,31 +416,80 @@
       return bytes.buffer;
     }
 
+    // A stored copy that will not start is thrown away, so the next visit downloads a fresh one.
+    async function forgetStoredModel() {
+      try { await (await caches.open(MODEL_CACHE)).delete(MODEL_URL); } catch (e) { /* nothing stored */ }
+    }
+
+    // Photo controls are off while the detector loads and while a photo is being checked.
+    function setPhotoControls(on) {
+      fileInput.disabled = !on;
+      fileLabel.classList.toggle("disabled", !on);
+      for (const b of sampleButtons) b.disabled = !on;
+    }
+
+    const blankInput = () => new ort.Tensor("float32", new Float32Array(3 * TILE * TILE), [1, 3, TILE, TILE]);
+
+    const WEBGPU = "WebGPU", WASM = "WebAssembly (CPU)";
+
+    async function startOnProcessor() {
+      session = await ort.InferenceSession.create(modelBytes.slice(0), { executionProviders: ["wasm"] });
+      engine = WASM;
+    }
+
+    // True when every number in a model output is finite. A broken graphics driver can return
+    // NaN or infinity, which would otherwise be read as "nothing found".
+    function outputIsFinite(out) {
+      const d = out.data;
+      for (let i = 0; i < d.length; i++) if (!Number.isFinite(d[i])) return false;
+      return true;
+    }
+
     async function loadDetector() {
       try {
         ort.env.wasm.wasmPaths = "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/";
-        const bytes = await fetchModel();
+        modelBytes = await fetchModel();
         setVerdict("Starting the detector...");
         // Use the device's graphics chip when the browser allows it; otherwise the slower built-in path.
         if (navigator.gpu) {
           try {
-            session = await ort.InferenceSession.create(bytes.slice(0), { executionProviders: ["webgpu"] });
-            engine = "graphics chip";
+            const gpu = await ort.InferenceSession.create(modelBytes.slice(0), { executionProviders: ["webgpu"] });
+            // One blank run: checks that this graphics chip runs the model and returns ordinary
+            // numbers, and gets the one-off start-up cost out of the way before the first photo.
+            const feeds = {};
+            feeds[gpu.inputNames[0]] = blankInput();
+            const out = (await gpu.run(feeds))[gpu.outputNames[0]];
+            if (!outputIsFinite(out)) throw new Error("WebGPU returned non-finite output");
+            session = gpu;
+            engine = WEBGPU;
           } catch (e) { console.warn("WebGPU not usable, falling back", e); }
         }
-        if (!session) {
-          session = await ort.InferenceSession.create(bytes, { executionProviders: ["wasm"] });
-          engine = "processor";
-        }
+        if (!session) await startOnProcessor();
         liveBtn.disabled = false;
-        fileInput.disabled = false;
-        fileLabel.classList.remove("disabled");
-        setVerdict("Ready. Start the camera or choose a photo.");
-        statusBox.textContent = "Detector running on this device's " + engine;
+        setPhotoControls(true);
+        setVerdict("Ready. Choose a photo, try an example or start the camera.");
+        statusBox.textContent = "Detector running on this device with " + engine;
       } catch (err) {
         console.error(err);
+        if (modelBytes) await forgetStoredModel();
         setVerdict("The detector could not start: " + err.message, "error");
       }
+    }
+
+    // Runs one tile. If the graphics chip fails part-way (lost device, out of memory), the
+    // detector is restarted on the processor and the tile is run again.
+    async function runTile(feeds) {
+      let out = null;
+      try {
+        out = (await session.run(feeds))[session.outputNames[0]];
+        if (engine === WEBGPU && !outputIsFinite(out)) throw new Error("WebGPU returned non-finite output");
+      } catch (err) {
+        if (engine !== WEBGPU) throw err;
+        console.warn("WebGPU run failed, restarting on the processor", err);
+        await startOnProcessor();
+        out = (await session.run(feeds))[session.outputNames[0]];
+      }
+      return out;
     }
 
     // ---------- Detection ----------
@@ -244,7 +524,9 @@
       const long = Math.max(srcW, srcH);
       let target = maxSide ? Math.min(long, maxSide) : long;
       target = Math.max(target, TILE);   // small pictures are enlarged, as during training
-      const scale = target / long;
+      let scale = target / long;
+      const tooBig = Math.sqrt(MAX_CANVAS_PIXELS / (srcW * scale * srcH * scale));
+      if (tooBig < 1) scale *= tooBig;
       const W = Math.round(srcW * scale), H = Math.round(srcH * scale);
       scaled.width = W;
       scaled.height = H;
@@ -270,32 +552,40 @@
           }
           const feeds = {};
           feeds[session.inputNames[0]] = new ort.Tensor("float32", input, [1, 3, TILE, TILE]);
-          const out = (await session.run(feeds))[session.outputNames[0]];
+          const out = await runTile(feeds);
           // Output is [1, 4 + classes, N]: centre x, centre y, width, height, then one score per class.
           const rows = out.dims[1], n = out.dims[2], d = out.data;
           for (let i = 0; i < n; i++) {
             let score = 0;
             for (let c = 4; c < rows; c++) score = Math.max(score, d[c * n + i]);
-            if (score < CONF) continue;
+            if (!(score >= CONF)) continue;   // also skips NaN
             const cx = d[i], cy = d[n + i], w = d[2 * n + i], h = d[3 * n + i];
+            // Back to the photo's own pixels, kept inside the photo.
             found.push({
-              xmin: (cx - w / 2 + x) / scale, ymin: (cy - h / 2 + y) / scale,
-              xmax: (cx + w / 2 + x) / scale, ymax: (cy + h / 2 + y) / scale,
+              xmin: Math.max(0, (cx - w / 2 + x) / scale), ymin: Math.max(0, (cy - h / 2 + y) / scale),
+              xmax: Math.min(srcW, (cx + w / 2 + x) / scale), ymax: Math.min(srcH, (cy + h / 2 + y) / scale),
               confidence: score,
             });
           }
           done++;
           if (onProgress) onProgress(done, total);
+          await new Promise(r => setTimeout(r, 0));   // let the page repaint between tiles
         }
       }
+      if (found.length > MAX_CANDIDATES) {
+        found.sort((a, b) => b.confidence - a.confidence);
+        found.length = MAX_CANDIDATES;
+      }
+      lastTiles = total;
+      lastWorkSize = (W === srcW && H === srcH) ? "" : ` at ${W} x ${H}`;
       return mergeBoxes(found);
     }
 
-    const STATUS_SUFFIX = () => ` on this device's ${engine}`;
-    const ENGINE_NAME = () => "in the browser, on the " + engine;
+    const STATUS_SUFFIX = () => ` with ${engine}`;
+    const ENGINE_NAME = () => "in the browser, " + engine;
 
-    // Nearby boxes are merged into one group. Measured on the test photos: groups of two or more
-    // boxes were real 96-100% of the time, a lone low-confidence box only about half the time.
+    // Nearby boxes are merged into one group. A group of several boxes is far more often real
+    // than a lone low-confidence box (the measurements are in docs/rule_tuning.md).
     const CORE_CONF = 0.35;   // a detection this confident can start or form a cluster
     function groupDetections(all) {
       const detections = all.filter(d => d.confidence >= CORE_CONF);
@@ -432,7 +722,11 @@
         shown = tracked.groups;
         level = tracked.level;
       }
-      drawGroups(shown, width, height);
+      // The overlay is drawn at the photo's size, but never above the canvas limit.
+      const k = Math.min(1, Math.sqrt(MAX_CANVAS_PIXELS / (width * height)));
+      const fit = b => ({ ...b, xmin: b.xmin * k, ymin: b.ymin * k, xmax: b.xmax * k, ymax: b.ymax * k });
+      drawGroups(k < 1 ? shown.map(g => ({ ...fit(g), members: g.members.map(fit) })) : shown,
+                 Math.round(width * k), Math.round(height * k));
       const strong = shown.filter(g => g.strong);
       const sacs = list => list.reduce((s, g) => s + g.count, 0);
       const plural = (k, word) => `${k} ${word}${k === 1 ? "" : "s"}`;
@@ -446,8 +740,11 @@
       } else {
         setVerdict("No pollen sacs found", "clear");
       }
-      statusBox.textContent = `Checked a ${width} x ${height} image in ${(ms / 1000).toFixed(1)} s` + STATUS_SUFFIX();
-      lastResult = { live: !!live, width, height, detections, groups, shown, level, text: verdict.textContent, image };
+      statusBox.textContent = `Checked a ${width} x ${height} image${lastWorkSize} in ${(ms / 1000).toFixed(1)} s` +
+        ` (${lastTiles} tile${lastTiles === 1 ? "" : "s"})` + STATUS_SUFFIX();
+      lastResult = { live: !!live, width, height, detections, groups, shown, level, text: verdict.textContent, image,
+                     work: lastWorkSize.replace(" at ", "") || `${width} x ${height}`, tiles: lastTiles,
+                     fullResolution: !live && thorough.checked };
       reportRow.classList.remove("hidden");
     }
 
@@ -492,12 +789,17 @@
       const group = g => ({ ...box(g), sacs: g.count, top_confidence: Math.round(g.top * 1000) / 1000, strong: g.strong, members: g.members.map(sac) });
       return {
         page_version: PAGE_VERSION,
+        model: MODEL_ID,
         engine: ENGINE_NAME(),
+        checked_at: r.work,                       // the size the picture was checked at
+        tiles: r.tiles,
+        full_resolution: r.fullResolution,
+        thresholds: { kept: CONF, cluster: CORE_CONF, merge_iou: MERGE_IOU },
         date: when.toISOString(),
         mode: r.live ? "live camera" : "photo",
         image: { file: imageName, width: r.width, height: r.height },
         verdict: { level: r.level, text: r.text },
-        boxes: r.detections.map(sac),            // every box the detector returned
+        boxes: r.detections.map(sac),            // every box kept after the confidence cut and merging
         groups: r.groups.map(group),             // how this picture's boxes were grouped
         shown: r.shown.map(group),               // what was drawn (live mode: after confirming over frames)
         browser: navigator.userAgent,
@@ -518,7 +820,8 @@
         await new Promise(done => setTimeout(done, 500));   // browsers can drop two downloads at once
         saveFile(new Blob([JSON.stringify(details, null, 2)], { type: "application/json" }), base + ".json");
         reportNote.textContent = `Saved two files on this device: ${base}.jpg and ${base}.json. ` +
-          "Please send both to whoever gave you this link.";
+          "Please send both to whoever gave you this link. The picture is saved exactly as it was, " +
+          "so it can include the place it was taken if your camera records that.";
       } catch (err) {
         console.error(err);
         reportNote.textContent = "Could not save the report: " + err.message;
@@ -569,24 +872,39 @@
       try {
         return await navigator.mediaDevices.getUserMedia({ video: { facingMode: { exact: "environment" }, ...size } });
       } catch (err) {
-        // No rear camera (laptop or desktop): use whatever camera there is.
+        // No rear camera (laptop or desktop): use whatever camera there is. A refusal is not retried.
+        if (err.name !== "OverconstrainedError" && err.name !== "NotFoundError") throw err;
         return await navigator.mediaDevices.getUserMedia({ video: size });
       }
     }
+
+    // Each start, stop or photo check takes the next number. Anything still running from an
+    // earlier number (a camera request, a frame being checked) sees the change and stops quietly.
+    let liveRun = 0;
 
     async function startLive() {
       if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
         setVerdict("This browser will not share the camera here. Use Check a photo instead.", "error");
         return;
       }
+      const run = ++liveRun;
+      liveBtn.disabled = true;
       let stream;
       try {
         stream = await getCamera();
       } catch (err) {
         console.error(err);
-        setVerdict("Could not open the camera. Allow camera access, or use Check a photo.", "error");
+        if (run === liveRun) {
+          setVerdict("Could not open the camera. Allow camera access, or use Check a photo.", "error");
+          liveBtn.disabled = false;
+        }
         return;
       }
+      if (run !== liveRun) {            // a photo was chosen while the camera question was open
+        stream.getTracks().forEach(track => track.stop());
+        return;
+      }
+      liveBtn.disabled = false;
       clearOverlay();
       hideReport();
       liveState = newLiveState();
@@ -596,11 +914,11 @@
       liveBtn.textContent = "Stop live camera";
       liveBtn.classList.add("active");
       setVerdict("Looking...");
-      liveLoop();
+      liveLoop(run);
     }
 
-    async function liveLoop() {
-      while (streaming) {
+    async function liveLoop(run) {
+      while (run === liveRun) {
         if (!video.videoWidth || busy) { await new Promise(r => setTimeout(r, 200)); continue; }
         busy = true;
         const started = performance.now();
@@ -611,12 +929,14 @@
           frame.height = h;
           frame.getContext("2d").drawImage(video, 0, 0, w, h);
           const detections = await detect(frame, w, h, LIVE_MAX_SIDE);
-          if (streaming) report(detections, w, h, performance.now() - started, true, frame);
+          if (run === liveRun) report(detections, w, h, performance.now() - started, true, frame);
         } catch (err) {
           console.error(err);
-          setVerdict("The detector stopped: " + err.message, "error");
-          stopLive();
-          hideReport();
+          if (run === liveRun) {
+            setVerdict("The detector stopped: " + err.message, "error");
+            stopLive();
+            hideReport();
+          }
         }
         busy = false;
         await new Promise(r => setTimeout(r, 100));
@@ -624,6 +944,7 @@
     }
 
     function stopLive() {
+      liveRun++;
       streaming = false;
       if (video.srcObject) video.srcObject.getTracks().forEach(track => track.stop());
       video.srcObject = null;
@@ -637,7 +958,7 @@
         clearOverlay();
         hideReport();
         show(placeholder);
-        setVerdict("Ready. Start the camera or choose a photo.");
+        setVerdict("Ready. Choose a photo, try an example or start the camera.");
         statusBox.textContent = "";
       } else {
         startLive();
@@ -645,32 +966,92 @@
     });
 
     // ---------- Single photo ----------
-    fileInput.addEventListener("change", async () => {
-      const file = fileInput.files[0];
-      fileInput.value = "";
-      if (!file) return;
-      if (streaming) stopLive();
+    let photoUrl = "";
+    let checking = false;
+
+    // blob: an image file from the file picker, a drop, the clipboard or one of the examples.
+    async function checkPhoto(blob) {
+      if (!session || checking) return;
+      checking = true;
+      setPhotoControls(false);
+      liveBtn.disabled = true;
+      stopLive();   // also cancels a camera request that is still waiting for permission
       while (busy) await new Promise(r => setTimeout(r, 100));
       busy = true;
       clearOverlay();
       hideReport();
-      photo.src = URL.createObjectURL(file);
+      if (photoUrl) URL.revokeObjectURL(photoUrl);
+      photoUrl = URL.createObjectURL(blob);
+      photo.src = photoUrl;
       show(photo);
       setVerdict("Checking the photo...");
       statusBox.textContent = "";
       const started = performance.now();
+      let opened = false;
       try {
         await photo.decode();
+        opened = true;
         const w = photo.naturalWidth, h = photo.naturalHeight;
         const detections = await detect(photo, w, h, thorough.checked ? 0 : PHOTO_MAX_SIDE, (done, total) => {
           if (total > 1) setVerdict(`Checking the photo... part ${done} of ${total}`);
         });
-        report(detections, w, h, performance.now() - started, false, file);
+        report(detections, w, h, performance.now() - started, false, blob);
       } catch (err) {
         console.error(err);
-        setVerdict("Could not check that photo: " + err.message, "error");
+        if (opened) {
+          setVerdict("Could not check that photo: " + err.message, "error");
+        } else {
+          show(placeholder);
+          setVerdict("This browser could not open that file. Please use a JPEG or PNG photo.", "error");
+        }
       }
       busy = false;
+      checking = false;
+      setPhotoControls(true);
+      liveBtn.disabled = false;
+    }
+
+    fileInput.addEventListener("change", () => {
+      const file = fileInput.files[0];
+      fileInput.value = "";
+      if (file) checkPhoto(file);
+    });
+
+    // The examples are ordinary files next to this page; they are fetched and checked like any photo.
+    for (const button of sampleButtons) {
+      button.addEventListener("click", async () => {
+        if (!session || checking) return;
+        try {
+          const reply = await fetch(button.dataset.src);
+          if (!reply.ok) throw new Error("status " + reply.status);
+          checkPhoto(await reply.blob());
+        } catch (err) {
+          console.error(err);
+          setVerdict("The example photo could not be loaded.", "error");
+        }
+      });
+    }
+
+    // Drop a photo anywhere on the page, or paste one from the clipboard.
+    const draggedFiles = e => !!e.dataTransfer && [...e.dataTransfer.types].includes("Files");
+    document.addEventListener("dragover", e => {
+      if (!draggedFiles(e)) return;
+      e.preventDefault();
+      stage.classList.add("drop");
+    });
+    document.addEventListener("dragleave", () => stage.classList.remove("drop"));
+    document.addEventListener("drop", e => {
+      if (!draggedFiles(e)) return;
+      e.preventDefault();
+      stage.classList.remove("drop");
+      const file = [...e.dataTransfer.files].find(f => f.type.startsWith("image/"));
+      if (file) checkPhoto(file);
+      else setVerdict("That is not a picture file. Please use a JPEG or PNG photo.", "error");
+    });
+    document.addEventListener("paste", e => {
+      const item = [...(e.clipboardData ? e.clipboardData.items : [])].find(i => i.type.startsWith("image/"));
+      const file = item && item.getAsFile();
+      if (file) { e.preventDefault(); checkPhoto(file); }
     });
 
     loadDetector();

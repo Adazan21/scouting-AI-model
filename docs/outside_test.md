@@ -1,5 +1,7 @@
 # Outside photos: what the models find and miss
 
+> Note: this analysis was made with the first main model, now `models/pollen_yolo11s_1280_v1.pt`. Wherever it says `models/pollen_yolo11s_1280.pt`, read that file. Current results are in [scorecard_main_model.md](scorecard_main_model.md).
+
 Date: 2026-12-22. Numbers come from section (g) of the scorecards
 (`runs/scorecards/neg.md`, `runs/scorecards/far.md`, side by side in
 `runs/scorecards/compare_far_vs_neg.md`). Pictures are in `runs/analysis/web_clusters/`.

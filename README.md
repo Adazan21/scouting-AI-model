@@ -271,5 +271,3 @@ python tests/run_all.py
 `run_all.py` runs every `tests/test_*.py` and prints one `PASS`, `FAIL` or `SKIP` line per file; it exits with a non-zero code if any file fails. Add part of a file name to run only some of them, e.g. `python tests/run_all.py grouping`. Each file can also be run on its own: `python tests/test_grouping.py`.
 
 `tests/test_rules_parity.py` needs [Node.js](https://nodejs.org) (`node` on PATH) and is skipped without it. A test file that cannot run because something it needs is missing exits with code 77, which `run_all.py` reports as `SKIP` rather than as a failure.
-
-The same tests are set up to run on GitHub for every push and pull request to `main` (`.github/workflows/tests.yml`).

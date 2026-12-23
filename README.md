@@ -132,7 +132,8 @@ The trained models are in this repository for anyone to use:
 
 | File | What it is |
 |---|---|
-| `models/pollen_yolo11s_1280.pt` | Main model (YOLO11s, 1280 px tiles). Trained with look-alike plants as negatives, so it rarely fires on other plants. Used by the server and the demo. |
+| `models/pollen_yolo11s_1280.pt` | Main model (YOLO11s, 1280 px tiles), December 2026 retrain: adds reviewed web photos of male plants and many more look-alike plants. Finds sacs on more photos and raises far fewer false alarms than the first version. Used by the server, the scanners and the demo. |
+| `models/pollen_yolo11s_1280_v1.pt` | The first main model, kept for comparison. |
 | `models/pollen_yolo11s_1280_far.pt` | Earlier variant that finds more small / far-away sacs but raises many more false alarms on other plants. |
 | `demo/pollen.onnx` | The main model exported to ONNX for the browser demo. |
 

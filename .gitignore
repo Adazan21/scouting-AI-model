@@ -52,3 +52,7 @@ web_cannabis/held_out/
 web_cannabis/train_images/
 gallery/
 web_cannabis/round2/
+
+# regenerable training crops (scripts/tile_web_positives.py, scripts/make_zoom_crops.py)
+pollen detection v6/web_tiles/
+pollen detection v6/zoom/

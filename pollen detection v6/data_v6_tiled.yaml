@@ -1,0 +1,9 @@
+# For Ultralytics (YOLO11): paths are relative to this file.
+# v5 with audited labels, plus new negatives, synthetic field/pasted images and web cannabis photos (scripts/build_v6.py).
+# valid/test photos with a twin in train are left out of evaluation (real/valid_leaked.txt, real/test_leaked.txt).
+train: train_all_tiled.txt
+val: real/valid_clean.txt
+test: real/test_clean.txt
+
+nc: 1
+names: ['pollen']

@@ -255,6 +255,24 @@
     .small { color: var(--muted); font-size: 0.85rem !important; }
     code { font-family: var(--mono); background: var(--soft); padding: 0.1em 0.35em; border-radius: 5px; font-size: 0.88em; }
 
+    /* Work with us */
+    .partner { padding: 0 0 96px; scroll-margin-top: 96px; }
+    .offer { position: relative; overflow: hidden; border-radius: var(--r-l); padding: 64px; color: #fff;
+      background: radial-gradient(900px circle at 85% -10%, #2f9a66, transparent 60%), linear-gradient(160deg, #1c7449, #0f3d27);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), var(--shadow); }
+    .offer h2 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); line-height: 1.1; letter-spacing: -0.03em; margin: 0 0 16px; text-wrap: balance; }
+    .offer > p { max-width: 38em; margin: 0 0 32px; color: rgba(255, 255, 255, 0.82); font-size: 1.05rem; }
+    .terms { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 32px; }
+    .term { padding: 24px; border-radius: var(--r-m); background: rgba(255, 255, 255, 0.10); border: 1px solid rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+      transition: transform 0.5s var(--ease), background-color 0.5s var(--ease); }
+    .term:hover { transform: translateY(-3px); background: rgba(255, 255, 255, 0.15); }
+    .term h3 { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 12px; color: rgba(255, 255, 255, 0.7); }
+    .term ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; font-size: 0.95rem; }
+    .term li { display: flex; gap: 10px; }
+    .term li::before { content: ""; flex: none; width: 6px; height: 6px; margin-top: 0.6em; border-radius: 50%; background: #9fe3c0; }
+    .offer .btn { color: #0f3d27; background: rgba(255, 255, 255, 0.92); border-color: rgba(255, 255, 255, 0.6); }
+
     footer { border-top: 1px solid var(--line); padding: 48px 0 64px; color: var(--muted); font-size: 0.82rem; }
     footer .wrap { display: grid; gap: 8px; }
     footer #buildInfo { font-family: var(--mono); font-size: 0.78rem; }
@@ -265,6 +283,9 @@
       .ref { padding: 64px 0; }
       .ref .wrap { grid-template-columns: 1fr; }
       .rail { position: static; }
+      .offer { padding: 40px 24px; }
+      .terms { grid-template-columns: 1fr; }
+      .partner { padding-bottom: 64px; }
       .sample-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
     @media (max-width: 520px) {
@@ -291,6 +312,7 @@
         <a href="#how">How it works</a>
         <a href="#measured">Performance</a>
         <a href="#limits">Limitations</a>
+        <a href="#partner">Work with us</a>
         <a class="out" href="https://github.com/Adazan21/scouting-AI-model">GitHub</a>
       </nav>
     </div>
@@ -508,6 +530,32 @@
     <p>The "This result is wrong" button saves the checked picture and the boxes the detector kept as two files
       on your device, so a wrong result can be sent back and added to the evaluation set.</p>
       </div>
+    </div>
+  </section>
+  <section class="wrap partner" id="partner">
+    <div class="offer" data-reveal>
+      <h2>Work with us</h2>
+      <p>The detector improves with photos from more farms, cultivars and cameras. Growers and
+        researchers who share photos get full access to the tool in return.</p>
+      <div class="terms">
+        <div class="term">
+          <h3>You get</h3>
+          <ul>
+            <li>Full access to the tool: this page, the desktop scanner and the local server</li>
+            <li>Each new model as it is trained</li>
+            <li>Results on your own photos, so you can see how it does on your crop</li>
+          </ul>
+        </div>
+        <div class="term">
+          <h3>We ask</h3>
+          <ul>
+            <li>Permission to use the photos you send to train and test the detector</li>
+            <li>Images only: no names, addresses or field locations</li>
+            <li>Nothing is collected automatically. This page never uploads a photo; you choose what to send</li>
+          </ul>
+        </div>
+      </div>
+      <a class="btn" href="https://github.com/Adazan21/scouting-AI-model/issues/new?title=Work%20with%20us">Get in touch on GitHub</a>
     </div>
   </section>
 </main>

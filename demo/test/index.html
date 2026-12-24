@@ -92,81 +92,59 @@
     .top nav a.src { color: var(--ink); background: var(--sac); margin-left: 10px; }
     @media (hover: hover) and (pointer: fine) { .top nav a:hover { color: var(--on-dark); } .top nav a.src:hover { color: var(--ink); background: #fff; } }
 
-    /* ---------- The scene ---------- */
-    .scene { position: relative; isolation: isolate; height: 100svh; min-height: 640px; max-height: 1100px; color: var(--on-dark); overflow: clip; }
-    .scene .bg { position: absolute; inset: -6%; z-index: -4; background: #07140d; will-change: transform; }
-    .scene .bg img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%; filter: blur(2px) saturate(1.25) contrast(1.05) brightness(0.82); }
-    .anim .scene .bg img { animation: breathe 26s ease-in-out infinite alternate; }
-    @keyframes breathe { from { transform: scale(1.02) translate3d(-1%, 0, 0); } to { transform: scale(1.16) translate3d(1.5%, -2%, 0); } }
-    .scene .shade { position: absolute; inset: 0; z-index: -3; pointer-events: none;
+    /* ---------- The scene: a dark studio, the word edge to edge, the sacs floating in front ---------- */
+    .scene { position: relative; isolation: isolate; height: 100svh; min-height: 640px; max-height: 1100px; color: var(--on-dark); overflow: clip; background: #030805; }
+    .scene .light { position: absolute; inset: 0; z-index: -4; pointer-events: none;
       background:
-        radial-gradient(120% 90% at 78% 40%, transparent 30%, rgba(5, 15, 10, 0.55) 75%),
-        linear-gradient(90deg, rgba(5, 15, 10, 0.92) 0%, rgba(5, 15, 10, 0.62) 34%, rgba(5, 15, 10, 0.05) 68%),
-        linear-gradient(180deg, rgba(5, 15, 10, 0.75) 0%, transparent 22%, transparent 58%, rgba(5, 15, 10, 0.9) 88%, var(--night) 100%); }
-    .scene .tint { position: absolute; inset: 0; z-index: -3; pointer-events: none; mix-blend-mode: soft-light;
-      background: radial-gradient(60% 60% at 70% 30%, rgba(214, 232, 108, 0.55), transparent 70%), radial-gradient(50% 60% at 20% 80%, rgba(40, 160, 110, 0.6), transparent 70%); }
-    .scene #pollen { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; pointer-events: none; }
-    .anim .scene > .bg, .anim .scene > .shade { animation: open 1800ms var(--ease-out) backwards; }
+        radial-gradient(46% 62% at 50% 46%, rgba(120, 190, 130, 0.22), transparent 70%),
+        radial-gradient(70% 50% at 62% 0%, rgba(238, 244, 234, 0.16), transparent 70%),
+        radial-gradient(60% 40% at 50% 100%, rgba(27, 104, 67, 0.35), transparent 75%); }
+    .scene #pollen { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; opacity: 0.7; }
+    .mega { position: absolute; left: 50%; top: 50%; z-index: -3; margin: 0; white-space: nowrap; pointer-events: none; user-select: none;
+      font-size: 25.6vw; font-weight: 800; letter-spacing: -0.045em; line-height: 0.8; text-transform: uppercase;
+      transform: translate(-50%, -54%); will-change: transform;
+      background: linear-gradient(180deg, #f4f8f1 8%, #b9c7ba 46%, #47584c 96%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .anim .mega { animation: mega 1600ms var(--ease-out) 150ms backwards; }
+    @keyframes mega { from { opacity: 0; letter-spacing: 0.06em; filter: blur(18px); } }
+    .cut { position: absolute; left: 50%; top: 50%; z-index: -2; width: min(46vh, 34vw); margin: 0; transform: translate(-50%, -51%); will-change: transform; pointer-events: none; }
+    .cut img { display: block; width: 100%; height: auto; filter: drop-shadow(0 40px 40px rgba(0, 0, 0, 0.75)) drop-shadow(-18px 0 34px rgba(0, 0, 0, 0.5)) saturate(1.1) contrast(1.06); }
+    .anim .cut img { animation: bob 7s ease-in-out infinite alternate; }
+    @keyframes bob { from { transform: translateY(-1.2%) rotate(-1.2deg); } to { transform: translateY(1.6%) rotate(1deg); } }
+    .anim .cut { animation: arrive 1500ms var(--ease-out) 500ms backwards; }
+    @keyframes arrive { from { opacity: 0; scale: 0.86; filter: blur(14px); } }
+    .cut::after { content: ""; position: absolute; left: 12%; right: 12%; bottom: -9%; height: 9%; border-radius: 50%; background: radial-gradient(closest-side, rgba(0, 0, 0, 0.7), transparent); filter: blur(6px); }
+    /* The outline the detector would draw, as four corners around the sacs */
+    .mark { position: absolute; inset: 9% -6% 10% -6%; pointer-events: none; }
+    .mark i { position: absolute; width: 26px; height: 26px; border: 0 solid var(--box-red); filter: drop-shadow(0 0 10px rgba(255, 59, 48, 0.8)); }
+    .mark i:nth-child(1) { left: 0; top: 0; border-width: 3px 0 0 3px; } .mark i:nth-child(2) { right: 0; top: 0; border-width: 3px 3px 0 0; }
+    .mark i:nth-child(3) { left: 0; bottom: 0; border-width: 0 0 3px 3px; } .mark i:nth-child(4) { right: 0; bottom: 0; border-width: 0 3px 3px 0; }
+    .mark b { position: absolute; left: 0; bottom: 100%; margin-bottom: 8px; padding: 6px 9px 5px; background: var(--box-red); color: #fff; border-radius: 4px; white-space: nowrap; line-height: 1; }
+    .anim .mark { animation: frame 900ms var(--ease-out) 1700ms backwards; }
+    @keyframes frame { from { opacity: 0; inset: 0% -18% 0% -18%; } }
+
+    .scene .inner { position: relative; height: 100%; max-width: 1400px; margin: 0 auto; }
+    .scene .lede { position: absolute; left: 44px; top: 104px; max-width: 21em; }
+    h1 { font-size: clamp(1.25rem, 1.9vw, 1.75rem); font-weight: 400; letter-spacing: -0.015em; line-height: 1.22; color: #dfe8de; }
+    h1 b { font-weight: 650; color: var(--sac); }
+    .spec { position: absolute; bottom: 44px; margin: 0; display: grid; gap: 14px; }
+    .spec.l { left: 44px; } .spec.r { right: 44px; text-align: right; }
+    .spec dt { color: rgba(238, 244, 234, 0.48); }
+    .spec dd { margin: 2px 0 0; font-size: 1rem; font-weight: 500; letter-spacing: 0.01em; text-transform: none; }
+    /* One quiet frosted-glass dock holds the way in */
+    .dock { position: absolute; left: 50%; bottom: 40px; transform: translateX(-50%); display: flex; align-items: center; gap: 6px; padding: 7px; border-radius: 999px; white-space: nowrap;
+      background: rgba(238, 244, 234, 0.07); border: 1px solid rgba(238, 244, 234, 0.16); backdrop-filter: blur(22px) saturate(1.6); -webkit-backdrop-filter: blur(22px) saturate(1.6);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), 0 30px 60px -24px rgba(0, 0, 0, 0.9); }
+    .dock .state { display: inline-flex; align-items: center; gap: 9px; padding: 0 16px 0 14px; color: rgba(238, 244, 234, 0.8); }
+    .dock .state i { width: 6px; height: 6px; border-radius: 50%; background: var(--box-amber); }
+    .dock .state.ok i { background: var(--sac); }
+    .dock a { display: inline-flex; align-items: center; height: 44px; padding: 0 22px; border-radius: 999px; color: var(--on-dark); text-decoration: none; font-weight: 600; font-size: 0.95rem; transition: background-color 200ms ease, color 200ms ease, transform 160ms var(--ease-out); }
+    .dock a.go { background: var(--sac); color: var(--ink); }
+    .dock a:active { transform: scale(0.97); }
+    @media (hover: hover) and (pointer: fine) { .dock a:hover { background: rgba(238, 244, 234, 0.12); } .dock a.go:hover { background: #fff; } }
+    .anim .scene .lede, .anim .spec, .anim .dock { animation: rise 1100ms var(--ease-out) backwards; }
+    .anim .scene .lede { animation-delay: 900ms; } .anim .spec { animation-delay: 1500ms; } .anim .dock { animation-delay: 1300ms; }
+    @keyframes rise { from { opacity: 0; translate: 0 26px; filter: blur(8px); } }
     @keyframes open { from { opacity: 0; } }
-
-    /* Viewfinder that follows the pointer across the scene */
-    .finder { position: absolute; left: 0; top: 0; z-index: -1; width: 132px; height: 132px; margin: -66px 0 0 -66px; pointer-events: none; opacity: 0; transition: opacity 500ms ease; will-change: transform; }
-    .scene.seen .finder { opacity: 1; }
-    .finder::before, .finder::after { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 1px solid rgba(238, 244, 234, 0.5); }
-    .finder::after { inset: 46%; background: var(--sac); border: 0; box-shadow: 0 0 16px 4px rgba(214, 232, 108, 0.7); }
-    .finder i { position: absolute; background: rgba(238, 244, 234, 0.7); }
-    .finder i:nth-child(1), .finder i:nth-child(2) { left: 50%; width: 1px; height: 14px; margin-left: -0.5px; }
-    .finder i:nth-child(1) { top: -8px; } .finder i:nth-child(2) { bottom: -8px; }
-    .finder i:nth-child(3), .finder i:nth-child(4) { top: 50%; height: 1px; width: 14px; margin-top: -0.5px; }
-    .finder i:nth-child(3) { left: -8px; } .finder i:nth-child(4) { right: -8px; }
-    .anim .finder::before { animation: ping 2600ms ease-out infinite; }
-    @keyframes ping { 0% { transform: scale(0.72); opacity: 1; } 100% { transform: scale(1.12); opacity: 0.25; } }
-
-    .scene .inner { position: relative; height: 100%; max-width: 1400px; margin: 0 auto; padding: 0 44px; }
-    .scene .words { position: absolute; left: 44px; top: 50%; transform: translateY(-54%); max-width: min(760px, 62vw); }
-    .scene .pre { color: rgba(238, 244, 234, 0.72); margin: 0 0 22px; }
-    h1 { font-size: clamp(2.6rem, 6.3vw, 5.7rem); font-weight: 300; letter-spacing: -0.02em; line-height: 0.98; text-transform: uppercase; }
-    h1 .w { display: inline-block; overflow: clip; overflow-clip-margin: 0.12em; vertical-align: bottom; padding-bottom: 0.1em; margin-bottom: -0.1em; }
-    h1 .w > span { display: inline-block; }
-    .anim h1 .w > span { transform: translateY(118%); animation: word 1100ms var(--ease-out) forwards; animation-delay: calc(350ms + var(--i) * 80ms); }
-    @keyframes word { to { transform: none; } }
-    h1 .hit { position: relative; display: inline-block; white-space: nowrap; font-weight: 600; padding: 0.02em 0.14em 0; margin: 0.06em 0 0.06em -0.14em; border: 2px solid var(--box-red); border-radius: 4px;
-      box-shadow: 0 0 60px rgba(255, 59, 48, 0.35), inset 0 0 50px rgba(255, 59, 48, 0.14); background: rgba(255, 59, 48, 0.06); }
-    h1 .hit::before { content: "pollen detected"; position: absolute; left: -2px; bottom: 100%; font-size: 0.66rem; line-height: 1; letter-spacing: 0.14em; font-weight: 700; padding: 6px 9px 5px; background: var(--box-red); color: #fff; border-radius: 4px 4px 0 0; white-space: nowrap; }
-    .anim h1 .hit { animation: lock 800ms var(--ease-out) 1300ms backwards; }
-    .anim h1 .hit::before { animation: tag 500ms var(--ease-out) 1800ms backwards; }
-    @keyframes lock { from { border-color: transparent; background: transparent; box-shadow: 0 0 0 26px rgba(255, 59, 48, 0), inset 0 0 0 rgba(255, 59, 48, 0); } }
-    @keyframes tag { from { opacity: 0; transform: translateY(70%); } }
-    .scene .enter { display: inline-flex; align-items: center; gap: 16px; margin-top: 38px; color: var(--on-dark); text-decoration: none; }
-    .scene .enter b { position: relative; width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(238, 244, 234, 0.5); display: grid; place-items: center; transition: background-color 300ms ease, border-color 300ms ease, transform 500ms var(--ease-out); }
-    .scene .enter b::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--sac); box-shadow: 0 0 14px 3px rgba(214, 232, 108, 0.8); }
-    .scene .enter em { font-style: normal; display: inline-block; transition: transform 500ms var(--ease-out); }
-    @media (hover: hover) and (pointer: fine) { .scene .enter:hover b { background: rgba(214, 232, 108, 0.18); border-color: var(--sac); transform: scale(1.12); } .scene .enter:hover em { transform: translateX(8px); } }
-    .anim .scene .pre, .anim .scene .enter { animation: rise 1100ms var(--ease-out) backwards; }
-    .anim .scene .pre { animation-delay: 200ms; } .anim .scene .enter { animation-delay: 1500ms; }
-    @keyframes rise { from { opacity: 0; transform: translateY(28px); filter: blur(8px); } }
-
-    /* Corner readouts */
-    .readout { position: absolute; right: 44px; top: 96px; display: grid; gap: 18px; justify-items: end; text-align: right; }
-    .pill { display: inline-flex; align-items: center; gap: 9px; padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(238, 244, 234, 0.22); background: rgba(5, 15, 10, 0.4); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
-    .pill i { width: 6px; height: 6px; border-radius: 50%; background: var(--box-amber); box-shadow: 0 0 10px var(--box-amber); }
-    .pill.ok i { background: var(--sac); box-shadow: 0 0 10px var(--sac); }
-    .anim .pill i { animation: blink 1600ms ease-in-out infinite; }
-    @keyframes blink { 50% { opacity: 0.35; } }
-    .readout dl { margin: 0; display: grid; gap: 14px; }
-    .readout dt { color: rgba(238, 244, 234, 0.5); }
-    .readout dd { margin: 0; font-size: 1rem; font-weight: 500; letter-spacing: 0.02em; text-transform: none; }
-    .side-note { position: absolute; left: 14px; top: 50%; transform: rotate(-90deg) translateX(-50%); transform-origin: 0 0; color: rgba(238, 244, 234, 0.5); white-space: nowrap; }
-    .scene .foot { position: absolute; left: 44px; right: 44px; bottom: 34px; display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; }
-    .card { display: flex; align-items: center; gap: 16px; padding: 10px 22px 10px 10px; border-radius: 16px; text-decoration: none; color: var(--on-dark); border: 1px solid rgba(238, 244, 234, 0.16); background: rgba(5, 15, 10, 0.42); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1); transition: transform 500ms var(--ease-out), border-color 300ms ease; }
-    .card img { width: 104px; height: 70px; object-fit: cover; border-radius: 9px; display: block; }
-    .card span { display: block; color: rgba(238, 244, 234, 0.6); }
-    .card span i { display: inline-block; width: 6px; height: 6px; margin-right: 8px; border-radius: 50%; background: var(--box-red); box-shadow: 0 0 10px var(--box-red); vertical-align: 1px; }
-    .card strong { display: block; font-size: 0.98rem; font-weight: 600; margin-top: 3px; }
-    @media (hover: hover) and (pointer: fine) { .card:hover { transform: translateY(-4px); border-color: rgba(238, 244, 234, 0.45); } }
-    .facts { display: flex; gap: 34px; list-style: none; margin: 0; padding: 0 0 14px; color: rgba(238, 244, 234, 0.75); border-bottom: 1px solid rgba(238, 244, 234, 0.18); flex: 0 1 auto; white-space: nowrap; }
-    .facts li::before { content: ""; display: inline-block; width: 4px; height: 4px; margin-right: 12px; border-radius: 50%; background: var(--sac); vertical-align: 2px; }
-    .anim .readout, .anim .scene .foot, .anim .side-note { animation: open 1400ms ease 1700ms backwards; }
 
     /* ---------- The working detector ---------- */
     .open { position: relative; isolation: isolate; color: var(--on-dark); padding: 120px 0 110px; overflow: clip; scroll-margin-top: 0; }
@@ -386,15 +364,12 @@
     footer #buildInfo { font-family: var(--mono); font-size: 0.78rem; }
 
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
-    @media print { .top, .grain, .progress, #pollen, .glow, .ticker, .finder { display: none; } }
+    @media print { .top, .grain, .progress, #pollen, .glow, .ticker { display: none; } }
 
     @media (max-width: 980px) {
-      .readout dl, .side-note, .facts { display: none; }
-      .scene .inner { padding: 0 24px; }
-      .scene .words { left: 24px; right: 24px; max-width: none; }
-      .scene .foot { left: 24px; right: 24px; }
-      .readout { right: 24px; top: 84px; }
-      .scene .shade { background: linear-gradient(180deg, rgba(5, 15, 10, 0.8) 0%, rgba(5, 15, 10, 0.45) 40%, rgba(5, 15, 10, 0.75) 80%, var(--night) 100%); }
+      .spec { display: none; }
+      .scene .lede { left: 24px; right: 24px; top: 92px; }
+      .cut { width: min(44vh, 62vw); }
       .open { padding: 90px 0 80px; }
       .open h2 { margin-bottom: 36px; }
       .work { grid-template-columns: minmax(0, 1fr); gap: 32px; }
@@ -427,11 +402,8 @@
       .top .wrap { padding: 0 8px 0 14px; gap: 10px; }
       .brand { letter-spacing: 0.12em; font-size: 0.72rem; }
       .top nav a.keep { display: none; }
-      h1 { font-size: 9.6vw; }
-      h1 .hit { margin-top: 0.42em; }
-      .scene .enter { margin-top: 28px; }
-      .readout { display: none; }
-      .card { width: 100%; }
+      .dock .state { display: none; }
+      .dock a { padding: 0 18px; }
       .sample-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .controls > * { flex: 1 1 auto; padding: 0 16px; }
       .device dl { grid-template-columns: minmax(0, 1fr); }
@@ -459,48 +431,30 @@
 
 <main id="top">
   <header class="scene" id="scene">
-    <div class="bg" id="sceneBg" aria-hidden="true"><img src="../samples/male-2.jpg" alt="" /></div>
-    <div class="tint" aria-hidden="true"></div>
-    <div class="shade" aria-hidden="true"></div>
+    <div class="light" aria-hidden="true"></div>
+    <p class="mega" id="mega" aria-hidden="true">Pollen</p>
+    <figure class="cut" id="cut" aria-hidden="true">
+      <img src="sacs.webp" alt="" width="674" height="914" />
+      <div class="mark"><i></i><i></i><i></i><i></i><b class="hud">Pollen detected</b></div>
+    </figure>
     <canvas id="pollen" aria-hidden="true"></canvas>
-    <div class="finder" id="finder" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
     <div class="inner">
-      <div class="words">
-        <p class="hud pre">Open detector for growers and researchers</p>
-        <h1>
-          <span class="w" style="--i:0"><span>Find</span></span> <span class="w" style="--i:1"><span>male</span></span><br />
-          <span class="hit"><span class="w" style="--i:2"><span>cannabis</span></span> <span class="w" style="--i:3"><span>pollen</span></span></span><br />
-          <span class="w" style="--i:4"><span>before</span></span> <span class="w" style="--i:5"><span>it</span></span> <span class="w" style="--i:6"><span>pollinates</span></span><br />
-          <span class="w" style="--i:7"><span>the</span></span> <span class="w" style="--i:8"><span>crop</span></span>
-        </h1>
-        <a class="enter hud" href="#demo"><b></b><em>Try the detector</em></a>
+      <div class="lede">
+        <h1>Find <b>male cannabis pollen</b> before it pollinates the crop.</h1>
       </div>
-
-      <div class="readout hud" aria-hidden="true">
-        <span class="pill" id="hudPill"><i></i><span id="hudState">Detector: loading</span></span>
-        <dl>
-          <div><dt>Model</dt><dd>YOLO11s</dd></div>
-          <div><dt>Input</dt><dd>1280 px</dd></div>
-          <div><dt>Runs on</dt><dd id="hudRun">This device</dd></div>
-        </dl>
-      </div>
-      <div class="side-note hud" aria-hidden="true">Scroll to explore</div>
-
-      <div class="foot">
-        <a class="card" href="#demo">
-          <img src="../samples/male-2.jpg" alt="" />
-          <div>
-            <span class="hud"><i></i>Example photo</span>
-            <strong>Pollen detected: 6 sacs</strong>
-          </div>
-        </a>
-        <ul class="facts hud">
-          <li>Runs on your device</li>
-          <li>No upload</li>
-          <li>No account</li>
-          <li>AGPL-3.0</li>
-        </ul>
+      <dl class="spec l hud" aria-hidden="true">
+        <div><dt>Model</dt><dd>YOLO11s</dd></div>
+        <div><dt>Input</dt><dd>1280 px</dd></div>
+      </dl>
+      <dl class="spec r hud" aria-hidden="true">
+        <div><dt>Runs on</dt><dd id="hudRun">This device</dd></div>
+        <div><dt>Photos</dt><dd>Never uploaded</dd></div>
+      </dl>
+      <div class="dock">
+        <span class="state hud" id="hudPill"><i></i><span id="hudState">Detector: loading</span></span>
+        <a class="go" href="#demo">Try the detector</a>
+        <a href="#story">How it works</a>
       </div>
     </div>
   </header>
@@ -1075,25 +1029,22 @@
 
       if (!fine) return;
 
-      // ----- Pointer: the backdrop shifts, the viewfinder follows with a spring -----
-      const bg = $("sceneBg"), finder = $("finder");
-      let fx = 0, fy = 0, vx = 0, vy = 0, tx = 0, ty = 0, bx = 0, by = 0, running = false;
-      function spring() {
-        vx = (vx + (tx - fx) * 0.09) * 0.74; vy = (vy + (ty - fy) * 0.09) * 0.74;
-        fx += vx; fy += vy;
-        bx += ((px - 0.5) * -34 - bx) * 0.06; by += ((py - 0.5) * -22 - by) * 0.06;
-        finder.style.transform = `translate3d(${fx}px, ${fy}px, 0)`;
-        bg.style.transform = `translate3d(${bx}px, ${by}px, 0)`;
-        if (sceneOn && (Math.abs(vx) + Math.abs(vy) > 0.02 || Math.abs(tx - fx) + Math.abs(ty - fy) > 0.5 || Math.abs((px - 0.5) * -34 - bx) > 0.3)) requestAnimationFrame(spring);
-        else running = false;
+      // ----- Pointer: the sacs and the word behind them shift by different amounts, for depth -----
+      const mega = $("mega"), cut = $("cut");
+      let cx = 0, cy = 0, running = false;
+      function depth() {
+        const gx = px - 0.5, gy = py - 0.5;
+        cx += (gx - cx) * 0.07; cy += (gy - cy) * 0.07;
+        cut.style.transform = `translate(-50%, -51%) translate3d(${cx * 54}px, ${cy * 34}px, 0) rotateY(${cx * 10}deg) rotateX(${cy * -8}deg)`;
+        mega.style.transform = `translate(-50%, -54%) translate3d(${cx * -22}px, ${cy * -12}px, 0)`;
+        if (sceneOn && Math.abs(gx - cx) + Math.abs(gy - cy) > 0.002) requestAnimationFrame(depth); else running = false;
       }
       scene.addEventListener("pointermove", (e) => {
         const r = scene.getBoundingClientRect();
-        tx = e.clientX - r.left; ty = e.clientY - r.top; px = tx / r.width; py = ty / r.height;
-        if (!scene.classList.contains("seen")) { fx = tx; fy = ty; scene.classList.add("seen"); }
-        if (!running) { running = true; requestAnimationFrame(spring); }
+        px = (e.clientX - r.left) / r.width; py = (e.clientY - r.top) / r.height;
+        if (!running) { running = true; requestAnimationFrame(depth); }
       });
-      scene.addEventListener("pointerleave", () => scene.classList.remove("seen"));
+      scene.addEventListener("pointerleave", () => { px = 0.5; py = 0.5; if (!running) { running = true; requestAnimationFrame(depth); } });
 
       // ----- The result card leans toward the pointer -----
       const card = $("result");

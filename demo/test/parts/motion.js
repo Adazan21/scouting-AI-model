@@ -194,25 +194,22 @@
 
       if (!fine) return;
 
-      // ----- Pointer: the backdrop shifts, the viewfinder follows with a spring -----
-      const bg = $("sceneBg"), finder = $("finder");
-      let fx = 0, fy = 0, vx = 0, vy = 0, tx = 0, ty = 0, bx = 0, by = 0, running = false;
-      function spring() {
-        vx = (vx + (tx - fx) * 0.09) * 0.74; vy = (vy + (ty - fy) * 0.09) * 0.74;
-        fx += vx; fy += vy;
-        bx += ((px - 0.5) * -34 - bx) * 0.06; by += ((py - 0.5) * -22 - by) * 0.06;
-        finder.style.transform = `translate3d(${fx}px, ${fy}px, 0)`;
-        bg.style.transform = `translate3d(${bx}px, ${by}px, 0)`;
-        if (sceneOn && (Math.abs(vx) + Math.abs(vy) > 0.02 || Math.abs(tx - fx) + Math.abs(ty - fy) > 0.5 || Math.abs((px - 0.5) * -34 - bx) > 0.3)) requestAnimationFrame(spring);
-        else running = false;
+      // ----- Pointer: the sacs and the word behind them shift by different amounts, for depth -----
+      const mega = $("mega"), cut = $("cut");
+      let cx = 0, cy = 0, running = false;
+      function depth() {
+        const gx = px - 0.5, gy = py - 0.5;
+        cx += (gx - cx) * 0.07; cy += (gy - cy) * 0.07;
+        cut.style.transform = `translate(-50%, -51%) translate3d(${cx * 54}px, ${cy * 34}px, 0) rotateY(${cx * 10}deg) rotateX(${cy * -8}deg)`;
+        mega.style.transform = `translate(-50%, -54%) translate3d(${cx * -22}px, ${cy * -12}px, 0)`;
+        if (sceneOn && Math.abs(gx - cx) + Math.abs(gy - cy) > 0.002) requestAnimationFrame(depth); else running = false;
       }
       scene.addEventListener("pointermove", (e) => {
         const r = scene.getBoundingClientRect();
-        tx = e.clientX - r.left; ty = e.clientY - r.top; px = tx / r.width; py = ty / r.height;
-        if (!scene.classList.contains("seen")) { fx = tx; fy = ty; scene.classList.add("seen"); }
-        if (!running) { running = true; requestAnimationFrame(spring); }
+        px = (e.clientX - r.left) / r.width; py = (e.clientY - r.top) / r.height;
+        if (!running) { running = true; requestAnimationFrame(depth); }
       });
-      scene.addEventListener("pointerleave", () => scene.classList.remove("seen"));
+      scene.addEventListener("pointerleave", () => { px = 0.5; py = 0.5; if (!running) { running = true; requestAnimationFrame(depth); } });
 
       // ----- The result card leans toward the pointer -----
       const card = $("result");

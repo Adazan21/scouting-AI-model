@@ -17,48 +17,30 @@
 
 <main id="top">
   <header class="scene" id="scene">
-    <div class="bg" id="sceneBg" aria-hidden="true"><img src="../samples/male-2.jpg" alt="" /></div>
-    <div class="tint" aria-hidden="true"></div>
-    <div class="shade" aria-hidden="true"></div>
+    <div class="light" aria-hidden="true"></div>
+    <p class="mega" id="mega" aria-hidden="true">Pollen</p>
+    <figure class="cut" id="cut" aria-hidden="true">
+      <img src="sacs.webp" alt="" width="674" height="914" />
+      <div class="mark"><i></i><i></i><i></i><i></i><b class="hud">Pollen detected</b></div>
+    </figure>
     <canvas id="pollen" aria-hidden="true"></canvas>
-    <div class="finder" id="finder" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
     <div class="inner">
-      <div class="words">
-        <p class="hud pre">Open detector for growers and researchers</p>
-        <h1>
-          <span class="w" style="--i:0"><span>Find</span></span> <span class="w" style="--i:1"><span>male</span></span><br />
-          <span class="hit"><span class="w" style="--i:2"><span>cannabis</span></span> <span class="w" style="--i:3"><span>pollen</span></span></span><br />
-          <span class="w" style="--i:4"><span>before</span></span> <span class="w" style="--i:5"><span>it</span></span> <span class="w" style="--i:6"><span>pollinates</span></span><br />
-          <span class="w" style="--i:7"><span>the</span></span> <span class="w" style="--i:8"><span>crop</span></span>
-        </h1>
-        <a class="enter hud" href="#demo"><b></b><em>Try the detector</em></a>
+      <div class="lede">
+        <h1>Find <b>male cannabis pollen</b> before it pollinates the crop.</h1>
       </div>
-
-      <div class="readout hud" aria-hidden="true">
-        <span class="pill" id="hudPill"><i></i><span id="hudState">Detector: loading</span></span>
-        <dl>
-          <div><dt>Model</dt><dd>YOLO11s</dd></div>
-          <div><dt>Input</dt><dd>1280 px</dd></div>
-          <div><dt>Runs on</dt><dd id="hudRun">This device</dd></div>
-        </dl>
-      </div>
-      <div class="side-note hud" aria-hidden="true">Scroll to explore</div>
-
-      <div class="foot">
-        <a class="card" href="#demo">
-          <img src="../samples/male-2.jpg" alt="" />
-          <div>
-            <span class="hud"><i></i>Example photo</span>
-            <strong>Pollen detected: 6 sacs</strong>
-          </div>
-        </a>
-        <ul class="facts hud">
-          <li>Runs on your device</li>
-          <li>No upload</li>
-          <li>No account</li>
-          <li>AGPL-3.0</li>
-        </ul>
+      <dl class="spec l hud" aria-hidden="true">
+        <div><dt>Model</dt><dd>YOLO11s</dd></div>
+        <div><dt>Input</dt><dd>1280 px</dd></div>
+      </dl>
+      <dl class="spec r hud" aria-hidden="true">
+        <div><dt>Runs on</dt><dd id="hudRun">This device</dd></div>
+        <div><dt>Photos</dt><dd>Never uploaded</dd></div>
+      </dl>
+      <div class="dock">
+        <span class="state hud" id="hudPill"><i></i><span id="hudState">Detector: loading</span></span>
+        <a class="go" href="#demo">Try the detector</a>
+        <a href="#story">How it works</a>
       </div>
     </div>
   </header>

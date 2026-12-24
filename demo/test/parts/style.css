@@ -252,7 +252,7 @@
     .shot .beam { position: absolute; left: 0; right: 0; top: 0; height: 2px; background: var(--sac); box-shadow: 0 0 24px 6px rgba(214, 232, 108, 0.6), 0 -70px 90px 10px rgba(214, 232, 108, 0.14); opacity: 0; }
     .shot .say { position: absolute; left: 0; right: 0; top: 0; padding: 16px 20px; line-height: 1.3; font-weight: 650; font-size: 1.02rem; background: var(--found); color: #fff; }
     /* With motion on, the story is pinned and scroll plays it */
-    .story.live { padding: 0; height: 440vh; }
+    .story.live { padding: 0; height: 213vh; }
     .story.live .pin { position: sticky; top: 0; height: 100vh; display: flex; align-items: center; overflow: clip; }
     .story.live .pin > .wrap { width: 100%; }
     .story.live .steps li { opacity: 0.26; transition: opacity 400ms ease, transform 500ms var(--ease-out); }

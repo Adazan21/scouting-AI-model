@@ -1,0 +1,131 @@
+  <div class="top">
+    <div class="wrap">
+      <a class="brand" href="#top">Cannabis Pollen Detection</a>
+      <nav aria-label="Sections">
+        <a href="#means">Results</a>
+        <a href="#how">How it works</a>
+        <a href="#measured">Performance</a>
+        <a href="#limits">Limitations</a>
+        <a class="keep" href="#partner">Work with us</a>
+        <a class="src" href="https://github.com/Adazan21/scouting-AI-model">GitHub</a>
+      </nav>
+    </div>
+  </div>
+
+<main id="top">
+  <header class="wrap open" id="demo">
+    <h1>Find <span class="hit">male cannabis pollen</span> before it pollinates the crop.</h1>
+
+    <div class="work">
+      <div>
+        <div class="result">
+          <div id="verdict" role="status" aria-live="polite">Loading the detector...</div>
+          <div class="stage" id="stage">
+            <div id="placeholder"><img src="../samples/male-2.jpg" alt="" /><span>Example photo, not checked yet</span></div>
+            <div class="frame">
+              <video id="video" class="hidden" autoplay playsinline muted></video>
+              <img id="photo" class="hidden" alt="Photo being checked" />
+              <canvas id="overlay"></canvas>
+              <i class="scan" id="scan" aria-hidden="true"></i>
+            </div>
+          </div>
+          <div class="under">
+            <div id="status"></div>
+            <div class="legend">
+              <span><i style="border-color: var(--box-red)"></i>detected cluster</span>
+              <span><i style="border-color: var(--box-amber)"></i>possible, look closer</span>
+              <span><i style="border-color: #a9b8ad; border-width: 1px"></i>individual box</span>
+            </div>
+          </div>
+        </div>
+        <div id="reportRow" class="hidden">
+          <button id="wrongBtn">This result is wrong</button>
+          <div id="reportNote"></div>
+        </div>
+      </div>
+
+      <div class="side">
+        <p class="lead">An open detector that looks for the pollen sacs on male plants in close-up photos, so they
+          can be removed in time. It runs in this browser tab. Photos are never uploaded.</p>
+        <div class="controls">
+          <label class="file-btn primary disabled" id="fileLabel">Check a photo
+            <input id="fileInput" type="file" accept="image/*" disabled />
+          </label>
+          <button id="liveBtn" disabled>Start live camera</button>
+        </div>
+        <label class="option"><input type="checkbox" id="thorough" /><span>Also check large photos in tiles at full resolution, up to 16 megapixels (slower; finds more sacs on large photos)</span></label>
+
+        <div class="samples">
+          <div class="samples-title"><b>Or try an example.</b> These photos are from the validation split: not trained on, but other photos from the same sessions were. You can also drop or paste a photo.</div>
+          <div class="sample-row" id="sampleRow">
+            <button class="sample" data-src="../samples/male-1.jpg" disabled><img src="../samples/male-1.jpg" alt="" /><span>Sacs, close-up</span></button>
+            <button class="sample" data-src="../samples/male-2.jpg" disabled><img src="../samples/male-2.jpg" alt="" /><span>Sacs, bunches</span></button>
+            <button class="sample" data-src="../samples/male-3.jpg" disabled><img src="../samples/male-3.jpg" alt="" /><span>Small sacs</span></button>
+            <button class="sample" data-src="../samples/female-1.jpg" disabled><img src="../samples/female-1.jpg" alt="" /><span>Female, no sacs</span></button>
+            <button class="sample" data-src="../samples/female-2.jpg" disabled><img src="../samples/female-2.jpg" alt="" /><span>Female, no sacs</span></button>
+            <button class="sample" data-src="../samples/miss-1.jpg" disabled><img src="../samples/miss-1.jpg" alt="" /><span>Known miss</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="sec" id="means">
+    <div class="wrap">
+      <h2>What a result means</h2>
+      <p class="intro">Every photo ends in one of three results. The outline drawn on the picture tells you which.</p>
+      <dl class="means">
+        <div>
+          <i style="border-color: var(--box-red)" aria-hidden="true"></i>
+          <dt>Pollen detected</dt>
+          <dd>A cluster of three or more boxes, or one whose best box scores 0.6 or more. Go and look at that plant.</dd>
+        </div>
+        <div>
+          <i style="border-color: var(--box-amber)" aria-hidden="true"></i>
+          <dt>Possible pollen, look closer</dt>
+          <dd>A smaller cluster the detector is less sure of. Take a closer photo of that spot and check again.</dd>
+        </div>
+        <div>
+          <i style="border-color: var(--clear)" aria-hidden="true"></i>
+          <dt>No pollen sacs found</dt>
+          <dd>Nothing passed the rule. This is not proof the plant is clear: the detector misses sacs, more often when they are small or far away.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="sec figures" id="figures">
+    <div class="wrap">
+      <h2>How often it is right</h2>
+      <p class="intro">Measured on the weights in this page, on photos the model was not trained on. The two results on photos with sacs are the ones to judge it by.</p>
+      <div class="bars">
+        <div>
+          <h3>Photos with sacs: how many it flags</h3>
+          <div class="bar-row">
+            <div class="num">77%<small>of 62 close-up photos</small></div>
+            <div class="track"><b style="width: 77%"></b></div>
+            <p>95% interval 66 to 86. Other photos from the same sessions were used in training.</p>
+          </div>
+          <div class="bar-row">
+            <div class="num">31%<small>of 39 whole-plant web photos</small></div>
+            <div class="track"><b style="width: 31%"></b></div>
+            <p>95% interval 19 to 46. Other cameras; this is the independent test.</p>
+          </div>
+        </div>
+        <div>
+          <h3>Photos without sacs: how many it flags by mistake</h3>
+          <div class="bar-row">
+            <div class="num">0<small>of 509 photos, mostly field weeds</small></div>
+            <div class="track"><b class="zero" style="width: 0"></b></div>
+            <p>95% interval 0 to 0.75%.</p>
+          </div>
+          <div class="bar-row">
+            <div class="num">0.7%<small>of 1,135 web photos of other species</small></div>
+            <div class="track"><b style="width: 0.7%"></b></div>
+            <p>95% interval 0.4 to 1.4.</p>
+          </div>
+        </div>
+      </div>
+      <p class="after"><a href="#measured">All results and how to read them</a></p>
+    </div>
+  </section>

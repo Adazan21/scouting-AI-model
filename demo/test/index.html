@@ -234,15 +234,15 @@
     @media (max-width: 960px) {
       .open { padding-top: 48px; padding-bottom: 72px; }
       h1 { margin-bottom: 32px; }
-      .work { grid-template-columns: 1fr; gap: 32px; }
+      .work { grid-template-columns: minmax(0, 1fr); gap: 32px; }
       .side { display: contents; }
       .side > .lead, .side > .controls { order: -1; margin-bottom: 0; }
       .side > .option { margin-bottom: 0; }
       .sample-row { grid-template-columns: repeat(6, minmax(0, 1fr)); }
       .sec, .ref { padding: 72px 0; }
-      .ref .wrap { grid-template-columns: 1fr; }
+      .ref .wrap { grid-template-columns: minmax(0, 1fr); }
       .rail { position: static; }
-      .bars, .terms, .device dl { grid-template-columns: 1fr; gap: 40px; }
+      .bars, .terms, .device dl { grid-template-columns: minmax(0, 1fr); gap: 40px; }
       .device dl { gap: 0; }
       .partner { padding: 80px 0; }
       .top nav a:not(.src):not(.keep) { display: none; }

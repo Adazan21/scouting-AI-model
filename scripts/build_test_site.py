@@ -1,60 +1,59 @@
-"""Build demo/test/index.html, the design experiment, from demo/index.html.
+"""Build the public demo page (demo/index.html) and its experiment copy (demo/test/index.html).
 
-The test page keeps the detector code, the measured tables and the limits text of the main page
-word for word, and replaces the look and the opening. Run it again after the main page changes:
+The look lives in demo/src/ (style.css, top.html, bottom.html, motion.js). The detector code, the
+measured tables and the limits text are taken word for word from demo/src/classic.html, the
+earlier design, so the two never drift apart. Run it again after changing anything in demo/src:
 
     python scripts/build_test_site.py
 """
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT / "demo" / "index.html"
-OUT = ROOT / "demo" / "test" / "index.html"
-PARTS = ROOT / "demo" / "test" / "parts"
+SRC = ROOT / "demo" / "src"
+SITE = "https://adazan21.github.io/scouting-AI-model/"
 
 
 def between(text, start, end):
     a = text.index(start)
-    b = text.index(end, a)
-    return text[a:b]
+    return text[a:text.index(end, a)]
 
 
-def main():
-    src = SRC.read_text(encoding="utf-8")
+def build(out, sub):
+    """sub is "" for the page at the site root, or a folder name such as "test"."""
+    up = "../" if sub else ""
+    classic = (SRC / "classic.html").read_text(encoding="utf-8")
 
-    head = src[: src.index('<link rel="icon"')]
-    head = head.replace(
-        'rel="canonical" href="https://adazan21.github.io/scouting-AI-model/"',
-        'rel="canonical" href="https://adazan21.github.io/scouting-AI-model/test/"',
-    ).replace("<title>", '<meta name="robots" content="noindex" />\n  <title>')
+    head = classic[: classic.index('<link rel="icon"')]
+    if sub:
+        head = head.replace(f'rel="canonical" href="{SITE}"', f'rel="canonical" href="{SITE}{sub}/"')
+        head = head.replace("<title>", '<meta name="robots" content="noindex" />\n  <title>')
 
-    reference = between(src, '<section class="ref" id="how">', '<section class="wrap partner"')
+    reference = between(classic, '<section class="ref" id="how">', '<section class="wrap partner"')
     reference = reference.replace(" data-reveal", "")
 
-    detector = src[src.index("  <!-- ONNX Runtime Web"):]
-    for a, b in [
-        ('src="vendor/ort', 'src="../vendor/ort'),
-        ('"pollen.onnx?', '"../pollen.onnx?'),
-        ('new URL("vendor/"', 'new URL("../vendor/"'),
-        ('PAGE_VERSION = "demo-', 'PAGE_VERSION = "test-'),
-    ]:
+    detector = classic[classic.index("  <!-- ONNX Runtime Web"):]
+    swaps = [('PAGE_VERSION = "demo-', f'PAGE_VERSION = "{sub or "site"}-')]
+    if sub:
+        swaps += [('src="vendor/ort', 'src="../vendor/ort'), ('"pollen.onnx?', '"../pollen.onnx?'),
+                  ('new URL("vendor/"', 'new URL("../vendor/"')]
+    for a, b in swaps:
         assert a in detector, a
         detector = detector.replace(a, b)
 
-    style = (PARTS / "style.css").read_text(encoding="utf-8")
-    top = (PARTS / "top.html").read_text(encoding="utf-8")
-    bottom = (PARTS / "bottom.html").read_text(encoding="utf-8")
-    motion = (PARTS / "motion.js").read_text(encoding="utf-8")
-
+    part = lambda name: (SRC / name).read_text(encoding="utf-8").replace("../samples/", up + "samples/")
     page = (
         head
-        + '<link rel="icon" href="data:," />\n  <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("anim");</script>\n  <style>\n' + style + "  </style>\n</head>\n<body>\n"
-        + top + "\n  " + reference + bottom
-        + "\n  <script>\n" + motion + "  </script>\n\n" + detector
+        + '<link rel="icon" href="data:," />\n'
+        + '  <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("anim");</script>\n'
+        + "  <style>\n" + part("style.css") + "  </style>\n</head>\n<body>\n"
+        + part("top.html") + "\n  " + reference + part("bottom.html")
+        + "\n  <script>\n" + part("motion.js") + "  </script>\n\n" + detector
     )
-    OUT.write_text(page, encoding="utf-8", newline="\n")
-    print(f"wrote {OUT.relative_to(ROOT)} ({len(page):,} characters)")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(page, encoding="utf-8", newline="\n")
+    print(f"wrote {out.relative_to(ROOT)} ({len(page):,} characters)")
 
 
 if __name__ == "__main__":
-    main()
+    build(ROOT / "demo" / "index.html", "")
+    build(ROOT / "demo" / "test" / "index.html", "test")

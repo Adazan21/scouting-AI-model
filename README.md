@@ -220,7 +220,7 @@ Then open http://localhost:8766. To rebuild the ONNX file after retraining (need
 python -c "from ultralytics import YOLO; YOLO('models/pollen_yolo11s_1280.pt').export(format='onnx', imgsz=1280, opset=17, device='cpu')"
 ```
 
-and move the resulting `.onnx` file to `demo/pollen.onnx`. Then update `MODEL_URL` (its `?v=` value), `MODEL_BYTES` and `MODEL_ID` in `demo/index.html`, so returning visitors do not keep the old cached model.
+and move the resulting `.onnx` file to `demo/pollen.onnx`. Then update `MODEL_URL` (its `?v=` value), `MODEL_BYTES` and `MODEL_ID` in `demo/src/classic.html` and run `python scripts/build_test_site.py`, so returning visitors do not keep the old cached model. `demo/index.html` is built from the files in `demo/src/`: edit those, not the built page. `demo/v1/` and `demo/v2/` are earlier designs kept for reference.
 
 ## Trained models
 

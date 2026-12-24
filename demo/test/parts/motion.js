@@ -107,7 +107,10 @@
         el.addEventListener("pointerleave", () => el.classList.remove("lit"));
       });
 
-      if (!motion) return;
+      if (!motion) {
+        // Still picture of the example field for people who asked for no motion: rows only.
+        return;
+      }
 
       // ----- Things rise into place as they are reached; figures count up; chart lines draw -----
       document.querySelectorAll(".body").forEach((body) => {
@@ -192,6 +195,85 @@
       }
       requestAnimationFrame(drawPollen);
 
+      // ----- The field behind the screen: a made-up example, drawn here, no map service -----
+      // Crop rows from above. The scan moves to a new spot each time the screen shows a new photo;
+      // if that photo's result is "pollen detected" a marker lands there and a risk radius spreads
+      // out, sized by how many sacs were found. A clear photo leaves a small green tick. The
+      // positions are invented for the picture.
+      const field = $("field"), fc = field.getContext("2d"), FW = field.width, FH = field.height;
+      const base = document.createElement("canvas"); base.width = FW; base.height = FH;
+      (function drawRows() {
+        const b = base.getContext("2d");
+        b.strokeStyle = "rgba(238, 244, 234, 0.045)"; b.lineWidth = 1;
+        for (let x = 0; x <= FW; x += 150) { b.beginPath(); b.moveTo(x, 0); b.lineTo(x, FH); b.stroke(); }
+        for (let y = 0; y <= FH; y += 150) { b.beginPath(); b.moveTo(0, y); b.lineTo(FW, y); b.stroke(); }
+        for (let row = 0, y = 50; y < FH - 30; y += 26, row++) {
+          if (row % 9 === 8) continue;                                  // a walkway every ninth row
+          for (let x = 60, n = 0; x < FW - 40; x += 15, n++) {
+            if (x > 870 && x < 930) continue;                           // the centre track
+            const wob = Math.sin(n * 12.9898 + row * 78.233) * 43758.5453, r = wob - Math.floor(wob);
+            b.fillStyle = `rgba(${110 + r * 60}, ${190 + r * 50}, ${120 + r * 30}, ${0.5 + r * 0.45})`;
+            b.beginPath(); b.arc(x + (r - 0.5) * 3, y + (r - 0.5) * 3, 2.6 + r * 2, 0, 6.2832); b.fill();
+          }
+        }
+      })();
+      // One stop per example photo, in the order the screen shows them: where, and sacs found.
+      const STOPS = [[1340, 560, 6], [640, 790, 2], [920, 330, 3], [1130, 800, 0], [1300, 790, 0], [840, 640, 0]]
+        .map(([x, y, sacs]) => ({ p: [x, y], sacs, r: sacs ? 45 + sacs * 9 : 0, born: 0 }));
+      let stop = 0, pos = [900, 420], trail = [[900, 420]], wiped = 0, fieldThen = performance.now();
+      function visit(i, resultDelay) {                                  // called when the screen changes photo
+        if (i === 0 && trail.length > 1) { wiped = performance.now(); }
+        stop = i;
+        setTimeout(() => { if (stop === i) STOPS[i].born = performance.now(); }, resultDelay);
+      }
+      function drawField(now) {
+        if (!sceneOn) return;
+        const dt = Math.min(0.05, (now - fieldThen) / 1000); fieldThen = now;
+        if (wiped && now - wiped > 900) { wiped = 0; STOPS.forEach((s2) => { s2.born = 0; }); trail = [pos.slice()]; }
+        const target = STOPS[stop].p, k = 1 - Math.pow(0.04, dt);       // glide to the next stop
+        pos[0] += (target[0] - pos[0]) * k; pos[1] += (target[1] - pos[1]) * k;
+        const last = trail[trail.length - 1];
+        if (Math.hypot(pos[0] - last[0], pos[1] - last[1]) > 6) trail.push(pos.slice());
+        fc.clearRect(0, 0, FW, FH);
+        fc.drawImage(base, 0, 0);
+        fc.globalAlpha = wiped ? clamp(1 - (now - wiped) / 800, 0, 1) : 1;
+        // risk radius under everything else
+        for (const f of STOPS) {
+          if (!f.born || !f.sacs) continue;
+          const age = (now - f.born) / 1000, grow = 1 - Math.pow(1 - clamp(age / 2.2, 0, 1), 3), R = f.r * grow;
+          const g = fc.createRadialGradient(f.p[0], f.p[1], 0, f.p[0], f.p[1], R);
+          g.addColorStop(0, "rgba(255, 59, 48, 0.6)"); g.addColorStop(0.7, "rgba(255, 59, 48, 0.28)"); g.addColorStop(1, "rgba(255, 59, 48, 0.06)");
+          fc.fillStyle = g; fc.beginPath(); fc.arc(f.p[0], f.p[1], R, 0, 6.2832); fc.fill();
+          fc.strokeStyle = "rgba(255, 99, 88, 0.95)"; fc.lineWidth = 3; fc.setLineDash([12, 9]); fc.stroke(); fc.setLineDash([]);
+          const ping = (age % 2.4) / 2.4;                               // a ring that keeps going out
+          fc.strokeStyle = `rgba(255, 99, 88, ${0.6 * (1 - ping)})`; fc.lineWidth = 3;
+          fc.beginPath(); fc.arc(f.p[0], f.p[1], R * (0.2 + ping * 1.15), 0, 6.2832); fc.stroke();
+        }
+        // the path so far
+        fc.strokeStyle = "rgba(214, 232, 108, 0.9)"; fc.lineWidth = 4; fc.setLineDash([16, 11]);
+        fc.beginPath(); fc.moveTo(trail[0][0], trail[0][1]);
+        for (const p of trail) fc.lineTo(p[0], p[1]);
+        fc.stroke(); fc.setLineDash([]);
+        // the markers: red where pollen was detected, a small green one where the photo was clear
+        for (const f of STOPS) {
+          if (!f.born) continue;
+          const pop = clamp((now - f.born) / 350, 0, 1);
+          fc.strokeStyle = "#fff"; fc.lineWidth = 3;
+          fc.fillStyle = f.sacs ? "#ff3b30" : "#2f9a66";
+          fc.beginPath(); fc.arc(f.p[0], f.p[1], (f.sacs ? 6 + 9 * pop : 4 + 5 * pop), 0, 6.2832); fc.fill(); fc.stroke();
+        }
+        // where the scan is now
+        const glow = fc.createRadialGradient(pos[0], pos[1], 0, pos[0], pos[1], 46);
+        glow.addColorStop(0, "rgba(232, 244, 150, 0.9)"); glow.addColorStop(0.25, "rgba(214, 232, 108, 0.35)"); glow.addColorStop(1, "rgba(214, 232, 108, 0)");
+        fc.fillStyle = glow; fc.beginPath(); fc.arc(pos[0], pos[1], 46, 0, 6.2832); fc.fill();
+        fc.strokeStyle = "rgba(232, 244, 150, 0.8)"; fc.lineWidth = 2; fc.strokeRect(pos[0] - 34, pos[1] - 24, 68, 48);
+        fc.globalAlpha = 1;
+        requestAnimationFrame(drawField);
+      }
+      requestAnimationFrame(drawField);
+      new IntersectionObserver(([e]) => { if (e.isIntersecting) { fieldThen = performance.now(); requestAnimationFrame(drawField); } }).observe(scene);
+      visit(0, 1900 + 1600);
+
       // ----- The screen in the opening slowly shuffles through the examples -----
       // Boxes are the model's own output for each photo (scripts would give the same on re-run).
       const SHOTS = [{"src": "male-1", "name": "sacs, close-up", "say": "Pollen detected: 2 sacs in 1 cluster", "g": [[368, 425, 231, 377]], "m": [[368, 425, 231, 265], [427, 693, 81, 109]]}, {"src": "male-3", "name": "small sacs", "say": "Pollen detected: 3 sacs in 2 clusters", "g": [[428, 651, 67, 65], [343, 891, 42, 86]], "m": [[428, 651, 67, 65], [345, 891, 40, 35], [343, 946, 42, 31]]}, {"src": "female-1", "name": "female, no sacs", "say": "No pollen sacs found", "g": [], "m": []}, {"src": "female-2", "name": "female, no sacs", "say": "No pollen sacs found", "g": [], "m": []}, {"src": "miss-1", "name": "a known miss", "say": "No pollen sacs found", "g": [], "m": []}];
@@ -225,6 +307,7 @@
         showing = (showing + 1) % slides.length;
         slides[showing].style.removeProperty("--t0");
         slides[showing].classList.add("on");
+        visit(showing, 500 + 1600);
       }, 5600);
 
       if (!fine) return;

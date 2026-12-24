@@ -17,6 +17,7 @@
 
 <main id="top">
   <header class="scene" id="scene">
+    <div class="ground" aria-hidden="true"><canvas id="field" width="1800" height="1300"></canvas></div>
     <div class="light" aria-hidden="true"></div>
     <figure class="cut" id="cut" aria-hidden="true">
       <div class="shot" id="reel">
@@ -52,6 +53,7 @@
         <div><dt>Runs on</dt><dd id="hudRun">This device</dd></div>
         <div><dt>Photos</dt><dd>Never uploaded</dd></div>
       </dl>
+      <p class="maplabel hud">Example field, made-up location<span><i class="d"></i>detection</span><span><i class="r"></i>risk radius</span><span><i class="c"></i>checked, clear</span><span><i class="p"></i>scan path</span></p>
       <div class="dock">
         <span class="state hud" id="hudPill"><i></i><span id="hudState">Detector: loading</span></span>
         <a class="go" href="#demo">Try the detector</a>

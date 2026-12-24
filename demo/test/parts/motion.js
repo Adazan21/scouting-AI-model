@@ -1,43 +1,243 @@
-    // Page behaviour that is only about presentation. The detector below does not depend on it.
+    // Page behaviour that is only about presentation. The detector below does not depend on it,
+    // and with reduced motion the page shows its final state with none of this running.
     (function () {
-      const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
-      const verdict = document.getElementById("verdict");
-      const overlay = document.getElementById("overlay");
-      const scan = document.getElementById("scan");
-      const liveBtn = document.getElementById("liveBtn");
+      const motion = document.documentElement.classList.contains("anim");
+      const fine = matchMedia("(hover: hover) and (pointer: fine)").matches;
+      const $ = (id) => document.getElementById(id);
+      const verdict = $("verdict"), overlay = $("overlay"), scan = $("scan"), liveBtn = $("liveBtn");
       const samples = [...document.querySelectorAll(".sample")];
+      const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 
-      // Mark which example is showing; any other source clears the mark.
+      // ----- Which example is showing -----
       const mark = (button) => samples.forEach((b) => b.classList.toggle("sel", b === button));
       samples.forEach((b) => b.addEventListener("click", () => mark(b)));
-      document.getElementById("fileInput").addEventListener("change", () => mark(null));
+      $("fileInput").addEventListener("change", () => mark(null));
       liveBtn.addEventListener("click", () => mark(null));
       addEventListener("drop", () => mark(null));
       addEventListener("paste", () => mark(null));
 
-      // When the detector is ready, check one example so the page opens on a real result.
+      // ----- When the detector is ready, check one example so the page shows a real result -----
       const first = samples[1];
       let opened = false;
       const ready = new MutationObserver(() => {
         if (opened || first.disabled) return;
         opened = true;
         ready.disconnect();
-        if (document.getElementById("photo").classList.contains("hidden") && !liveBtn.classList.contains("active")) first.click();
+        if ($("photo").classList.contains("hidden") && !liveBtn.classList.contains("active")) first.click();
       });
       ready.observe(first, { attributes: true, attributeFilter: ["disabled"] });
 
-      // The one piece of motion: when a photo's result arrives, the outlines are revealed top to
-      // bottom behind a scan line. Not used for the live camera, where results change every frame.
-      if (still || !overlay.animate) return;
-      let last = "";
-      new MutationObserver(() => {
-        const now = verdict.className + "|" + verdict.textContent;
-        if (now === last) return;
-        last = now;
-        if (liveBtn.classList.contains("active")) return;
-        if (!/found|clear|error/.test(verdict.className) || !/^(Pollen detected|Possible pollen|No pollen)/.test(verdict.textContent)) return;
-        const timing = { duration: 620, easing: "cubic-bezier(0.23, 1, 0.32, 1)" };
-        overlay.animate([{ clipPath: "inset(0 0 100% 0)" }, { clipPath: "inset(0 0 0 0)" }], timing);
-        scan.animate([{ top: "0%", opacity: 1 }, { top: "100%", opacity: 1, offset: 0.9 }, { top: "100%", opacity: 0 }], timing);
-      }).observe(verdict, { attributes: true, childList: true, characterData: true, subtree: true });
+      // ----- The readouts in the scene mirror the detector's real state -----
+      const hudState = $("hudState"), hudPill = $("hudPill"), hudRun = $("hudRun"), status = $("status");
+      function readout() {
+        const t = verdict.textContent;
+        const loading = /^(Loading|Starting)/.test(t);
+        const failed = /could not start/.test(t);
+        hudState.textContent = failed ? "Detector: unavailable" : loading ? "Detector: " + t.replace(/\.\.\./, "").replace(/^Loading the detector\s*/, "loading ").replace(/^Starting the detector/, "starting").trim() : "Detector: ready";
+        hudPill.classList.toggle("ok", !loading && !failed);
+        const m = /with (WebGPU|WebAssembly)/.exec(status.textContent);
+        if (m) hudRun.textContent = m[1];
+      }
+      new MutationObserver(readout).observe(verdict, { childList: true, characterData: true, subtree: true });
+      new MutationObserver(readout).observe(status, { childList: true, characterData: true, subtree: true });
+      readout();
+
+      // ----- Top bar: tightens after the scene, marker slides to the section being read -----
+      const topbar = $("topbar"), progress = $("progress");
+      const nav = topbar.querySelector("nav");
+      const ind = document.createElement("span");
+      ind.className = "ind";
+      nav.prepend(ind);
+      const links = [...nav.querySelectorAll('a[href^="#"]')];
+      const targets = links.map((a) => document.querySelector(a.getAttribute("href")));
+      let current;
+
+      // ----- The scroll story -----
+      const story = $("story"), steps = [...$("steps").children], beam = $("beam"), meter = $("meter"), cluster = $("cluster");
+      const boxes = [...$("shot").querySelectorAll(".m")].map((el) => ({ el, mid: (Number(el.getAttribute("y")) + Number(el.getAttribute("height")) / 2) / 12.8 }));
+      if (motion) { story.classList.add("live"); cluster.style.strokeDasharray = 1; }
+      let lastStep = -1;
+      function playStory() {
+        const r = story.getBoundingClientRect();
+        const p = clamp(-r.top / (r.height - innerHeight), 0, 1);
+        const at = p * 4, step = Math.min(3, Math.floor(at)), q = clamp(at - step, 0, 1);
+        meter.style.transform = `scaleX(${p})`;
+        if (step !== lastStep) {
+          lastStep = step;
+          steps.forEach((li, i) => li.classList.toggle("on", i === step));
+          story.classList.toggle("s2", step === 2);
+          story.classList.toggle("s3", step === 3);
+        }
+        // Step 2: the beam sweeps down and each box appears as the beam passes it.
+        const sweep = step < 1 ? 0 : step > 1 ? 1 : clamp(q / 0.85, 0, 1);
+        beam.style.top = sweep * 100 + "%";
+        beam.style.opacity = step === 1 && sweep < 1 ? 1 : 0;
+        boxes.forEach((b) => b.el.classList.toggle("on", sweep * 100 >= b.mid));
+        // Step 3: the cluster outline draws itself around them.
+        cluster.style.strokeDashoffset = step < 2 ? 1 : step > 2 ? 0 : 1 - clamp(q / 0.8, 0, 1);
+      }
+
+      function onFrame() {
+        queued = false;
+        const y = scrollY, max = document.documentElement.scrollHeight - innerHeight;
+        progress.style.transform = `scaleX(${max > 0 ? y / max : 0})`;
+        topbar.classList.toggle("tight", y > innerHeight * 0.55);
+        const line = innerHeight * 0.4;
+        let now = null;
+        targets.forEach((t, i) => { if (t && t.getBoundingClientRect().top <= line) now = links[i]; });
+        if (now !== current) { current = now; links.forEach((a) => a.classList.toggle("on", a === now)); }
+        if (now && now.offsetWidth) { ind.style.width = now.offsetWidth + "px"; ind.style.transform = `translateX(${now.offsetLeft}px)`; ind.style.opacity = 1; }
+        else ind.style.opacity = 0;
+        if (motion) playStory();
+      }
+      let queued = false;
+      const onScroll = () => { if (!queued) { queued = true; requestAnimationFrame(onFrame); } };
+      addEventListener("scroll", onScroll, { passive: true });
+      addEventListener("resize", onScroll);
+      onFrame();
+
+      // ----- Light that follows the pointer on cards and on the closing band -----
+      document.querySelectorAll(".lightup, .partner").forEach((el) => {
+        el.addEventListener("pointermove", (e) => {
+          const r = el.getBoundingClientRect();
+          el.style.setProperty("--mx", e.clientX - r.left + "px");
+          el.style.setProperty("--my", e.clientY - r.top + "px");
+          el.classList.add("lit");
+        });
+        el.addEventListener("pointerleave", () => el.classList.remove("lit"));
+      });
+
+      if (!motion) return;
+
+      // ----- Things rise into place as they are reached; figures count up; chart lines draw -----
+      document.querySelectorAll(".body").forEach((body) => {
+        for (const child of body.children) {
+          if (child.tagName === "UL") for (const li of child.children) li.setAttribute("data-r", "");
+          else child.setAttribute("data-r", "");
+        }
+      });
+      function countUp(el) {
+        const to = Number(el.dataset.to), dec = Number(el.dataset.dec || 0), final = el.textContent, start = performance.now() + 250, length = 1700;
+        const step = (t) => {
+          const k = clamp((t - start) / length, 0, 1);
+          el.textContent = k < 1 ? (to * (1 - Math.pow(1 - k, 4))).toFixed(dec) : final;
+          if (k < 1) requestAnimationFrame(step);
+        };
+        el.textContent = (0).toFixed(dec);
+        requestAnimationFrame(step);
+      }
+      const seen = new IntersectionObserver((entries) => {
+        let n = 0;
+        for (const e of entries) {
+          if (!e.isIntersecting) continue;
+          if (!e.target.style.getPropertyValue("--d")) e.target.style.setProperty("--d", Math.min(n++, 8) * 70 + "ms");
+          e.target.classList.add("in");
+          e.target.querySelectorAll(".count").forEach(countUp);
+          seen.unobserve(e.target);
+        }
+      }, { rootMargin: "0px 0px -8% 0px" });
+      document.querySelectorAll("[data-r]").forEach((el) => seen.observe(el));
+
+      // ----- The result's outlines are revealed top to bottom behind a scan line (photos only) -----
+      if (overlay.animate) {
+        let last = "";
+        new MutationObserver(() => {
+          const now = verdict.className + "|" + verdict.textContent;
+          if (now === last) return;
+          last = now;
+          if (liveBtn.classList.contains("active")) return;
+          if (!/^(Pollen detected|Possible pollen|No pollen)/.test(verdict.textContent)) return;
+          const timing = { duration: 900, easing: "cubic-bezier(0.23, 1, 0.32, 1)" };
+          overlay.animate([{ clipPath: "inset(0 0 100% 0)" }, { clipPath: "inset(0 0 0 0)" }], timing);
+          scan.animate([{ top: "0%", opacity: 1 }, { top: "100%", opacity: 1, offset: 0.9 }, { top: "100%", opacity: 0 }], timing);
+        }).observe(verdict, { attributes: true, childList: true, characterData: true, subtree: true });
+      }
+
+      // ----- Pollen drifting through the scene -----
+      const scene = $("scene"), canvas = $("pollen"), ctx = canvas.getContext("2d");
+      let W = 0, H = 0, grains = [], sceneOn = true, px = 0.5, py = 0.5;
+      function size() {
+        const d = Math.min(2, devicePixelRatio || 1);
+        W = scene.clientWidth; H = scene.clientHeight;
+        canvas.width = W * d; canvas.height = H * d;
+        ctx.setTransform(d, 0, 0, d, 0, 0);
+        const count = Math.round(clamp(W * H / 14000, 40, 120));
+        grains = Array.from({ length: count }, (_, i) => {
+          const depth = 0.25 + ((i * 0.6180339) % 1) * 0.75;      // spread evenly, no random needed twice
+          return { x: Math.random() * W, y: Math.random() * H, r: 0.8 + depth * depth * 5.5, depth, sway: Math.random() * 6.28, speed: 6 + depth * 16 };
+        });
+      }
+      size();
+      addEventListener("resize", size);
+      new IntersectionObserver(([e]) => { sceneOn = e.isIntersecting; if (sceneOn) requestAnimationFrame(drawPollen); }).observe(scene);
+      let before = performance.now();
+      function drawPollen(now) {
+        if (!sceneOn) return;
+        const dt = Math.min(0.05, (now - before) / 1000); before = now;
+        ctx.clearRect(0, 0, W, H);
+        for (const g of grains) {
+          g.sway += dt * (0.3 + g.depth * 0.5);
+          g.y -= g.speed * dt; g.x += Math.sin(g.sway) * 10 * dt + 5 * g.depth * dt;
+          if (g.y < -20) { g.y = H + 20; g.x = Math.random() * W; }
+          if (g.x > W + 20) g.x = -20;
+          const x = g.x + (px - 0.5) * -46 * g.depth, y = g.y + (py - 0.5) * -30 * g.depth;
+          const glow = ctx.createRadialGradient(x, y, 0, x, y, g.r * 3.2);
+          glow.addColorStop(0, `rgba(232, 244, 150, ${0.16 + g.depth * 0.5})`);
+          glow.addColorStop(0.35, `rgba(214, 232, 108, ${0.06 + g.depth * 0.16})`);
+          glow.addColorStop(1, "rgba(214, 232, 108, 0)");
+          ctx.fillStyle = glow;
+          ctx.beginPath(); ctx.arc(x, y, g.r * 3.2, 0, 6.2832); ctx.fill();
+        }
+        requestAnimationFrame(drawPollen);
+      }
+      requestAnimationFrame(drawPollen);
+
+      if (!fine) return;
+
+      // ----- Pointer: the backdrop shifts, the viewfinder follows with a spring -----
+      const bg = $("sceneBg"), finder = $("finder");
+      let fx = 0, fy = 0, vx = 0, vy = 0, tx = 0, ty = 0, bx = 0, by = 0, running = false;
+      function spring() {
+        vx = (vx + (tx - fx) * 0.09) * 0.74; vy = (vy + (ty - fy) * 0.09) * 0.74;
+        fx += vx; fy += vy;
+        bx += ((px - 0.5) * -34 - bx) * 0.06; by += ((py - 0.5) * -22 - by) * 0.06;
+        finder.style.transform = `translate3d(${fx}px, ${fy}px, 0)`;
+        bg.style.transform = `translate3d(${bx}px, ${by}px, 0)`;
+        if (sceneOn && (Math.abs(vx) + Math.abs(vy) > 0.02 || Math.abs(tx - fx) + Math.abs(ty - fy) > 0.5 || Math.abs((px - 0.5) * -34 - bx) > 0.3)) requestAnimationFrame(spring);
+        else running = false;
+      }
+      scene.addEventListener("pointermove", (e) => {
+        const r = scene.getBoundingClientRect();
+        tx = e.clientX - r.left; ty = e.clientY - r.top; px = tx / r.width; py = ty / r.height;
+        if (!scene.classList.contains("seen")) { fx = tx; fy = ty; scene.classList.add("seen"); }
+        if (!running) { running = true; requestAnimationFrame(spring); }
+      });
+      scene.addEventListener("pointerleave", () => scene.classList.remove("seen"));
+
+      // ----- The result card leans toward the pointer -----
+      const card = $("result");
+      let rx = 0, ry = 0, trx = 0, tryy = 0, leaning = false;
+      function lean() {
+        rx += (trx - rx) * 0.12; ry += (tryy - ry) * 0.12;
+        card.style.transform = `rotateX(${rx}deg) rotateY(${ry}deg)`;
+        if (Math.abs(trx - rx) + Math.abs(tryy - ry) > 0.01) requestAnimationFrame(lean); else leaning = false;
+      }
+      const kick = () => { if (!leaning) { leaning = true; requestAnimationFrame(lean); } };
+      card.addEventListener("pointermove", (e) => {
+        const r = card.getBoundingClientRect(), u = (e.clientX - r.left) / r.width, v = (e.clientY - r.top) / r.height;
+        tryy = (u - 0.5) * 5; trx = (0.5 - v) * 4;
+        card.style.setProperty("--gx", u * 100 + "%"); card.style.setProperty("--gy", v * 100 + "%");
+        card.classList.add("lit");
+        kick();
+      });
+      card.addEventListener("pointerleave", () => { trx = 0; tryy = 0; card.classList.remove("lit"); kick(); });
+
+      // ----- Main buttons pull slightly toward the pointer -----
+      document.querySelectorAll(".magnet").forEach((el) => {
+        el.addEventListener("pointermove", (e) => {
+          const r = el.getBoundingClientRect();
+          el.style.translate = `${(e.clientX - r.left - r.width / 2) * 0.22}px ${(e.clientY - r.top - r.height / 2) * 0.3}px`;
+        });
+        el.addEventListener("pointerleave", () => { el.style.translate = "0 0"; });
+      });
     })();

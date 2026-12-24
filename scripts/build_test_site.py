@@ -48,7 +48,7 @@ def main():
 
     page = (
         head
-        + '<link rel="icon" href="data:," />\n  <style>\n' + style + "  </style>\n</head>\n<body>\n"
+        + '<link rel="icon" href="data:," />\n  <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("anim");</script>\n  <style>\n' + style + "  </style>\n</head>\n<body>\n"
         + top + "\n  " + reference + bottom
         + "\n  <script>\n" + motion + "  </script>\n\n" + detector
     )

@@ -18,16 +18,31 @@
 <main id="top">
   <header class="scene" id="scene">
     <div class="light" aria-hidden="true"></div>
-    <p class="mega" id="mega" aria-hidden="true">Pollen</p>
     <figure class="cut" id="cut" aria-hidden="true">
-      <img src="sacs.webp" alt="" width="674" height="914" />
-      <div class="mark"><i></i><i></i><i></i><i></i><b class="hud">Pollen detected</b></div>
+      <div class="shot" id="reel">
+        <div class="slide on" style="--t0: 1900ms">
+          <img src="../samples/male-2.jpg" alt="" />
+          <svg viewBox="0 0 960 1280" preserveAspectRatio="xMidYMid slice">
+            <rect class="m" style="--k:0" x="511" y="3" width="279" height="165" />
+            <rect class="m" style="--k:1" x="535" y="330" width="134" height="198" />
+            <rect class="m" style="--k:2" x="352" y="372" width="209" height="254" />
+            <rect class="m" style="--k:3" x="522" y="549" width="74" height="106" />
+            <rect class="m" style="--k:4" x="179" y="929" width="223" height="194" />
+            <rect class="m" style="--k:5" x="338" y="970" width="199" height="176" />
+            <rect class="g" x="179" y="5" width="611" height="1142" />
+          </svg>
+          <i class="beam"></i>
+          <div class="say">Pollen detected: 6 sacs in 1 cluster</div>
+          <span class="name hud">Example: sacs, bunches</span>
+        </div>
+      </div>
     </figure>
     <canvas id="pollen" aria-hidden="true"></canvas>
 
     <div class="inner">
       <div class="lede">
-        <h1>Find <b>male cannabis pollen</b> before it pollinates the crop.</h1>
+        <h1><span class="w" style="--i:0"><span>Find</span></span> <b><span class="w" style="--i:1"><span>male</span></span> <span class="w" style="--i:2"><span>cannabis</span></span> <span class="w" style="--i:3"><span>pollen</span></span></b> <span class="w" style="--i:4"><span>before</span></span> <span class="w" style="--i:5"><span>it</span></span> <span class="w" style="--i:6"><span>pollinates</span></span> <span class="w" style="--i:7"><span>the</span></span> <span class="w" style="--i:8"><span>crop.</span></span></h1>
+        <p>An open detector that spots the pollen sacs on male plants in close-up photos. It runs in your browser, and photos are never uploaded.</p>
       </div>
       <dl class="spec l hud" aria-hidden="true">
         <div><dt>Model</dt><dd>YOLO11s</dd></div>

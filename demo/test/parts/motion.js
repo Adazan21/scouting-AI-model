@@ -192,16 +192,50 @@
       }
       requestAnimationFrame(drawPollen);
 
+      // ----- The screen in the opening slowly shuffles through the examples -----
+      // Boxes are the model's own output for each photo (scripts would give the same on re-run).
+      const SHOTS = [{"src": "male-1", "name": "sacs, close-up", "say": "Pollen detected: 2 sacs in 1 cluster", "g": [[368, 425, 231, 377]], "m": [[368, 425, 231, 265], [427, 693, 81, 109]]}, {"src": "male-3", "name": "small sacs", "say": "Pollen detected: 3 sacs in 2 clusters", "g": [[428, 651, 67, 65], [343, 891, 42, 86]], "m": [[428, 651, 67, 65], [345, 891, 40, 35], [343, 946, 42, 31]]}, {"src": "female-1", "name": "female, no sacs", "say": "No pollen sacs found", "g": [], "m": []}, {"src": "female-2", "name": "female, no sacs", "say": "No pollen sacs found", "g": [], "m": []}, {"src": "miss-1", "name": "a known miss", "say": "No pollen sacs found", "g": [], "m": []}];
+      const reel = $("reel"), NS = "http://www.w3.org/2000/svg";
+      const slides = [reel.querySelector(".slide")];
+      for (const shot of SHOTS) {
+        const slide = document.createElement("div");
+        slide.className = "slide";
+        const img = new Image(); img.alt = ""; img.loading = "lazy"; img.src = `../samples/${shot.src}.jpg`;
+        const svg = document.createElementNS(NS, "svg");
+        svg.setAttribute("viewBox", "0 0 960 1280"); svg.setAttribute("preserveAspectRatio", "xMidYMid slice");
+        const rect = (b, cls, k) => {
+          const r = document.createElementNS(NS, "rect");
+          r.setAttribute("class", cls); r.style.setProperty("--k", k);
+          r.setAttribute("x", b[0]); r.setAttribute("y", b[1]); r.setAttribute("width", b[2]); r.setAttribute("height", b[3]);
+          svg.append(r);
+        };
+        shot.m.forEach((b, k) => rect(b, "m", k));
+        shot.g.forEach((b) => rect(b, "g", 0));
+        const beam = document.createElement("i"); beam.className = "beam";
+        const say = document.createElement("div"); say.className = "say" + (shot.g.length ? "" : " none"); say.textContent = shot.say;
+        const name = document.createElement("span"); name.className = "name hud"; name.textContent = "Example: " + shot.name;
+        slide.append(img, svg, beam, say, name);
+        reel.append(slide);
+        slides.push(slide);
+      }
+      let showing = 0;
+      setInterval(() => {
+        if (!sceneOn || document.hidden) return;
+        slides[showing].classList.remove("on");
+        showing = (showing + 1) % slides.length;
+        slides[showing].style.removeProperty("--t0");
+        slides[showing].classList.add("on");
+      }, 5600);
+
       if (!fine) return;
 
-      // ----- Pointer: the sacs and the word behind them shift by different amounts, for depth -----
-      const mega = $("mega"), cut = $("cut");
+      // ----- Pointer: the screen tilts and shifts a little, for depth -----
+      const cut = $("cut");
       let cx = 0, cy = 0, running = false;
       function depth() {
         const gx = px - 0.5, gy = py - 0.5;
         cx += (gx - cx) * 0.07; cy += (gy - cy) * 0.07;
-        cut.style.transform = `translate(-50%, -51%) translate3d(${cx * 54}px, ${cy * 34}px, 0) rotateY(${cx * 10}deg) rotateX(${cy * -8}deg)`;
-        mega.style.transform = `translate(-50%, -54%) translate3d(${cx * -22}px, ${cy * -12}px, 0)`;
+        cut.style.transform = `translate(-50%, -52%) translate3d(${cx * 40}px, ${cy * 26}px, 0) rotateY(${cx * 12}deg) rotateX(${cy * -9}deg)`;
         if (sceneOn && Math.abs(gx - cx) + Math.abs(gy - cy) > 0.002) requestAnimationFrame(depth); else running = false;
       }
       scene.addEventListener("pointermove", (e) => {

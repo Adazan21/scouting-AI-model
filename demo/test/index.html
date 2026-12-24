@@ -100,32 +100,40 @@
         radial-gradient(70% 50% at 62% 0%, rgba(238, 244, 234, 0.16), transparent 70%),
         radial-gradient(60% 40% at 50% 100%, rgba(27, 104, 67, 0.35), transparent 75%); }
     .scene #pollen { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; opacity: 0.7; }
-    .mega { position: absolute; left: 50%; top: 50%; z-index: -3; margin: 0; white-space: nowrap; pointer-events: none; user-select: none;
-      font-size: 25.6vw; font-weight: 800; letter-spacing: -0.045em; line-height: 0.8; text-transform: uppercase;
-      transform: translate(-50%, -54%); will-change: transform;
-      background: linear-gradient(180deg, #f4f8f1 8%, #b9c7ba 46%, #47584c 96%); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .anim .mega { animation: mega 1600ms var(--ease-out) 150ms backwards; }
-    @keyframes mega { from { opacity: 0; letter-spacing: 0.06em; filter: blur(18px); } }
-    .cut { position: absolute; left: 50%; top: 50%; z-index: -2; width: min(46vh, 34vw); margin: 0; transform: translate(-50%, -51%); will-change: transform; pointer-events: none; }
-    .cut img { display: block; width: 100%; height: auto; filter: drop-shadow(0 40px 40px rgba(0, 0, 0, 0.75)) drop-shadow(-18px 0 34px rgba(0, 0, 0, 0.5)) saturate(1.1) contrast(1.06); }
-    .anim .cut img { animation: bob 7s ease-in-out infinite alternate; }
-    @keyframes bob { from { transform: translateY(-1.2%) rotate(-1.2deg); } to { transform: translateY(1.6%) rotate(1deg); } }
+    /* The product is the detector, so its screen floats beside the headline and slowly
+       shuffles through the example photos, each with the result the model really gives. */
+    .cut { position: absolute; left: 71%; top: 50%; z-index: -2; width: min(52vh, 28vw); margin: 0; transform: translate(-50%, -52%); will-change: transform; pointer-events: none; perspective: 1200px; }
+    .cut .shot { position: relative; width: 100%; aspect-ratio: 3 / 4; margin: 0; border-radius: 24px; border-color: rgba(238, 244, 234, 0.22); background: #050b08;
+      box-shadow: 0 60px 90px -30px rgba(0, 0, 0, 0.95), 0 0 0 8px rgba(238, 244, 234, 0.05), 0 0 180px -30px rgba(60, 170, 110, 0.8); }
+    .anim .cut .shot { animation: bob 7s ease-in-out infinite alternate; }
+    @keyframes bob { from { transform: translateY(-1.2%) rotate(-1.6deg); } to { transform: translateY(1.4%) rotate(0.6deg); } }
     .anim .cut { animation: arrive 1500ms var(--ease-out) 500ms backwards; }
     @keyframes arrive { from { opacity: 0; scale: 0.86; filter: blur(14px); } }
-    .cut::after { content: ""; position: absolute; left: 12%; right: 12%; bottom: -9%; height: 9%; border-radius: 50%; background: radial-gradient(closest-side, rgba(0, 0, 0, 0.7), transparent); filter: blur(6px); }
-    /* The outline the detector would draw, as four corners around the sacs */
-    .mark { position: absolute; inset: 9% -6% 10% -6%; pointer-events: none; }
-    .mark i { position: absolute; width: 26px; height: 26px; border: 0 solid var(--box-red); filter: drop-shadow(0 0 10px rgba(255, 59, 48, 0.8)); }
-    .mark i:nth-child(1) { left: 0; top: 0; border-width: 3px 0 0 3px; } .mark i:nth-child(2) { right: 0; top: 0; border-width: 3px 3px 0 0; }
-    .mark i:nth-child(3) { left: 0; bottom: 0; border-width: 0 0 3px 3px; } .mark i:nth-child(4) { right: 0; bottom: 0; border-width: 0 3px 3px 0; }
-    .mark b { position: absolute; left: 0; bottom: 100%; margin-bottom: 8px; padding: 6px 9px 5px; background: var(--box-red); color: #fff; border-radius: 4px; white-space: nowrap; line-height: 1; }
-    .anim .mark { animation: frame 900ms var(--ease-out) 1700ms backwards; }
-    @keyframes frame { from { opacity: 0; inset: 0% -18% 0% -18%; } }
+    .cut::after { content: ""; position: absolute; left: 8%; right: 8%; bottom: -10%; height: 8%; border-radius: 50%; background: radial-gradient(closest-side, rgba(0, 0, 0, 0.75), transparent); filter: blur(8px); }
+    .slide { position: absolute; inset: 0; opacity: 0; transition: opacity 1100ms ease; }
+    .slide.on { opacity: 1; }
+    .slide img { width: 100%; height: 100%; object-fit: cover; }
+    .slide .say.none { background: var(--clear); }
+    .slide .name { position: absolute; left: 14px; bottom: 14px; padding: 7px 11px 6px; border-radius: 999px; line-height: 1; color: var(--on-dark); background: rgba(5, 15, 10, 0.6); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid rgba(238, 244, 234, 0.18); }
+    /* Each time a photo comes up it plays one detection: the beam sweeps, the boxes land, the result drops in */
+    .anim .slide.on .beam { animation: sweep 1400ms var(--ease-io) var(--t0, 500ms) backwards; }
+    @keyframes sweep { from { top: 0; opacity: 1; } 95% { opacity: 1; } to { top: 100%; opacity: 0; } }
+    .anim .slide.on .m { transform-box: fill-box; transform-origin: center; animation: land 500ms var(--ease-out) calc(var(--t0, 500ms) + 300ms + var(--k, 0) * 150ms) backwards; }
+    @keyframes land { from { opacity: 0; transform: scale(0.8); } }
+    .anim .slide.on .g { animation: open 600ms ease calc(var(--t0, 500ms) + 1300ms) backwards; }
+    .anim .slide.on .say { animation: drop 700ms var(--ease-out) calc(var(--t0, 500ms) + 1500ms) backwards; }
+    @keyframes drop { from { transform: translateY(-101%); } }
 
     .scene .inner { position: relative; height: 100%; max-width: 1400px; margin: 0 auto; }
-    .scene .lede { position: absolute; left: 44px; top: 104px; max-width: 21em; }
-    h1 { font-size: clamp(1.25rem, 1.9vw, 1.75rem); font-weight: 400; letter-spacing: -0.015em; line-height: 1.22; color: #dfe8de; }
-    h1 b { font-weight: 650; color: var(--sac); }
+    .scene .lede { position: absolute; left: 44px; top: 50%; transform: translateY(-56%); width: min(46vw, 640px); }
+    h1 { font-size: clamp(2.4rem, 5.3vw, 5rem); font-weight: 300; letter-spacing: -0.035em; line-height: 1.0; color: var(--on-dark); }
+    h1 b { font-weight: 700; color: var(--sac); }
+    h1 .w { display: inline-block; overflow: clip; overflow-clip-margin: 0.12em; vertical-align: bottom; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+    h1 .w > span { display: inline-block; }
+    .anim h1 .w > span { transform: translateY(118%); animation: word 1100ms var(--ease-out) forwards; animation-delay: calc(350ms + var(--i) * 70ms); }
+    @keyframes word { to { transform: none; } }
+    .scene .lede p { margin: 26px 0 0; max-width: 28em; font-size: 1.12rem; line-height: 1.5; color: #c9d5ca; }
+    .anim .scene .lede p { animation: rise 1100ms var(--ease-out) 1100ms backwards; }
     .spec { position: absolute; bottom: 44px; margin: 0; display: grid; gap: 14px; }
     .spec.l { left: 44px; } .spec.r { right: 44px; text-align: right; }
     .spec dt { color: rgba(238, 244, 234, 0.48); }
@@ -141,8 +149,8 @@
     .dock a.go { background: var(--sac); color: var(--ink); }
     .dock a:active { transform: scale(0.97); }
     @media (hover: hover) and (pointer: fine) { .dock a:hover { background: rgba(238, 244, 234, 0.12); } .dock a.go:hover { background: #fff; } }
-    .anim .scene .lede, .anim .spec, .anim .dock { animation: rise 1100ms var(--ease-out) backwards; }
-    .anim .scene .lede { animation-delay: 900ms; } .anim .spec { animation-delay: 1500ms; } .anim .dock { animation-delay: 1300ms; }
+    .anim .spec, .anim .dock { animation: rise 1100ms var(--ease-out) backwards; }
+    .anim .spec { animation-delay: 1500ms; } .anim .dock { animation-delay: 1300ms; }
     @keyframes rise { from { opacity: 0; translate: 0 26px; filter: blur(8px); } }
     @keyframes open { from { opacity: 0; } }
 
@@ -368,8 +376,10 @@
 
     @media (max-width: 980px) {
       .spec { display: none; }
-      .scene .lede { left: 24px; right: 24px; top: 92px; }
-      .cut { width: min(44vh, 62vw); }
+      .scene .lede { left: 24px; right: 24px; top: 96px; transform: none; width: auto; }
+      .scene .lede p { display: none; }
+      h1 { font-size: clamp(2rem, 6.4vw, 3.4rem); }
+      .cut { left: 50%; top: 61%; width: min(38vh, 56vw); }
       .open { padding: 90px 0 80px; }
       .open h2 { margin-bottom: 36px; }
       .work { grid-template-columns: minmax(0, 1fr); gap: 32px; }
@@ -403,6 +413,7 @@
       .brand { letter-spacing: 0.12em; font-size: 0.72rem; }
       .top nav a.keep { display: none; }
       .dock .state { display: none; }
+      .cut { top: 60%; width: min(36vh, 56vw); }
       .dock a { padding: 0 18px; }
       .sample-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .controls > * { flex: 1 1 auto; padding: 0 16px; }
@@ -432,16 +443,31 @@
 <main id="top">
   <header class="scene" id="scene">
     <div class="light" aria-hidden="true"></div>
-    <p class="mega" id="mega" aria-hidden="true">Pollen</p>
     <figure class="cut" id="cut" aria-hidden="true">
-      <img src="sacs.webp" alt="" width="674" height="914" />
-      <div class="mark"><i></i><i></i><i></i><i></i><b class="hud">Pollen detected</b></div>
+      <div class="shot" id="reel">
+        <div class="slide on" style="--t0: 1900ms">
+          <img src="../samples/male-2.jpg" alt="" />
+          <svg viewBox="0 0 960 1280" preserveAspectRatio="xMidYMid slice">
+            <rect class="m" style="--k:0" x="511" y="3" width="279" height="165" />
+            <rect class="m" style="--k:1" x="535" y="330" width="134" height="198" />
+            <rect class="m" style="--k:2" x="352" y="372" width="209" height="254" />
+            <rect class="m" style="--k:3" x="522" y="549" width="74" height="106" />
+            <rect class="m" style="--k:4" x="179" y="929" width="223" height="194" />
+            <rect class="m" style="--k:5" x="338" y="970" width="199" height="176" />
+            <rect class="g" x="179" y="5" width="611" height="1142" />
+          </svg>
+          <i class="beam"></i>
+          <div class="say">Pollen detected: 6 sacs in 1 cluster</div>
+          <span class="name hud">Example: sacs, bunches</span>
+        </div>
+      </div>
     </figure>
     <canvas id="pollen" aria-hidden="true"></canvas>
 
     <div class="inner">
       <div class="lede">
-        <h1>Find <b>male cannabis pollen</b> before it pollinates the crop.</h1>
+        <h1><span class="w" style="--i:0"><span>Find</span></span> <b><span class="w" style="--i:1"><span>male</span></span> <span class="w" style="--i:2"><span>cannabis</span></span> <span class="w" style="--i:3"><span>pollen</span></span></b> <span class="w" style="--i:4"><span>before</span></span> <span class="w" style="--i:5"><span>it</span></span> <span class="w" style="--i:6"><span>pollinates</span></span> <span class="w" style="--i:7"><span>the</span></span> <span class="w" style="--i:8"><span>crop.</span></span></h1>
+        <p>An open detector that spots the pollen sacs on male plants in close-up photos. It runs in your browser, and photos are never uploaded.</p>
       </div>
       <dl class="spec l hud" aria-hidden="true">
         <div><dt>Model</dt><dd>YOLO11s</dd></div>
@@ -1027,16 +1053,50 @@
       }
       requestAnimationFrame(drawPollen);
 
+      // ----- The screen in the opening slowly shuffles through the examples -----
+      // Boxes are the model's own output for each photo (scripts would give the same on re-run).
+      const SHOTS = [{"src": "male-1", "name": "sacs, close-up", "say": "Pollen detected: 2 sacs in 1 cluster", "g": [[368, 425, 231, 377]], "m": [[368, 425, 231, 265], [427, 693, 81, 109]]}, {"src": "male-3", "name": "small sacs", "say": "Pollen detected: 3 sacs in 2 clusters", "g": [[428, 651, 67, 65], [343, 891, 42, 86]], "m": [[428, 651, 67, 65], [345, 891, 40, 35], [343, 946, 42, 31]]}, {"src": "female-1", "name": "female, no sacs", "say": "No pollen sacs found", "g": [], "m": []}, {"src": "female-2", "name": "female, no sacs", "say": "No pollen sacs found", "g": [], "m": []}, {"src": "miss-1", "name": "a known miss", "say": "No pollen sacs found", "g": [], "m": []}];
+      const reel = $("reel"), NS = "http://www.w3.org/2000/svg";
+      const slides = [reel.querySelector(".slide")];
+      for (const shot of SHOTS) {
+        const slide = document.createElement("div");
+        slide.className = "slide";
+        const img = new Image(); img.alt = ""; img.loading = "lazy"; img.src = `../samples/${shot.src}.jpg`;
+        const svg = document.createElementNS(NS, "svg");
+        svg.setAttribute("viewBox", "0 0 960 1280"); svg.setAttribute("preserveAspectRatio", "xMidYMid slice");
+        const rect = (b, cls, k) => {
+          const r = document.createElementNS(NS, "rect");
+          r.setAttribute("class", cls); r.style.setProperty("--k", k);
+          r.setAttribute("x", b[0]); r.setAttribute("y", b[1]); r.setAttribute("width", b[2]); r.setAttribute("height", b[3]);
+          svg.append(r);
+        };
+        shot.m.forEach((b, k) => rect(b, "m", k));
+        shot.g.forEach((b) => rect(b, "g", 0));
+        const beam = document.createElement("i"); beam.className = "beam";
+        const say = document.createElement("div"); say.className = "say" + (shot.g.length ? "" : " none"); say.textContent = shot.say;
+        const name = document.createElement("span"); name.className = "name hud"; name.textContent = "Example: " + shot.name;
+        slide.append(img, svg, beam, say, name);
+        reel.append(slide);
+        slides.push(slide);
+      }
+      let showing = 0;
+      setInterval(() => {
+        if (!sceneOn || document.hidden) return;
+        slides[showing].classList.remove("on");
+        showing = (showing + 1) % slides.length;
+        slides[showing].style.removeProperty("--t0");
+        slides[showing].classList.add("on");
+      }, 5600);
+
       if (!fine) return;
 
-      // ----- Pointer: the sacs and the word behind them shift by different amounts, for depth -----
-      const mega = $("mega"), cut = $("cut");
+      // ----- Pointer: the screen tilts and shifts a little, for depth -----
+      const cut = $("cut");
       let cx = 0, cy = 0, running = false;
       function depth() {
         const gx = px - 0.5, gy = py - 0.5;
         cx += (gx - cx) * 0.07; cy += (gy - cy) * 0.07;
-        cut.style.transform = `translate(-50%, -51%) translate3d(${cx * 54}px, ${cy * 34}px, 0) rotateY(${cx * 10}deg) rotateX(${cy * -8}deg)`;
-        mega.style.transform = `translate(-50%, -54%) translate3d(${cx * -22}px, ${cy * -12}px, 0)`;
+        cut.style.transform = `translate(-50%, -52%) translate3d(${cx * 40}px, ${cy * 26}px, 0) rotateY(${cx * 12}deg) rotateX(${cy * -9}deg)`;
         if (sceneOn && Math.abs(gx - cx) + Math.abs(gy - cy) > 0.002) requestAnimationFrame(depth); else running = false;
       }
       scene.addEventListener("pointermove", (e) => {
